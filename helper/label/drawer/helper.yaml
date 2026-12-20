@@ -31,6 +31,11 @@ inputs:
     choices: [3, 4]
     default: 4
     description: Use four words in Project Base and three for the electronics examples.
+  footer:
+    type: string
+    choices: [inline, stacked]
+    default: inline
+    description: Use separate rows for words and code with up to two detail lines.
 dependencies:
 - oomp_labels.py
 - bip_39_wordlist.txt

@@ -1,9 +1,9 @@
 """Top view in Z-up world coordinates."""
-from helper.blender.settings import camera
+from helper.blender.settings import camera, vector
 
 
 def action(**kwargs):
-    eye = kwargs.get("eye", [0, 0, 1])
+    eye = vector(kwargs.get("eye", [0, 0, 1]))
     margin = kwargs.get("margin", 1.18)
     transparent = kwargs.get("transparent", False)
     exposure = kwargs.get("exposure", -0.85)
@@ -14,6 +14,10 @@ def action(**kwargs):
         ([0.5, 1.7, 1.2], 1, 1),
         ([2, -0.3, 1.2], 0.5, 1.2),
     ]
+    if eye[2] < 0:
+        if not transparent:
+            raise ValueError("Use transparent: true to remove the floor for an underside view")
+        lights = [([x, y, -z], watts, size) for (x,y,z),watts,size in lights]
     return camera(
         eye=eye,
         margin=margin,

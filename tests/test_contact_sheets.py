@@ -50,5 +50,6 @@ def test_second_sheet_returns_to_its_own_grid():
         })
     sheets, parts = layout(groups=groups)
     assert len(sheets) == 6
+    assert [len(sheet["items"]) for sheet in sheets[:2]] == [12, 7]
     assert parts[-1]["back"] == "drawings_2"
     assert parts[-1]["page"] == 25

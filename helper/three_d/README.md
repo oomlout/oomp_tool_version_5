@@ -1,9 +1,11 @@
 # three_d
 
+- [three_d/battery_pack](../three_d/battery_pack/reference.md) · [`helper/three_d/battery_pack/working.py`](../three_d/battery_pack/working.py) · Verified · 12 matches · Model the two-tier XR case, clip, release, indicator, label panels and base.
 - [three_d/bounding_box](../three_d/bounding_box/reference.md) · [`helper/three_d/bounding_box/working.py`](../three_d/bounding_box/working.py) · Verified · 2 matches · Build the bounding box from the supplied dimensions.
 - [three_d/caliper](../three_d/caliper/reference.md) · [`helper/three_d/caliper/working.py`](../three_d/caliper/working.py) · Verified · 1 matches · Build the caliper from the supplied dimensions.
 - [three_d/coloured_disc](../three_d/coloured_disc/reference.md) · [`helper/three_d/coloured_disc/working.py`](../three_d/coloured_disc/working.py) · Verified · 2 matches · Build the disc with coloured face from the supplied dimensions.
 - [three_d/combination_spanner](../three_d/combination_spanner/reference.md) · [`helper/three_d/combination_spanner/working.py`](../three_d/combination_spanner/working.py) · Verified · 4 matches · Build the ring and open spanner from the supplied dimensions.
+- [three_d/cordless_driver](../three_d/cordless_driver/reference.md) · [`helper/three_d/cordless_driver/working.py`](../three_d/cordless_driver/working.py) · Verified · 3 matches · Build a bare pistol-grip tool using the shared shoe, grip and motor with a selectable nose.
 - [three_d/disc](../three_d/disc/reference.md) · [`helper/three_d/disc/working.py`](../three_d/disc/working.py) · Verified · 0 matches · Build the plain disc from the supplied dimensions.
 - [three_d/double_ended_bit](../three_d/double_ended_bit/reference.md) · [`helper/three_d/double_ended_bit/working.py`](../three_d/double_ended_bit/working.py) · Verified · 1 matches · Build the double-ended bit from the supplied dimensions.
 - [three_d/hex_key](../three_d/hex_key/reference.md) · [`helper/three_d/hex_key/working.py`](../three_d/hex_key/working.py) · Verified · 6 matches · Build the l-shaped hex key from the supplied dimensions.

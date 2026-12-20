@@ -7,16 +7,190 @@ taxonomy_14: dewalt
 taxonomy_15: dcf787
 title: DeWalt DCF787 18 V XR impact driver
 model_label: DCF787
+source_model: DCF787N-XJ
+identification_status: workshop_nameplate
 battery_platforms:
   - 18_volt_dewalt_xr
 specifications:
+  type: 1
+  no_load_rpm_max: 2800
+  impacts_per_minute_max: 3200
   hex_drive_mm: 6.35
   max_torque_nm: 170
-note: Driver body with a 6.35 mm hex drive and 170 Nm maximum torque.
+note: The workshop plate identifies an 18 V DCF787 Type 1. The bare tool has a 6.35 mm hex drive, 170 Nm maximum torque and one light below the collar.
 sources:
   - title: DeWalt UK DCF787 manual
     url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF787/1/Instruction_Manual/EN/NA648332_DCF787_T1_GB_XE.pdf#page=3
-    supports: Rated voltage, hex drive and maximum torque.
+    supports: Type 1 technical data and Fig. A. The manual and plate agree on 2800 rpm and 3200 impacts per minute.
+  - title: DeWalt Ireland DCF787N-XJ tool only
+    url: https://www.dewalt.ie/en-ie/product/dcf787n-xj/18v-xr-brushless-impact-driver-tool-only
+    supports: 137 mm length for the battery-free DCF787.
+  - title: DeWalt Asia DCF787N-XJ
+    url: https://asia.dewalt.global/product/dcf787n-xj/18v-xr-brushless-impact-driver-bare-unit
+    supports: Confirms the 137 mm length. The 90 mm height has no usable upright datum. Its 3200 rpm field conflicts with the manual and plate.
+  - title: B&Q DCF787N-XJ bare tool
+    url: https://www.diy.com/departments/dewalt-18v-xr-brushless-cordless-impact-driver-bare-tool-dcf787n-xj/5054905240967_BQ.prd
+    supports: Retail dimensions of 134 by 190 by 60 mm omit the measuring points. Prefer the manufacturer length and owner's calipers.
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
+model_kind: cordless_driver
+model_note: DCF787 Type 1. Calipers give 57.5 mm across the housing and 67 mm across the bare battery mount. The published length is 137 mm. Height, grip, chuck, vent and shoe profiles are photo estimates. No battery or belt hook.
+workshop_views:
+  side:
+    file: PXL_20261220_164903180.jpg
+    view: render_side
+    window: [390, 816, 2010, 3306]
+    observation: The Type 1 plate sits behind the alloy case. A curved trigger projects beyond the rubber grip.
+  front:
+    file: PXL_20261220_164907603.jpg
+    view: render_front
+    window: [405, 648, 1701, 3114]
+    observation: One work light sits below the drive. A yellow lip borders the open battery mount.
+  rear:
+    file: PXL_20261220_164859390.jpg
+    view: render_rear
+    window: [333, 600, 1791, 3510]
+    observation: The round rear cap has a two-line badge and two yellow vents. A small lug extends from the heel.
+photo_comparison:
+  order: [side, front, rear]
+  column_widths_pt: [340, 220, 220]
+  sections:
+    Caliper readings: The motor housing measures 57.5 mm across. The base is 67 mm wide with the battery removed.
+    Photo scale: The 137 mm head spans 503 pixels in the reduced side view. The 722 pixel height suggests 197 mm. Camera perspective affects both measurements.
+    Still approximate: Check the height, trigger clearance and underside before making a holder. The reverse face, labels, sockets and rail details are simplified.
+measurement_basis:
+  head: manufacturer_nominal
+  head_diameter_mm: Owner calipers across the rear motor housing.
+  width_mm: Owner calipers across the bare battery mounting base.
+  width_tolerance_mm: null
+  height: side_photo_estimate
+  side_image_scale: 0.3333333333
+  preview_size_px: [756, 1344]
+  head_x_px: [149, 652]
+  height_y_px: [323, 1045]
+  shoe_x_px: [170, 497]
+  alloy_x_px: [440, 564]
+  trigger_y_px: [590, 681]
+  drive_centre_y_px: 434
+  grip_edges_at_y_800_px: [221, 365]
+  accuracy: reference_only
+  check: [head_length, overall_height, trigger_clearance, shoe_length, shoe_underside, reverse_side]
+parameters:
+  badge: true
+  badge_finish: dark inset
+  housing_profile: single_light
+  plate_code: DCF787
+  interface: hex
+  body_length_mm: 137
+  motor_end_mm: 80
+  height_mm: 197
+  head_diameter_mm: 57.5
+  width_mm: 67
+  shoe_length_mm: 89
+  grip_shift_mm: 6
+  rear_overhang_mm: 0
+  grip_profile:
+    - [27, 11, 51, 35]
+    - [36, 13, 49, 32]
+    - [45, 13, 49, 31]
+    - [55, 13, 50, 31]
+    - [65, 14, 53, 32]
+    - [76, 16, 57, 33]
+    - [88, 19, 60, 32]
+    - [97, 22, 62, 31]
+    - [106, 23, 67, 32]
+    - [115, 22, 67, 33]
+  drive_mm: 6.35
+  housing: yellow
+  accent: dark inset
+run_blender: true
+blender:
+  width: 1080
+  height: 1080
+  samples: 24
+  bevel_mm: 0.31
+  objects:
+    - source: three_d_model/working.glb
+      rotation_deg: [0, 90, 0]
+  views:
+    render:
+      helper: blender/studio
+      eye: [-1, 0.61, 0.33]
+      margin: 1.16
+    render_top: blender/top
+    render_side:
+      helper: blender/studio
+      eye: [1, 0, 0.001]
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye: [0, 1, 0.001]
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye: [0, -1, 0.001]
+      transparent: true
+review_sheet:
+  subtitle: DeWalt 18 V XR brushless impact driver, Type 1, with a 6.35 mm hex drive. Shown without a battery.
+  views:
+    render: CAD render
+    render_side: Plate side
+    render_front: Front
+    render_rear: Rear
+    render_top: Top
+  checks:
+    Published head: body_length_mm
+    Rear housing: head_diameter_mm
+    Bare base: width_mm
+  notes:
+    - Both widths come from calipers on this driver.
+    - Estimated height is 197 mm from the side photograph.
+    - Verify the trigger and shoe recess before designing a holder.
+    - Battery, belt hook and functional mating rails are omitted.
+print_title: DCF787 impact driver
+dimension_note: Height, shoe length and grip profile are estimates.
+side_detail_patterns:
+  - Curved trigger
+  - Lower worklight
+  - [Hammer case, Case skirt]
+  - Hammer case insert
+  - Casting pad
+  - Nose bumper
+  - Quick release collar
+  - Face plate
+  - Rear louvre *
+  - Motor bolt *
+  - Cooling slot *
+  - Reversing switch
+  - Bridge socket
+  - Yellow piping 1
+  - Grip inlay 1
+  - Heel inlay 1
+  - Grip socket *
+  - Upper shoe insert
+  - Lower edge protector 1
+  - Foot vent *
+  - Clip boss
+  - Clip socket
+  - Heel pin
+helpers:
+  three_d: three_d/cordless_driver
+  dimension: dimension/cordless_driver
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Impact
+  primary: DCF787
+  size: 3x2
+  details:
+    - 18 V XR
+    - DeWalt

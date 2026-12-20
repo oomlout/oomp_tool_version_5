@@ -7,6 +7,7 @@ from tool_model import solids
 
 def view(**kwargs):
     sheet = kwargs["sheet"]
+    seams = kwargs.get("seams", [])
     contours, low, high = kwargs["projection"]
     cx, cy = kwargs["centre"]
     scale = kwargs["scale"]
@@ -16,6 +17,10 @@ def view(**kwargs):
             points = (ring - (low + high) / 2) * [scale, -scale] + [cx, cy]
             path = " L".join(f"{x:.3f},{y:.3f}" for x, y in points)
             sheet.path(f"M{path} Z", weight=DETAIL)
+    for line in seams:
+        points = (line - (low + high) / 2) * [scale, -scale] + [cx, cy]
+        path = " L".join(f"{x:.3f},{y:.3f}" for x, y in points)
+        sheet.path(f"M{path}", weight=GUIDE, role="seam")
     return cx-width/2, cy-height/2, cx+width/2, cy+height/2
 
 

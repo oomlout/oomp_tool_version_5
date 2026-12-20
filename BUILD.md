@@ -1,5 +1,7 @@
 # Building the OOMP tool catalogue
 
+See [Blender views and materials](BLENDER.md) for the portable rendering workflow. The tool-specific [finish palette](helper/material/tool_palette.yaml) feeds both SCAD colours and GLB materials. [Printed filament colours](helper/material/palette.yaml) remain independent. Run `python action_make_all.py --render-blender` to rebuild the models, studio images, scenes and contact sheets together.
+
 Run `python action_make_all.py` from this checkout. Use `python working.py` for the local catalogue without native SolidCraft or gallery regeneration. To rebuild one tool, use an OOMP ID substring, for example `python working.py --filter teeny_turner`. The source snapshot and original documents are included, so ordinary builds work offline.
 
 ## Cordless tools and batteries
@@ -9,6 +11,30 @@ Edit the [individual YAML definitions](config/part_details/README.md) or use Add
 Keep an individual pack separate from its retail kit. Keep `capacity_18v_ah` under `specifications` and include `capacity_54v_ah` for FLEXVOLT. Add Item derives the capacity token for the ID. When writing YAML by hand, set the corresponding `taxonomy_5` token too. Keep the product and manual links under `sources`.
 
 Use `model_kind: catalogue` for records awaiting measurements. The pipeline still writes both YAML stages, documents and navigation. To add measured geometry later, set the part's `model_kind`, `parameters` and `model_note` in its declaration and rebuild. Only assign a holder once a corresponding layout exists.
+
+### Bare tools and review sheets
+
+The [cordless body helper](helper/three_d/cordless_driver/reference.md) supplies the grip profile, battery shoe and motor. Keep dimensions and evidence in each part definition. Set `interface` to `hex` or `chuck` to choose the nose. The [drawing helper](helper/dimension/cordless_driver/reference.md) measures the full span from the geometry. The published length runs from the motor back to the drive face and can be shorter than the complete model. Check the shoe, clip and grip on the actual tool before designing a holder.
+
+Run `python action_make_all.py --filter dcf85m --render-blender` to regenerate the [DCF85M review](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/review.png). The CAD body lies on its side for the outline. The Blender recipe rotates it upright. The review stage combines the five named cameras, standalone drawing and three parameter checks once all inputs exist. Without the render flag it reuses existing images. Rerender after geometry edits. The [DCF787](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/review.png) uses the same stages with `--filter dcf787`. Both impact drivers have Blender enabled. DCD778 has provisional Blender views; its generic drill geometry still needs detailed Type 2 modelling. See the [drill and driver guide](DRILL_DRIVER_GUIDE.md) for measurements, side profiles and photo comparisons.
+
+The Geebood FK-XBJ remains a catalogue record with a [field worksheet](parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/measurement.svg). Record the nameplate and battery shoe before using dimensions from any similarly named router.
+
+The [cordless index](parts/CORDLESS_TOOL_TAXONOMY.md) includes twelve modelled batteries. Compare [standard XR](output/pdf/battery_standard_xr.pdf), [POWERSTACK](output/pdf/battery_powerstack.pdf) and [FLEXVOLT](output/pdf/battery_flexvolt.pdf) or open [all twelve at a common scale](output/pdf/battery_all.pdf). These are exterior references. The [DCB1104-GB charger](parts/tool_battery_charger_dewalt_xr_4_amp_dewalt_dcb1104_gb/README.md) remains a catalogue entry.
+
+Run `python action_make_all.py --filter dcb182 --render-blender` for the [4 Ah XR pack](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/README.md). The [battery guide](BATTERY_GUIDE.md) covers online research, the shared slide, seven cameras and the photo comparison. The [batch notes](BATTERY_BATCH_PROGRESS.md) record the evidence and remaining uncertainties for the ten subsequent packs.
+
+Run `python action_make_all.py --render-focus` to refresh the [workbench scene](BLENDER.md#workbench-scene) and rebuild the catalogue using existing individual renders. A full unfiltered `--render-blender` run also builds the workbench.
+
+### Workshop photographs
+
+Keep each original beside the part definition. The populate and OOMP stages carry the view metadata and copy the originals unchanged to the part. For a comparison, give each `workshop_views` entry a matching camera and a display window in original pixels, ordered left, top, right, bottom. The window clips the PDF placement only. The order and notes come from `photo_comparison`.
+
+The [DCF85M comparison](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/comparison.png) uses calipers for the rear housing and shoe widths. On the side photograph at one-third resolution, the head covers about 386 px and the complete tool about 779 px. Using the nominal 100 mm head gives a height near 202 mm, consistent with the provisional 200 mm. The rear tab extends roughly 13 px, suggesting 3–4 mm. Use these proportions to judge the outline. Oblique views and differences in camera distance make them unsuitable for mating clearances.
+
+### OOBB sheet layout
+
+[The sheet adapter](tool_presentation.py) uses the sibling `oomlout_oobb_version_5/presentation/scripts/manual_layout.py` and follows its [technical style](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/presentation/STYLE.md). The catalogue, individual summary pages, photo comparisons and review sheets all use the same base page, fonts, colours, captions and footer. For standalone builds the adapter loads the unmodified [offline copy](source_file/oobb_presentation/manual_layout.py). Refresh that copy from the base when its layout changes. The DeWalt colours belong to the physical tool.
 
 ## Setup
 
@@ -30,8 +56,11 @@ python working.py
 | `working_printed_pieces.py` | Publishes explicitly configured physical pieces after mesh export. Reference models have no printed pieces by default. |
 | `working_svg.py` | Selects views, A4 sheets, outlines, clearance drawings, photo overlays and labels through the local registry. |
 | `working_blender.py` | With `--render-blender`, renders the supported coloured meshes. |
+| `working_focus.py` | Brings the selected models and A4 sheets together in [one Blender scene](output/focus/focus.blend). |
 | `working_action.py` | Builds part pages, the catalogue, taxonomy navigation and the reverse holder index. |
-| `working_contact_sheets.py` | Make All runs this during the documentation stage. It collects existing drawings and renders into a linked book in `output/pdf/`. Install Poppler on PATH for PNG copies of the overview pages. |
+| `working_review.py` | Combines the configured part views, drawing and workshop photographs into review and comparison PNGs. |
+| `working_contact_sheets.py` | Make All collects existing drawings and renders into a linked book in `output/pdf/`. PyMuPDF produces PNG copies of the overview pages. |
+| `working_battery_contact_sheets.py` | Publishes a PDF and PNG for each family and the combined battery comparison. |
 
 Use `--filter` to limit a part build. The global indexes include every active tool with a built part page. Run `python working_contact_sheets.py` to refresh the whole book from available files without invoking CAD or Blender. Each thumbnail links to the tool's comparison page. The contact sheets use reduced previews. For scale printing, use the original SVGs in the part folder.
 

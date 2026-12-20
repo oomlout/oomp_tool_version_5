@@ -49,3 +49,7 @@ The example validates a camera recipe without starting Blender. The worker fits 
 
 - [`helper/blender/settings.py`](../../../helper/blender/settings.py)
 - [`components/render_printed_pieces.py`](../../../components/render_printed_pieces.py)
+- [`helper/blender/pipeline.py`](../../../helper/blender/pipeline.py)
+- [`helper/blender/example.py`](../../../helper/blender/example.py)
+- [`helper/blender/example.yaml`](../../../helper/blender/example.yaml)
+- [`helper/material/palette.yaml`](../../../helper/material/palette.yaml)

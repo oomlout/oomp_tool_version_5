@@ -29,3 +29,7 @@ match:
 dependencies:
   - helper/blender/settings.py
   - components/render_printed_pieces.py
+  - helper/blender/pipeline.py
+  - helper/blender/example.py
+  - helper/blender/example.yaml
+  - helper/material/palette.yaml

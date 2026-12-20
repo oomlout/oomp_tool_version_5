@@ -15,3 +15,21 @@ note: The owner reports a Geebood FK-XBJ router for DeWalt 18 V XR batteries. Co
 holder_required: false
 model_kind: catalogue
 model_note: Overall dimensions and holder fit have yet to be measured.
+print_title: Geebood FK-XBJ
+helpers:
+  measurement: measurement/trim_router
+measurement_status: unverified
+required_measurements:
+  - height_at_recorded_depth_mm
+  - motor_diameter_mm
+  - base_width_and_length_mm
+  - clear_opening_diameter_mm
+  - shoe_width_and_length_mm
+  - collet_size_mm
+sources:
+  - title: Own4Less Rontaly FK-XBJ listing
+    url: https://own4less.co.uk/product/394209/rontaly-fk-xbj-18v-cordless-brushless-14-inch-trim-router-body-only
+    supports: A different brand uses the same code. Its collet, base, dimensions and battery fit cannot be assigned to this tool.
+  - title: Mawiron FK-XBJ listing
+    url: https://www.skelbiu.lt/skelbimai/nauja-akumuliatorine-medienos-freza-mawiron-88841232.html
+    supports: Additional evidence that FK-XBJ alone does not identify a Geebood model.

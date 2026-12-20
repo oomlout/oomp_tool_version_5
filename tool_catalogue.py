@@ -2,6 +2,7 @@
 import argparse
 import os
 import tempfile
+import time
 from pathlib import Path
 
 import yaml
@@ -24,7 +25,16 @@ def write_file(path, content):
             temporary.unlink(missing_ok=True)
             raise
     try:
-        os.replace(temporary, path)
+        # A Windows preview or scanner can briefly hold a freshly read GLB or PNG.
+        # Keep the replacement atomic, and propagate persistent locks or ACL failures.
+        for delay in (0.05, 0.1, 0.25, 0.5, 1, 2, None):
+            try:
+                os.replace(temporary, path)
+                break
+            except PermissionError as error:
+                if delay is None or getattr(error, "winerror", None) not in (5, 32, 33):
+                    raise
+                time.sleep(delay)
     finally:
         temporary.unlink(missing_ok=True)
 
@@ -61,5 +71,6 @@ def cli_options():
     parser = argparse.ArgumentParser(description="Build the OOMP tool catalogue")
     parser.add_argument("--filter", default="", help="Substring of a tool's OOMP ID")
     parser.add_argument("--render-blender", action="store_true", help="Render supported studio models after building their meshes")
+    parser.add_argument("--render-focus", action="store_true", help="Render the workbench scene from published tools and A4 sheets")
     return vars(parser.parse_args())
 

@@ -34,7 +34,10 @@ def identity(part_id, word_count=4):
     return code, " ".join(phrase[:word_count])
 
 
-def action(part_id, heading, package, primary, details, size="1_5x1", word_count=4):
+def action(part_id, heading, package, primary, details, size="1_5x1", word_count=4, **kwargs):
+    stacked = kwargs.get("footer", "inline") == "stacked"
+    if stacked and len(details) > 2:
+        raise ValueError("A stacked footer allows two detail lines")
     if len(details) > 3 or any(not isinstance(t, str) or not t.strip() or not t.isprintable()
                                for t in [heading, package, primary, *details]):
         raise ValueError("Use single printable lines and at most three details")
@@ -49,7 +52,13 @@ def action(part_id, heading, package, primary, details, size="1_5x1", word_count
 
     title_size = fit(heading, 2.55, 21.5)
     package_size = fit(package, 2.1, 34.5 - width(heading, title_size) - 1.2)
-    word_size = fit(phrase, 2.85, 34.5 - width(code, 2.85) - 1.5)
+    if stacked:
+        # Leave room for a wider sans-serif substitute in offline viewers.
+        divider, word_y, code_y = 19.05, 21.65, 24.55
+        word_size = fit(phrase, 2.5, 27)
+    else:
+        divider, word_y, code_y = 21.8, 24.2, 24.2
+        word_size = fit(phrase, 2.85, 34.5 - width(code, 2.85) - 1.5)
     rows = "".join(text(f"detail-{i+1}", v, 15.4+i*2.7, fit(v, 2.15 if i else 2.3))
                    for i, v in enumerate(details))
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w:g}mm" height="{h:g}mm" viewBox="0 0 {w:g} {h:g}">
@@ -61,9 +70,9 @@ def action(part_id, heading, package, primary, details, size="1_5x1", word_count
 {text("package", package, 3.9, package_size, right=True, white=True)}
 {text("primary-1", primary, 11.5, fit(primary, 6.2))}
 {rows}
-<path d="M1.8 21.8H36.3" stroke="#000000" stroke-width="0.22"/>
-{text("bip39", phrase, 24.2, word_size)}
-{text("md5-6", code, 24.2, 2.85, right=True)}
+<path d="M1.8 {divider:g}H36.3" stroke="#000000" stroke-width="0.22"/>
+{text("bip39", phrase, word_y, word_size)}
+{text("md5-6", code, code_y, 2.85, right=True)}
 </g></svg>"""
 
 

@@ -14,7 +14,13 @@ model_note: External body envelope from the OOMP timer record. The holder has cl
 holder_required: true
 print_title: Round black timer, 80 × 30 mm
 clearance_style: holder_profile
+blender:
+  source: three_d_model/working.glb
+  width: 1080
+  height: 720
+  samples: 20
 helpers:
+  blender: blender/studio
   three_d: three_d/coloured_disc
   dimension: dimension/tool_orthographic
   label: label/drawer

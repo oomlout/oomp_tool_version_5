@@ -1,0 +1,57 @@
+badge: true
+badge_finish: dark inset
+housing_profile: single_light
+plate_code: DCF787
+interface: hex
+body_length_mm: 137
+motor_end_mm: 80
+height_mm: 197
+head_diameter_mm: 57.5
+width_mm: 67
+shoe_length_mm: 89
+grip_shift_mm: 6
+rear_overhang_mm: 0
+grip_profile:
+- - 27
+  - 11
+  - 51
+  - 35
+- - 36
+  - 13
+  - 49
+  - 32
+- - 45
+  - 13
+  - 49
+  - 31
+- - 55
+  - 13
+  - 50
+  - 31
+- - 65
+  - 14
+  - 53
+  - 32
+- - 76
+  - 16
+  - 57
+  - 33
+- - 88
+  - 19
+  - 60
+  - 32
+- - 97
+  - 22
+  - 62
+  - 31
+- - 106
+  - 23
+  - 67
+  - 32
+- - 115
+  - 22
+  - 67
+  - 33
+drive_mm: 6.35
+housing: yellow
+accent: dark inset

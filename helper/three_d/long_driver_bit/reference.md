@@ -59,3 +59,6 @@ Verify measurements and clearances before relying on the model for fit.
 - [`helper/dimension/projection.py`](../../../helper/dimension/projection.py)
 - [`working_photo_tools.py`](../../../working_photo_tools.py)
 - [`tool_model.py`](../../../tool_model.py)
+- [`helper/material/tool_palette.yaml`](../../../helper/material/tool_palette.yaml)
+- [`helper/material/settings.py`](../../../helper/material/settings.py)
+- [`helper/blender/pipeline.py`](../../../helper/blender/pipeline.py)

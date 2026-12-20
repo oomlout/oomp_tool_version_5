@@ -1,0 +1,9 @@
+# DCBP518 5 Ah POWERSTACK research
+
+No physical specimen measured. [DeWalt Belgium](https://produits.dewalt.be/fr/produit/dcbp518-xj/18v-xr-batterie-powerstack-50ah) lists 132 × 85 × 64 mm, 18 V 5 Ah and a gauge. A [DeWalt Nordic brochure](https://sht.fi/wp-content/uploads/2024/09/Powerstack_Nordic_2023.pdf#page=9) instead gives 131.4 × 83.4 × 56 mm; [RS sheet](https://docs.rs-online.com/4789/A700000009428056.pdf#page=1) rounds this to 131 × 83 × 56 mm. The disagreement may concern datums or revisions: neither is identified, so the regional listing is used provisionally. Energy 90 Wh is calculated from 18 V × 5 Ah.
+
+[DeWalt Denmark gallery](https://www.dewalt.dk/produkt/dcbp518-xj/18v-xr-powerstack-5ah-batteri) shows the yellow shoulder, ribbed graphite overmould, large XR / POWER STACK badge, black recessed release and blue stripes; it links a Type 2 exploded diagram, but the photographed Type is unconfirmed. The 5 Ah casing is deeper than the 3.5 Ah model and has distinct end ribbing; the fixed 52 mm slide flange is reused without fit verification. Shoulder 45 mm and the slide, underside and gauge detail are visual estimates. A G-suffix variant exists and is not represented. No permission to reproduce reference photos was established.
+
+Searches: `site:dewalt.co.uk dcbp518 dimensions length width height 5 ah`; `dewalt dcbp518 xj 5 powerstack length width height mm image battery`; `dcbp518 5ah powerstack top underside gauge photos`. Accessed 2026-12-20.
+
+Seven views were inspected. The first render had an undersized XR mark; it was enlarged and a yellow badge crown was added before rerendering. The real badge has a curved stripe, and the release well, shoulder moulding, gauge and underside remain simplified. STL is one watertight body at 132 × 85 × 64 mm; GLB is 0.132 × 0.064 × 0.085 m in export axes.

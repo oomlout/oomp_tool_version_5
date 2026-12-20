@@ -6,6 +6,18 @@ from .working import width
 
 
 class DrawerLabels(unittest.TestCase):
+    def test_stacked_footer(self):
+        helper = registry().require("label/drawer")
+        values = read(helper.examples[0])
+        values["footer"] = "stacked"
+        doc = ET.fromstring(helper.run(**values))
+        words = doc.find(".//*[@id='bip39']")
+        code = doc.find(".//*[@id='md5-6']")
+        self.assertGreater(float(code.get("y")) - float(words.get("y")), 2.85)
+        values["details"] = ["one", "two", "three"]
+        with self.assertRaisesRegex(ValueError, "two detail lines"):
+            helper.run(**values)
+
     def test_physical_sizes_and_footer(self):
         helper = registry().require("label/drawer")
         for sample, size in zip(helper.examples, (("38.1mm", "25.4mm"), ("76.2mm", "50.8mm"))):

@@ -6,20 +6,8 @@ import unittest
 from unittest.mock import patch
 
 from helper.blender import pipeline
+from helper.blender.example import prepare
 from working_printed_pieces import render_jobs
-
-
-def write_plate(path):
-    vertices = [(x, y, z) for z in (0, 6) for y in (-10, 10) for x in (-20, 20)]
-    lines = ["solid plate"]
-    for a, b, c, d in ((0, 2, 3, 1), (4, 5, 7, 6), (0, 1, 5, 4),
-                       (1, 3, 7, 5), (3, 2, 6, 7), (2, 0, 4, 6)):
-        for face in ((a, b, c), (a, c, d)):
-            lines.extend(["facet normal 0 0 0", "outer loop"])
-            for index in face:
-                lines.append("vertex %d %d %d" % vertices[index])
-            lines.extend(["endloop", "endfacet"])
-    path.write_text("\n".join(lines + ["endsolid plate", ""]))
 
 
 class TestBlender(unittest.TestCase):
@@ -28,32 +16,8 @@ class TestBlender(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.folder = Path(temp.name) / "test assembly"
         self.folder.mkdir()
-        write_plate(self.folder / "plate.stl")
-        objects = []
-        objects.append({
-            "source": "plate.stl",
-            "material": "teal",
-        })
-        objects.append({
-            "source": "plate.stl",
-            "material": "yellow",
-            "position_mm": [0, 0, 6],
-            "explode_mm": [0, 0, 16],
-        })
-        self.config = {
-            "objects": objects,
-            "views": {
-                "render": "blender/studio",
-                "render_top": "blender/top",
-                "render_exploded": "blender/exploded",
-            },
-            "width": 480,
-            "height": 320,
-            "samples": 4,
-        }
-        self.part = {
-            "blender": self.config,
-        }
+        self.part = prepare(self.folder)
+        self.config = self.part["blender"]
 
     def test_recipe(self):
         job = pipeline.job(part=self.part, folder=self.folder)
@@ -63,6 +27,24 @@ class TestBlender(unittest.TestCase):
         self.config["objects"].pop()
         with self.assertRaisesRegex(ValueError, "separate objects"):
             pipeline.job(part=self.part, folder=self.folder)
+
+    def test_registry_selection_and_glb(self):
+        self.part["helpers"] = {
+            "blender": "blender/printed",
+            "material": "material/steel",
+        }
+        self.part["blender"] = {
+            "source": "plate.stl",
+        }
+        settings = pipeline.job(part=self.part, folder=self.folder)
+        self.assertTrue(settings["views"]["render"]["transparent"])
+        self.assertEqual(settings["objects"][0]["surface"], pipeline.material("steel"))
+        # A glTF input must keep imported materials unless overridden explicitly.
+        (self.folder / "reference.glb").touch()
+        del self.part["helpers"]
+        self.part["blender"]["source"] = "reference.glb"
+        settings = pipeline.job(part=self.part, folder=self.folder)
+        self.assertIsNone(settings["objects"][0]["surface"])
 
     def test_inactive_and_validation(self):
         self.part["run_blender"] = False
@@ -88,7 +70,6 @@ class TestBlender(unittest.TestCase):
 
     @unittest.skipUnless(os.getenv("OOMP_BLENDER_TEST"), "Opt in to the Blender executable test")
     def test_render(self):
-        import shutil
         import struct
 
         output = self.folder / "three_d_model"
@@ -111,5 +92,3 @@ class TestBlender(unittest.TestCase):
         with patch("subprocess.run") as run:
             render_jobs(jobs, root=self.folder)
             run.assert_not_called()
-        if os.getenv("OOMP_BLENDER_PREVIEW"):
-            shutil.copytree(output, Path("build/blender/example"), dirs_exist_ok=True)

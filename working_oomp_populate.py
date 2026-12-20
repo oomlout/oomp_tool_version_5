@@ -147,6 +147,8 @@ def make_record(**kwargs):
         "units": "mm",
         **tool.get("svg_details", {}),
     }
+    if tool["model_kind"] == "cordless_driver":
+        tool["specifications"]["body_length_mm"] = tool["parameters"]["body_length_mm"]
     sources = tool.setdefault("sources", [])
     vertical = any(item.get("title") == "OOBB vertical holder recipe" for item in sources)
     if tool["model_kind"] == "box" and holders and not vertical:

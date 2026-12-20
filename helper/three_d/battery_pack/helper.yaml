@@ -1,0 +1,172 @@
+title: XR slide battery pack
+use: Model the two-tier XR case, clip, release, indicator, label panels and base.
+avoid: a working electrical or mechanical interface is needed.
+result: One external reference body assembled from coloured millimetre segments.
+inputs:
+  case_variant:
+    type: string
+    choices: [ribbed, full_badge, compact_xr, mid_xr, powerstack, powerstack_mid, powerstack_large, flexvolt]
+    default: ribbed
+    description: Select the side grip case or yellow shoulder with a broad badge.
+  compact_artwork:
+    type: string
+    choices: [modern, classic, legacy]
+    default: modern
+    description: Compact side marking layout.
+  case_upper_finish:
+    type: string
+    default: ""
+    description: Compact upper case finish; defaults to accent.
+  gauge_present:
+    type: boolean
+    default: true
+    description: Model a gauge, or an unmarked rear housing.
+  flex_vent_count:
+    type: integer
+    min: 0
+    max: 12
+    default: 0
+    description: Number of visible lower side vent slots in the FLEXVOLT shell.
+  gauge_end:
+    type: string
+    choices: [rear, front]
+    default: rear
+    description: End carrying the charge indicator; front is the thumb release end.
+  slide_shell:
+    type: string
+    default: ""
+    description: Finish for the slide housing; defaults to shell.
+  slide_control:
+    type: string
+    default: ""
+    description: Finish for the latch and release; defaults to accent.
+  terminal_finish:
+    type: string
+    default: ""
+    description: Finish for visible terminal dividers; defaults to dark inset.
+  gauge_housing:
+    type: string
+    default: ""
+    description: Gauge housing finish; defaults to shell.
+  gauge_face:
+    type: string
+    default: ""
+    description: Gauge face finish; defaults to accent.
+  capacity_decimals:
+    type: integer
+    min: 0
+    max: 1
+    default: 1
+    description: Decimal places in the side capacity marking.
+  length_mm:
+    type: number
+    unit: mm
+    min: 105
+    max: 150
+    description: Release end to rear of gauge housing.
+  width_mm:
+    type: number
+    unit: mm
+    min: 60
+    max: 100
+    description: Across the outer side bumpers.
+  height_mm:
+    type: number
+    unit: mm
+    min: 43
+    max: 105
+    description: From feet to release crown.
+  shoulder_mm:
+    type: number
+    unit: mm
+    min: 24
+    max: 85
+    description: Height to the case shoulder below the slide.
+  rail_width_mm:
+    type: number
+    unit: mm
+    min: 45
+    max: 58
+    description: Estimated external width of the upper guide flange.
+  rail_end_mm:
+    type: number
+    unit: mm
+    min: 82
+    max: 105
+    description: Release-end datum to terminal end of slide.
+  latch_x_mm:
+    type: number
+    unit: mm
+    min: 32
+    max: 45
+    description: Centre of the moving yellow catch from the release end.
+  latch_width_mm:
+    type: number
+    unit: mm
+    min: 18
+    max: 30
+    description: Approximate catch width across the pack.
+  contact_offsets_mm:
+    type: array
+    description: Ordered visible slot centre offsets in mm about the centreline.
+  release_width_mm:
+    type: number
+    unit: mm
+    min: 32
+    max: 44
+    description: Width of the thumb paddle.
+  gauge_width_mm:
+    type: number
+    unit: mm
+    min: 30
+    max: 42
+    description: Width of the three-window indicator insert.
+  capacity_ah:
+    type: number
+    unit: Ah
+    min: 1
+    max: 15
+    description: Nominal capacity in Ah at 18 V.
+  capacity_54v_ah:
+    type: number
+    unit: Ah
+    min: 0
+    max: 5
+    default: 0
+    description: FLEXVOLT capacity in Ah at 54 V; zero means derive from the 18 V rating.
+  model_code:
+    type: string
+    description: Short DCB code on the underside identification plaque.
+  shell:
+    type: string
+    default: grip rubber
+    description: Tool palette finish for the shell.
+  accent:
+    type: string
+    default: yellow
+    description: Tool palette finish for the moulded controls and badge.
+match:
+  fields:
+    model_kind: [battery_pack]
+dependencies:
+  - helper/three_d/battery_pack/flexvolt.py
+  - helper/three_d/battery_pack/powerstack_mid.py
+  - helper/three_d/battery_pack/powerstack.py
+  - helper/three_d/battery_pack/mid_xr.py
+  - helper/three_d/battery_pack/compact.py
+  - helper/three_d/battery_pack/compact_classic.py
+  - helper/three_d/battery_pack/compact_legacy.py
+  - helper/three_d/battery_pack/full_badge.py
+  - helper/three_d/battery_pack/slide.py
+  - helper/three_d/battery_pack/markings.py
+  - helper/three_d/cordless_driver/lettering.py
+  - helper/three_d/cordless_driver/single_light.py
+  - helper/three_d/cordless_driver/working.py
+  - helper/three_d/primitives.py
+  - helper/three_d/preview.py
+  - helper/dimension/projection.py
+  - working_photo_tools.py
+  - tool_model.py
+  - helper/material/tool_palette.yaml
+  - helper/material/settings.py
+  - helper/blender/pipeline.py

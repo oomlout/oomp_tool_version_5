@@ -13,15 +13,214 @@ source_model: DCB182-XJ
 battery_platforms:
   - 18_volt_dewalt_xr
 specifications:
+  type: 2
+  nominal_energy_wh: 72
   chemistry: lithium_ion
   capacity_18v_ah: 4
 sources:
   - title: DeWalt UK DCB182-XJ
     url: https://www.dewalt.co.uk/en-gb/product/dcb182-xj/18v-xr-4ah-battery
-    supports: Product range and retail code.
+    supports: 18 V XR platform, DCB182-XJ retail code and three-LED gauge.
   - title: DeWalt UK battery table
     url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
     supports: Voltage and capacity in the DCB182 row.
+  - title: DeWalt DCB182-XJ dimensions
+    url: https://asia.dewalt.global/product/dcb182-xj/18v-xr-4ah-battery
+    supports: Lists length 115 mm, width 80 mm, height 68 mm and mass 0.63 kg. The measuring points and Type are unspecified.
+  - title: DCB182 product sheet at Farnell
+    url: https://www.farnell.com/datasheets/1746856.pdf#page=1
+    supports: Gives 110 mm length, 65 mm height and 0.61 kg. The workshop side view is consistent with both proportions.
+  - title: DCB182 sheet at RS
+    url: https://docs.rs-online.com/c96a/0900766b814654a8.pdf#page=1
+    supports: Gives 105 mm length and 60 mm height without a matching revision or caliper datums.
+identification_status: workshop_nameplate
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
+model_kind: battery_pack
+model_note: DCB182 Type 2. The 115 × 80 × 68 mm reference envelope uses published dimensions. The shoulder, slide and latch are photo estimates. No mating or electrical function is modelled.
+note: The underside reads DCB182, Type 2, 18 V, 4.0 Ah and 72 Wh. The retail suffix identifies the reference listing. This pack has an LED gauge and ribbed side panels.
+measurement_basis:
+  envelope: manufacturer_nominal
+  units: mm
+  tolerance_mm: null
+  shoulder: estimated_from_side
+  slide: estimated_from_top
+  side:
+    preview_size_px: [896, 504]
+    release_and_gauge_x_px: [237, 710]
+    crown_and_base_y_px: [72, 352]
+    shoulder_y_px: 150
+    latch_x_px: 397
+    terminal_end_x_px: 619
+    plaque_starts_x_px: 372
+  top:
+    preview_size_px: [896, 504]
+    gauge_and_release_x_px: [216, 665]
+    case_y_px: [93, 386]
+    flange_y_px: [141, 345]
+    latch_y_px: [195, 294]
+    slot_y_px: [202, 228, 250, 272, 298]
+  check: [outside_length, outside_width, height, shoulder, rail_width, latch_position, latch_travel, contact_end, underside_recess]
+  accuracy: reference_only
+parameters:
+  length_mm: 115
+  width_mm: 80
+  height_mm: 68
+  shoulder_mm: 49
+  rail_width_mm: 52
+  rail_end_mm: 93
+  latch_x_mm: 38
+  latch_width_mm: 24
+  contact_offsets_mm: [-12, -5.5, 0, 5.5, 12]
+  release_width_mm: 41
+  gauge_width_mm: 36
+  capacity_ah: 4
+  model_code: DCB182
+  shell: grip rubber
+  accent: yellow
+helpers:
+  three_d: three_d/battery_pack
+  dimension: dimension/battery_pack
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Battery
+  primary: DCB182
+  size: 3x2
+  details:
+    - 18 V XR
+    - 4.0 Ah
+print_title: DCB182 XR battery
+run_blender: true
+blender:
+  width: 1080
+  height: 1080
+  samples: 24
+  bevel_mm: 0.19
+  objects:
+    - source: three_d_model/working.glb
+      rotation_deg: [0, 0, 0]
+  views:
+    render:
+      helper: blender/studio
+      eye: [-0.67, -1, 0.53]
+      margin: 1.14
+    render_side:
+      helper: blender/studio
+      eye: [0, -1, 0.001]
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye: [0, 1, 0.001]
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye: [-1, 0, 0.001]
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye: [1, 0, 0.001]
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye: [0, 0.001, 1]
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye: [0, 0.001, -1]
+      transparent: true
+review_sheet:
+  subtitle: DeWalt 18 V XR lithium-ion slide pack, Type 2. The workshop label gives 4.0 Ah and 72 Wh.
+  views:
+    render: CAD render
+    render_side: Ribbed side
+    render_rear: Fuel gauge
+    render_top: Slide and catch
+    render_bottom: Underside
+  checks:
+    Length: length_mm
+    Width: width_mm
+    Height: height_mm
+  notes:
+    - All three overall dimensions are published values.
+    - Side ribbing and badge follow the workshop pack.
+    - The 49 mm shoulder height is a photo estimate.
+    - Verify the slide and latch on the physical pack.
+workshop_views:
+  side:
+    file: PXL_20261220_173839500.jpg
+    view: render_side
+    window: [980, 235, 3285, 1665]
+    observation: Five side ribs precede the 4.0 Ah badge. The release hood rises above the slide.
+  opposite:
+    file: PXL_20261220_173846459.jpg
+    view: render_opposite
+    window: [755, 400, 2835, 1695]
+    observation: The ribbed pad changes ends. The opposite badge stays readable.
+  gauge:
+    file: PXL_20261220_173843221.jpg
+    view: render_rear
+    window: [1143, 486, 2682, 1683]
+    observation: Three unlit indicator windows sit to the right of the check button.
+  top:
+    file: PXL_20261220_173849787.jpg
+    view: render_top
+    window: [900, 333, 3078, 1809]
+    observation: The yellow latch is on the right. Five terminal openings face the gauge end.
+  underside:
+    file: PXL_20261220_173854156.jpg
+    view: render_bottom
+    window: [270, 144, 2862, 1908]
+    observation: Four screw bosses surround the skids. The model simplifies the underside plate and recess.
+photo_comparison:
+  layout: landscape
+  order: [side, top, gauge, opposite, underside]
+  sections:
+    Plate: DCB182 Type 2, 18 V, 4.0 Ah and 72 Wh. Both sides have the five-rib grip and the same rating.
+    Published size: DeWalt lists 115 × 80 × 68 mm. The overall dimensions still need a caliper check.
+    Estimated: The latch and rail profiles follow photo proportions. Check physical clearance before making a holder.
+detail_patterns:
+  side:
+    - Lower shell
+    - Deck
+    - Slide core
+    - Guide flange
+    - Release hood
+    - Latch
+    - Panel lip -1
+    - Plaque -1
+    - Grip pad -1
+    - Grip rib -1 *
+  top:
+    - Deck
+    - Release hood
+    - Release paddle
+    - Paddle ridge *
+    - Guide flange
+    - Terminal bridge
+    - Terminal finger *
+    - Latch
+    - Latch rib *
+  gauge:
+    - Lower shell
+    - Gauge housing
+    - Rear rib *
+    - Gauge rim
+    - Check button
+    - Indicator *
+    - Terminal finger *
+  release:
+    - Lower shell
+    - Front rib *
+    - Release hood
+    - Release paddle
+    - Paddle ridge *

@@ -11,17 +11,207 @@ title: DeWalt DCB183 XR battery, 2 Ah at 18 V
 model_label: DCB183
 source_model: DCB183-XJ
 battery_platforms:
-  - 18_volt_dewalt_xr
+- 18_volt_dewalt_xr
 specifications:
   chemistry: lithium_ion
   capacity_18v_ah: 2
+  nominal_energy_wh: 36
 sources:
-  - title: DeWalt UK DCB183-XJ
-    url: https://www.dewalt.co.uk/en-gb/product/dcb183-xj/18v-20ah-xr-li-ion-battery-pack
-    supports: Product range and retail code.
-  - title: DeWalt UK battery table
-    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
-    supports: Voltage and capacity in the DCB183 row.
+- title: DeWalt UK DCB183-XJ
+  url: https://www.dewalt.co.uk/en-gb/product/dcb183-xj/18v-20ah-xr-li-ion-battery-pack
+  supports: Product range and retail code.
+- title: DeWalt UK battery table
+  url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
+  supports: Voltage and capacity in the DCB183 row.
+- title: DeWalt DCB183-XJ regional product information
+  url: https://asia.dewalt.global/product/dcb183-xj/18v-xr-2ah-battery
+  supports: Lists 115 x 80 x 48 mm, 0.366 kg and a three-LED fuel gauge. The case revision and measuring datums
+    are unspecified.
+- title: DeWalt DCB183 older catalogue
+  url: https://www.tescaglobal.com/assets/photo/product/file/TESCA-Dewalt_Catalog.pdf#page=5
+  supports: Lists 110 mm length and 48 mm height; datum and revision are not established.
+- title: Toolstation DCB183-XJ
+  url: https://www.toolstation.com/dewalt-xr-18v-battery/p61382
+  supports: Lists 110 x 80 x 45 mm without dimensional datums; retain the disagreement.
+measurement_basis:
+  envelope: manufacturer_nominal
+  length_mm: 115
+  width_mm: 80
+  height_mm: 48
+  tolerance_mm: null
+  conflict: Other listings give 110 x 80 x 45 mm or 113 x unspecified x 48 mm, without matching datums.
+  accuracy: reference_only
+  notes: No specimen or measurements; slide and casing geometry to be estimated from product photographs.
+  shoulder: 29 mm visual estimate; no physical reading
+  slide: Inherited XR interface approximations; no DCB183 caliper check
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
+model_kind: battery_pack
+model_note: 115 x 80 x 48 mm manufacturer nominal envelope; compact profile, 29 mm shoulder, rails, latch, gauge
+  and underside are visual estimates. Revision and fit are unverified.
+identification_status: manufacturer_product_reference_revision_unconfirmed
+parameters:
+  length_mm: 115
+  width_mm: 80
+  height_mm: 48
+  shoulder_mm: 29
+  rail_width_mm: 52
+  rail_end_mm: 93
+  latch_x_mm: 38
+  latch_width_mm: 24
+  contact_offsets_mm:
+  - -12
+  - -5.5
+  - 0
+  - 5.5
+  - 12
+  release_width_mm: 41
+  gauge_width_mm: 36
+  capacity_ah: 2
+  model_code: DCB183
+  case_variant: compact_xr
+  shell: grip rubber
+  accent: yellow
+  slide_shell: yellow
+  slide_control: dark inset
+  terminal_finish: yellow
+  gauge_housing: yellow
+  gauge_face: dark inset
+helpers:
+  three_d: three_d/battery_pack
+  dimension: dimension/battery_pack
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+blender:
+  width: 1080
+  height: 1080
+  samples: 24
+  bevel_mm: 0.19
+  objects:
+  - source: three_d_model/working.glb
+    rotation_deg:
+    - 0
+    - 0
+    - 0
+  views:
+    render:
+      helper: blender/studio
+      eye:
+      - -0.67
+      - -1
+      - 0.53
+      margin: 1.14
+    render_side:
+      helper: blender/studio
+      eye:
+      - 0
+      - -1
+      - 0.001
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye:
+      - 0
+      - 1
+      - 0.001
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye:
+      - -1
+      - 0
+      - 0.001
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye:
+      - 1
+      - 0
+      - 0.001
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - 1
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - -1
+      transparent: true
+detail_patterns:
+  side:
+  - Lower shell
+  - Shoulder
+  - Deck
+  - Slide core
+  - Guide flange
+  - Release hood
+  - Latch
+  - Compact edge -1
+  - Panel lip -1
+  - Plaque -1
+  - Compact brand field -1
+  top:
+  - Deck
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+  - Guide flange
+  - Terminal bridge
+  - Terminal finger *
+  - Latch
+  - Latch rib *
+  gauge:
+  - Lower shell
+  - Gauge housing
+  - Rear rib *
+  - Gauge rim
+  - Check button
+  - Indicator *
+  - Terminal finger *
+  release:
+  - Lower shell
+  - Front rib *
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Battery
+  primary: DCB183
+  size: 3x2
+  details:
+  - 18 V XR
+  - 2.0 Ah
+print_title: DCB183 XR battery
+run_blender: true
+review_sheet:
+  subtitle: DeWalt DCB183-XJ compact 18 V XR 2 Ah. Reference revision unconfirmed.
+  views:
+    render: CAD render
+    render_side: Compact side
+    render_rear: Fuel gauge
+    render_top: Slide and catch
+    render_bottom: Underside
+  checks:
+    Length: length_mm
+    Width: width_mm
+    Height: height_mm
+  notes:
+  - 115 x 80 x 48 mm from manufacturer listing.
+  - Alternative listings give 110 x 80 x 45 mm.
+  - Shoulder, slide and underside are estimated.
+  - Confirm physical fit before making a holder.

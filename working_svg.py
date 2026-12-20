@@ -66,7 +66,7 @@ def publish_drawings(**kwargs):
         current[name] = sha256(text.encode("utf-8")).hexdigest()
     for name in previous.keys() - current.keys():
         if name not in ("working.svg", "working_a4.svg", "outline.svg", "holder_profile.svg",
-                        "label.svg", "label_drawer.svg", "photo_overlay.svg", "measurements.md"):
+                        "label.svg", "label_drawer.svg", "photo_overlay.svg", "measurements.md", "measurement.svg"):
             continue
         path = folder / name
         if path.is_file() and not path.is_symlink() and sha256(path.read_bytes()).hexdigest() == previous[name]:
@@ -81,6 +81,8 @@ def main(**kwargs):
     for folder, part in records(**kwargs):
         outputs = drawing_outputs(part=part)
         drawings = {}
+        if part.get("helpers", {}).get("measurement"):
+            drawings["measurement.svg"] = select("measurement", part).run(part=part)
         if not outputs:
             publish_drawings(folder=folder, drawings=drawings)
             continue

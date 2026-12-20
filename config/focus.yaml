@@ -1,0 +1,50 @@
+# Positions are table centres in mm. All tools retain their native dimensions.
+width: 3200
+height: 1800
+samples: 48
+camera:
+  span_mm: 790
+  elevation_deg: 54
+  centre_mm: [0, 0, 15]
+mat:
+  centre_mm: [181, 4]
+  size_mm: [380, 462]
+  turn_deg: -3
+  depth_mm: 2.4
+items:
+  - part: tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787
+    centre_mm: [94, 73]
+    turn_deg: -104
+    sheet:
+      centre_mm: [-204, 121]
+      turn_deg: 3
+  - part: tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548
+    centre_mm: [272, 113]
+    turn_deg: 19
+    sheet:
+      centre_mm: [-181, -112]
+      turn_deg: -3
+  - part: tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184
+    centre_mm: [268, -34]
+    turn_deg: 12
+  - part: tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034
+    centre_mm: [261, -162]
+    turn_deg: 18
+  - part: tool_pliers_needle_nose_130_mm_length_blue
+    centre_mm: [51, -119]
+    turn_deg: 192
+  - part: tool_side_cutters_110_mm_length_red
+    centre_mm: [148, -130]
+    turn_deg: 171
+  - part: tool_hex_key_5_mm
+    centre_mm: [152, -1]
+    turn_deg: -14
+    material: steel
+  - part: tool_hex_key_4_mm
+    centre_mm: [159, -5]
+    turn_deg: -14
+    material: steel
+  - part: tool_hex_key_3_mm
+    centre_mm: [165, -9]
+    turn_deg: -14
+    material: steel

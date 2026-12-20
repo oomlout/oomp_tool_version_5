@@ -11,17 +11,224 @@ title: DeWalt DCB184 XR battery, 5 Ah at 18 V
 model_label: DCB184
 source_model: DCB184-XJ
 battery_platforms:
-  - 18_volt_dewalt_xr
+- 18_volt_dewalt_xr
 specifications:
   chemistry: lithium_ion
   capacity_18v_ah: 5
+  nominal_energy_wh: 90
 sources:
-  - title: DeWalt UK DCB184-XJ
-    url: https://www.dewalt.co.uk/en-gb/product/dcb184-xj/18v-xr-5ah-battery
-    supports: Product range and retail code.
-  - title: DeWalt UK battery table
-    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
-    supports: Voltage and capacity in the DCB184 row.
+- title: DeWalt UK DCB184-XJ
+  url: https://www.dewalt.co.uk/en-gb/product/dcb184-xj/18v-xr-5ah-battery
+  supports: Product range and retail code.
+- title: DeWalt UK battery table
+  url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
+  supports: Voltage and capacity in the DCB184 row.
+- title: DeWalt DCB184-XJ product dimensions
+  url: https://asia.dewalt.global/product/dcb184-xj/18v-xr-5ah-battery
+  supports: Lists 115 x 80 x 68 mm and 0.635 kg, three-LED gauge, and says the 5 Ah pack does not increase size
+    over the 4 Ah pack. Datums and case revision unspecified.
+- title: DeWalt catalogue DCB184
+  url: https://www.sjiindia.com/assets/Dewalt_Catalogue_P.pdf#page=7
+  supports: Gives 110 mm length and 65 mm height; conflicts with the regional product listing and does not define
+    datums.
+- title: Mills DCB184-XJ product sheet
+  url: https://public.shopcdn.co.uk/mills/24370/name/DeWalt_DCB184-XJ_18V_XR_5Ah_Battery.pdf/
+  supports: Product photographs show both broad badge and XR slide from several angles; images may show a different
+    cosmetic generation.
+- title: Kaufland DCB184 product gallery
+  url: https://www.kaufland.de/product/303415435/
+  supports: Product gallery includes underside labels; model, market and seller photographs should be checked against
+    each individual image.
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
+model_kind: battery_pack
+model_note: Reference envelope 115 x 80 x 68 mm is a manufacturer listing; shoulder, slide, latch, gauge and case
+  details are estimates. Product images show multiple cosmetic generations; revision is unconfirmed. No mating function
+  is modelled.
+identification_status: manufacturer_product_reference_revision_unconfirmed
+note: 18 V XR lithium-ion 5.0 Ah; nominal 90 Wh calculated as 18 V times 5 Ah. The broad-badge shell follows the
+  manufacturer product images.
+measurement_basis:
+  envelope: manufacturer_nominal
+  units: mm
+  tolerance_mm: null
+  shoulder: inherited_estimate_from_dcb182
+  slide: shared_xr_interface_estimate_not_measured
+  other_details: visual estimate from published product images
+  conflict: Manufacturer page 115 x 80 x 68 mm; older catalogue 110 x unspecified x 65 mm, datums and revision unspecified.
+  accuracy: reference_only
+  check:
+  - outside_length
+  - outside_width
+  - height
+  - shoulder
+  - rail_width
+  - latch_position
+  - latch_travel
+  - underside
+parameters:
+  length_mm: 115
+  width_mm: 80
+  height_mm: 68
+  shoulder_mm: 49
+  rail_width_mm: 52
+  rail_end_mm: 93
+  latch_x_mm: 38
+  latch_width_mm: 24
+  contact_offsets_mm:
+  - -12
+  - -5.5
+  - 0
+  - 5.5
+  - 12
+  release_width_mm: 41
+  gauge_width_mm: 36
+  capacity_ah: 5
+  model_code: DCB184
+  shell: grip rubber
+  accent: yellow
+  capacity_decimals: 0
+  case_variant: full_badge
+  slide_shell: yellow
+  slide_control: dark inset
+  terminal_finish: yellow
+  gauge_housing: yellow
+  gauge_face: dark inset
+helpers:
+  three_d: three_d/battery_pack
+  dimension: dimension/battery_pack
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+blender:
+  width: 1080
+  height: 1080
+  samples: 24
+  bevel_mm: 0.19
+  objects:
+  - source: three_d_model/working.glb
+    rotation_deg:
+    - 0
+    - 0
+    - 0
+  views:
+    render:
+      helper: blender/studio
+      eye:
+      - -0.67
+      - -1
+      - 0.53
+      margin: 1.14
+    render_side:
+      helper: blender/studio
+      eye:
+      - 0
+      - -1
+      - 0.001
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye:
+      - 0
+      - 1
+      - 0.001
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye:
+      - -1
+      - 0
+      - 0.001
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye:
+      - 1
+      - 0
+      - 0.001
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - 1
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - -1
+      transparent: true
+detail_patterns:
+  side:
+  - Lower shell
+  - Shoulder
+  - Deck
+  - Slide core
+  - Guide flange
+  - Release hood
+  - Latch
+  - Upper rim -1
+  - Panel lip -1
+  - Plaque -1
+  - Outer bumper -1
+  top:
+  - Deck
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+  - Guide flange
+  - Terminal bridge
+  - Terminal finger *
+  - Latch
+  - Latch rib *
+  gauge:
+  - Lower shell
+  - Gauge housing
+  - Rear rib *
+  - Gauge rim
+  - Check button
+  - Indicator *
+  - Terminal finger *
+  release:
+  - Lower shell
+  - Front rib *
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Battery
+  primary: DCB184
+  size: 3x2
+  details:
+  - 18 V XR
+  - 5.0 Ah
+print_title: DCB184 XR battery
+run_blender: true
+review_sheet:
+  subtitle: DeWalt DCB184-XJ 18 V XR 5 Ah battery. Reference revision unconfirmed.
+  views:
+    render: CAD render
+    render_side: Broad-badge side
+    render_rear: Fuel gauge
+    render_top: Slide and catch
+    render_bottom: Underside
+  checks:
+    Length: length_mm
+    Width: width_mm
+    Height: height_mm
+  notes:
+  - 'Published envelope: 115 x 80 x 68 mm.'
+  - Other sources list 110 x 65 mm; datums unknown.
+  - Shoulder, slide, gauge and underside are estimates.
+  - Confirm physical fit before making a holder.

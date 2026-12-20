@@ -12,6 +12,7 @@ source_model: DCD778M2T-GB
 battery_platforms:
   - 18_volt_dewalt_xr
 specifications:
+  type: 2
   chuck_mm: 13
   max_torque_nm: 65
 note: Brushless hammer drill with a 13 mm keyless chuck and 65 Nm maximum torque. This record covers the drill
@@ -20,6 +21,184 @@ sources:
   - title: DeWalt UK DCD778M2T-GB
     url: https://www.dewalt.co.uk/en-gb/product/dcd778m2t-gb/18v-xr-brushless-hammer-drill-driver-2-4ah-batteries
     supports: Hammer mode, chuck and torque for the drill in this kit.
+  - title: DCD778 compact hammer drill data sheet
+    url: https://cdn.aabtools.com/datasheets/dewalt-dcd778s2-gb-18v-cordless-compact-hammer-drill-driver-13mm-datasheet-0.pdf#page=1
+    supports: Lists 209 mm overall drill length for the DCD778. Cross-kit reference for the M2T body.
+  - title: DeWalt DCD778S2T-QW product listing
+    url: https://asia.dewalt.global/product/dcd778s2t-qw/18v-xr-brushless-hammer-drill-driver-2-x-15ah-batteries
+    supports: Lists 203 mm product length, 191 mm height and 53 mm depth with unspecified datums; conflicts with the 209 mm data sheet. Do not treat as physical measurements.
+  - title: DeWalt DCD777 and DCD778 Type 2 GB XE manual
+    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCD778M2T/2/Instruction_Manual/EN/NA485253_DCD777_DCD778_T2_GB_XE.pdf
+    supports: Type 2 manual for DCD778; workshop plate confirms DCD778 Type 2, but kit suffix is not established by the plate.
+  - title: DeWalt DCD778M2T Type 2 spare parts
+    url: https://www.powertoolspares.com/dewalt/dcd778m2t-cordless-hammer.m/dcd778m2t-type-2/spares
+    supports: Type 2 parts listing, including chuck and gearcase; kit attribution to specimen unconfirmed.
+  - title: DeWalt DCD777 and DCD778 North American manual
+    url: https://www.dewalt.com/GLOBALBOM/QU/DCD777C2/1/Instruction_Manual/EN/NA384367__DCD777_DCD778_T1_NA.pdf
+    supports: Fig. A identifies the mode collar, speed selector, worklight and keyless chuck; North American Type 1 is a cross-market reference, not confirmation of this specimen's type.
+  - title: DCD778 exploded parts diagram
+    url: https://tashev-galving.com/files/schema/004%20DWT2224.pdf
+    supports: Shows housing, gearbox, chuck and fasteners; unscaled and revision matching is unconfirmed.
+identification_status: workshop_nameplate
+measurement_basis:
+  head: owner_measured
+  body_length: Owner measured 197 mm from rear motor face to chuck nose along drive axis, chuck open with teeth excluded; manufacturer listings give 203 or 209 mm with unspecified or different datums.
+  head_diameter_mm: Owner calipers, 56.5 mm across the motor housing; exact contact station not specified.
+  width_mm: Owner calipers, 66.5 mm outside width of empty battery mount.
+  width_tolerance_mm: null
+  other_dimensions: Preliminary model parameters are illustrative estimates, not physical measurements.
+  accuracy: reference_only
+  check: [overall_height, motor_contact_station, battery_shoe_length, shoe_position, grip, chuck_profile, rail_spacing]
+  photo_review:
+    notes: measurements.md
+    status: generic_profile
+    basis: Use the measured 197 mm along the drive axis independently in each view. These visual checks are approximate and do not set dimensions or tolerances.
+    landmark: Yellow shell to black gearbox, measured forward from the back of the motor.
+    branded_side:
+      file: PXL_20261220_171808928.jpg
+      preview_size_px: [416, 740]
+      rear_joint_nose_x_px: [341, 218, 42]
+    plate_side:
+      file: PXL_20261220_172245308.jpg
+      preview_size_px: [1020, 574]
+      rear_joint_nose_x_px: [297, 519, 809]
+    top:
+      file: PXL_20261220_172249160.jpg
+      preview_size_px: [1020, 574]
+      rear_joint_nose_x_px: [250, 507, 843]
+    estimated_joint_range_mm: [81, 85]
+    as_reviewed_cad:
+      profile: standard
+      yellow_gear_case_end_mm: 103
+      black_collar_start_mm: 102
+      shoe_start_mm: 10
+      metal_nose_end_mm: 196.8
+      jaw_marking_end_mm: 197
+    outstanding:
+      - Recheck the yellow housing transition and shoe position with a square side photograph.
+      - Model the top speed switch, fluted collar, chuck opening and light above the trigger.
+      - Compare asymmetric side panels, rear vents and badge, grip trim and the recessed yellow shoe with its heel lug.
+      - Verify the physical nose datum independently of the cosmetic jaw marking.
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
+model_kind: cordless_driver
+model_note: The nameplate identifies DCD778 Type 2. Owner measured 197 mm rear to chuck nose with jaws open, 56.5 mm across motor and 66.5 mm across empty battery mount. Height, casing, grip, chuck and shoe geometry remain illustrative. Check fit before designing a holder.
+parameters:
+  badge: true
+  badge_finish: yellow
+  interface: chuck
+  body_length_mm: 197
+  motor_end_mm: 89
+  height_mm: 205
+  head_diameter_mm: 56.5
+  width_mm: 66.5
+  shoe_length_mm: 94
+  grip_shift_mm: 18
+  drive_mm: 13
+  housing: yellow
+  accent: dark inset
+run_blender: true
+blender:
+  width: 1080
+  height: 1080
+  samples: 24
+  bevel_mm: 0.31
+  objects:
+    - source: three_d_model/working.glb
+      rotation_deg: [0, 90, 0]
+  views:
+    render:
+      helper: blender/studio
+      eye: [-1, 0.61, 0.33]
+      margin: 1.16
+    render_top: blender/top
+    render_side:
+      helper: blender/studio
+      eye: [-1, 0, 0.001]
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye: [0, 1, 0.001]
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye: [0, -1, 0.001]
+      transparent: true
+workshop_views:
+  side:
+    file: PXL_20261220_171808928.jpg
+    view: render_side
+    window: [180, 1370, 1960, 3270]
+    observation: Branded side, partially obscured grip; no ruler in this view.
+  front:
+    file: PXL_20261220_171819488.jpg
+    view: render_front
+    window: [650, 1150, 1500, 3260]
+    observation: Front view of the chuck and battery shoe; hand obscures grip.
+  rear:
+    file: PXL_20261220_171816191.jpg
+    view: render_rear
+    window: [650, 1050, 1500, 3260]
+    observation: Rear cap and battery shoe; hand obscures grip.
+photo_comparison:
+  order: [side, front, rear]
+  column_widths_pt: [340, 220, 220]
+  sections:
+    Owner readings: 197 mm rear to open chuck nose, 56.5 mm motor width, 66.5 mm empty battery mount width.
+    Published length: 209 mm data sheet; manufacturer listing says 203 mm. Datums differ or are unconfirmed.
+    Still approximate: Height, grip, chuck profile and shoe details remain simplified. This model is not a holder fit.
+review_sheet:
+  subtitle: DeWalt DCD778 Type 2 combi drill, without battery or bit. Geometry provisional.
+  views:
+    render: CAD render
+    render_side: Branded side
+    render_front: Front
+    render_rear: Rear
+    render_top: Top
+  checks:
+    Measured head: body_length_mm
+    Rear housing: head_diameter_mm
+    Bare base: width_mm
+  notes:
+    - Owner measured 197 mm head, 56.5 mm motor and 66.5 mm shoe.
+    - Chuck open; jaw teeth excluded from the head measurement.
+    - Published lengths conflict; height and other dimensions estimated.
+    - Model is provisional and not a holder fit.
+dimension_note: Height and profile remain provisional.
+print_title: DCD778 combi drill
+side_detail_patterns:
+  - Trigger
+  - Thumb rest
+  - Reversing switch
+  - Fastener *
+  - Gear case
+  - Torque collar
+  - Index band
+  - Keyless chuck
+  - Chuck nose
+  - Badge backing
+  - Cooling slot 1 *
+  - Cap screw *
+  - Battery shoe
+  - Foot vent *
+helpers:
+  three_d: three_d/cordless_driver
+  dimension: dimension/cordless_driver
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Drill
+  primary: DCD778
+  size: 3x2
+  details:
+    - 18 V XR
+    - DeWalt

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XR battery elevations · OOMP tools</title><style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(115deg,#ffd6e0,#ffecd2 18%,#fff9c4 33%,#c8f7dc 49%,#c4f1f9 64%,#c3e0ff 78%,#e5d4ff 92%,#ffc8dd) fixed;color:#2d3748;font:16px/1.55 Inter,"Segoe UI",sans-serif}
+main{max-width:1300px;margin:auto;padding:28px 4vw 80px}
+h1,h2,h3{font-family:Poppins,"Segoe UI",sans-serif;line-height:1.15;letter-spacing:-.035em;margin:.3em 0 .6em}h1{font-size:clamp(2.2rem,5vw,3.7rem)}h2{font-size:1.55rem}
+header,article,.bar,section{background:#ffffffdc;border:1px solid #fff;border-radius:24px;padding:24px;box-shadow:0 12px 36px #33457610;overflow-wrap:anywhere}
+header{padding:clamp(22px,3vw,38px);margin:16px 0}header p{max-width:60rem; font-size:1.12rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:18px}
+.bar,nav,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.bar{margin:18px 0;padding:14px 20px}
+a{color:#4f409f;text-underline-offset:4px;font-weight:650}
+button,input,select{min-width:0;max-width:100%;border:1px solid #c8c9de;background:white;padding:10px 16px;color:inherit;font:inherit;border-radius:14px}input{flex:1 1 235px}button{cursor:pointer}button:hover,button.active{color:white;background:#5743b2}
+small,.pill{font-weight:700;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:#5743b2}.pill{float:right;padding:4px 10px;border-radius:20px;background:#ffecd2;color:#843f00}.Verified{background:#c8f7dc;color:#165d44}
+section{margin:16px 0}article{display:flex;flex-direction:column;gap:12px;min-width:0}article p,article h2{margin:0}article .links{margin-top:auto}img,.missing{width:100%;object-fit:contain;height:180px;background:white;border-radius:16px;padding:8px}.missing{display:grid;place-items:center}section img{height:320px}
+pre,code{font:14px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:18px;border-radius:14px;background:#f4f4ff}summary{cursor:pointer;color:#493b93;font-weight:600}li{margin:5px 0}
+[hidden]{display:none!important}#count{margin-left:auto}nav{padding:0 4px}.brand{font-weight:800;letter-spacing:.06em;color:#5140a9;margin-right:auto}
+@media(max-width:600px){main{padding:14px}article,section{padding:16px}button{padding:8px 10px}}
+@media(prefers-contrast:more){article,header,section,.bar{background:white;border-color:#2d3748}}
+
+header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{text-decoration:underline}
+.location{display:block;margin:.45rem 0;overflow-wrap:anywhere;font-size:.87rem}.location code{white-space:normal}
+</style>
+<main><nav><a class="brand" href="../../documentation.html">OOMP tools / Helpers</a>
+<a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>dimension</small><h1>XR battery elevations</h1><p>Draw the side, slide and end details of a horizontally mounted pack.</p><p>Avoid when the tool is a bare driver or the interface needs a fit drawing.</p>
+<strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/dimension/battery_pack/working.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/dimension/cordless_driver/working.py"><code>helper/dimension/cordless_driver/working.py</code></a><a class="location" href="../../../helper/dimension/tool_orthographic/sheet.py"><code>helper/dimension/tool_orthographic/sheet.py</code></a><a class="location" href="../../../helper/dimension/tool_orthographic/working.py"><code>helper/dimension/tool_orthographic/working.py</code></a><a class="location" href="../../../helper/dimension/a4.py"><code>helper/dimension/a4.py</code></a><a class="location" href="../../../helper/dimension/oomlout-LOGO-unshaded-vector.svg"><code>helper/dimension/oomlout-LOGO-unshaded-vector.svg</code></a><a class="location" href="../../../oomp_labels.py"><code>oomp_labels.py</code></a><a class="location" href="../../../bip_39_wordlist.txt"><code>bip_39_wordlist.txt</code></a><a class="location" href="../../../helper/three_d/battery_pack/helper.yaml"><code>helper/three_d/battery_pack/helper.yaml</code></a><a class="location" href="../../../helper/three_d/battery_pack/working.py"><code>helper/three_d/battery_pack/working.py</code></a><a class="location" href="../../../helper/three_d/battery_pack/flexvolt.py"><code>helper/three_d/battery_pack/flexvolt.py</code></a><a class="location" href="../../../helper/three_d/battery_pack/powerstack_mid.py"><code>helper/three_d/battery_pack/powerstack_mid.py</code></a><a class="location" href="../../../helper/three_d/battery_pack/powerstack.py"><code>helper/three_d/battery_pack/powerstack.py</code></a><a class="location" href="../../../helper/three_d/battery_pack/mid_xr.py"><code>helper/three_d/battery_pack/mid_xr.py</code></a><a class="location" href="../../../helper/three_d/battery_pack/compact.py"><code>helper/three_d/battery_pack/compact.py</code></a><a class="location" href="../../../helper/three_d/battery_pack/compact_classic.py"><code>helper/three_d/battery_pack/compact_classic.py</code></a><a class="location" href="../../../helper/three_d/battery_pack/compact_legacy.py"><code>helper/three_d/battery_pack/compact_legacy.py</code></a><a class="location" href="../../../helper/three_d/battery_pack/slide.py"><code>helper/three_d/battery_pack/slide.py</code></a><a class="location" href="../../../helper/three_d/battery_pack/markings.py"><code>helper/three_d/battery_pack/markings.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/lettering.py"><code>helper/three_d/cordless_driver/lettering.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/single_light.py"><code>helper/three_d/cordless_driver/single_light.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/working.py"><code>helper/three_d/cordless_driver/working.py</code></a><a class="location" href="../../../helper/three_d/primitives.py"><code>helper/three_d/primitives.py</code></a><a class="location" href="../../../helper/three_d/preview.py"><code>helper/three_d/preview.py</code></a><a class="location" href="../../../helper/dimension/projection.py"><code>helper/dimension/projection.py</code></a><a class="location" href="../../../working_photo_tools.py"><code>working_photo_tools.py</code></a><a class="location" href="../../../tool_model.py"><code>tool_model.py</code></a><a class="location" href="../../../helper/material/tool_palette.yaml"><code>helper/material/tool_palette.yaml</code></a><a class="location" href="../../../helper/material/settings.py"><code>helper/material/settings.py</code></a><a class="location" href="../../../helper/blender/pipeline.py"><code>helper/blender/pipeline.py</code></a></details></header>
+<nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
+<a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># dimension/battery_pack
+
+Draw the side, slide and end details of a horizontally mounted pack.
+
+Avoid when the tool is a bare driver or the interface needs a fit drawing.
+
+## Source files relative to the project root
+
+- [`helper/dimension/battery_pack/working.py`](working.py)
+
+## Run from the repository root
+
+```sh
+python action_helper.py example dimension/battery_pack
+python action_helper.py test dimension/battery_pack
+python action_helper.py docs dimension/battery_pack
+```
+
+## Example input
+
+```yaml
+part:
+  print_title: XR battery pack
+  oomp_id: tool_battery_pack_example
+  parameters:
+    length_mm: 115
+    width_mm: 80
+    height_mm: 68
+    shoulder_mm: 49
+    rail_width_mm: 52
+    rail_end_mm: 93
+    latch_x_mm: 38
+    latch_width_mm: 24
+    contact_offsets_mm: [-12, -5.5, 0, 5.5, 12]
+    release_width_mm: 41
+    gauge_width_mm: 36
+    capacity_ah: 4
+    model_code: DCB182
+    shell: grip rubber
+    accent: yellow
+  detail_patterns:
+    side:
+      - Lower shell
+      - Deck
+      - Slide core
+      - Guide flange
+      - Release hood
+      - Latch
+      - Panel lip -1
+      - Plaque -1
+      - Grip pad -1
+      - Grip rib -1 *
+    top:
+      - Deck
+      - Release hood
+      - Release paddle
+      - Paddle ridge *
+      - Guide flange
+      - Terminal bridge
+      - Terminal finger *
+      - Latch
+      - Latch rib *
+    gauge:
+      - Lower shell
+      - Gauge housing
+      - Rear rib *
+      - Gauge rim
+      - Check button
+      - Indicator *
+      - Terminal finger *
+    release:
+      - Lower shell
+      - Front rib *
+      - Release hood
+      - Release paddle
+      - Paddle ridge *
+```
+
+## Expected result
+
+Three orthographic projections, with a fourth end view on the A4 sheet.
+
+## Parameters
+
+- part (mapping, required) Battery part with its ID, rating and resolved geometry.
+- label (string, default External tool reference) Reference drawing label.
+- paper (string, default standalone, choices [&#x27;standalone&#x27;, &#x27;a4&#x27;]) Screen or A4 views.
+
+## Selection
+
+```json
+{&quot;fields&quot;: {&quot;model_kind&quot;: [&quot;battery_pack&quot;]}}
+```
+
+## Verification
+
+Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+
+Use the full solid projection for all measured spans. The same foreground clipping and OOBB sheets as the driver hide reverse markings and remove buried edges. The detail_patterns entries follow painting order within each elevation. Plan and side keep the release on the left. The photograph comparison uses independent cameras.
+
+The example checks both SVG formats, visible strokes, four paper views, envelope, scale and print bar. The slide, release and shoulder are reference shapes only.
+
+## Local dependencies
+
+- [`helper/dimension/cordless_driver/working.py`](../../../helper/dimension/cordless_driver/working.py)
+- [`helper/dimension/tool_orthographic/sheet.py`](../../../helper/dimension/tool_orthographic/sheet.py)
+- [`helper/dimension/tool_orthographic/working.py`](../../../helper/dimension/tool_orthographic/working.py)
+- [`helper/dimension/a4.py`](../../../helper/dimension/a4.py)
+- [`helper/dimension/oomlout-LOGO-unshaded-vector.svg`](../../../helper/dimension/oomlout-LOGO-unshaded-vector.svg)
+- [`oomp_labels.py`](../../../oomp_labels.py)
+- [`bip_39_wordlist.txt`](../../../bip_39_wordlist.txt)
+- [`helper/three_d/battery_pack/helper.yaml`](../../../helper/three_d/battery_pack/helper.yaml)
+- [`helper/three_d/battery_pack/working.py`](../../../helper/three_d/battery_pack/working.py)
+- [`helper/three_d/battery_pack/flexvolt.py`](../../../helper/three_d/battery_pack/flexvolt.py)
+- [`helper/three_d/battery_pack/powerstack_mid.py`](../../../helper/three_d/battery_pack/powerstack_mid.py)
+- [`helper/three_d/battery_pack/powerstack.py`](../../../helper/three_d/battery_pack/powerstack.py)
+- [`helper/three_d/battery_pack/mid_xr.py`](../../../helper/three_d/battery_pack/mid_xr.py)
+- [`helper/three_d/battery_pack/compact.py`](../../../helper/three_d/battery_pack/compact.py)
+- [`helper/three_d/battery_pack/compact_classic.py`](../../../helper/three_d/battery_pack/compact_classic.py)
+- [`helper/three_d/battery_pack/compact_legacy.py`](../../../helper/three_d/battery_pack/compact_legacy.py)
+- [`helper/three_d/battery_pack/slide.py`](../../../helper/three_d/battery_pack/slide.py)
+- [`helper/three_d/battery_pack/markings.py`](../../../helper/three_d/battery_pack/markings.py)
+- [`helper/three_d/cordless_driver/lettering.py`](../../../helper/three_d/cordless_driver/lettering.py)
+- [`helper/three_d/cordless_driver/single_light.py`](../../../helper/three_d/cordless_driver/single_light.py)
+- [`helper/three_d/cordless_driver/working.py`](../../../helper/three_d/cordless_driver/working.py)
+- [`helper/three_d/primitives.py`](../../../helper/three_d/primitives.py)
+- [`helper/three_d/preview.py`](../../../helper/three_d/preview.py)
+- [`helper/dimension/projection.py`](../../../helper/dimension/projection.py)
+- [`working_photo_tools.py`](../../../working_photo_tools.py)
+- [`tool_model.py`](../../../tool_model.py)
+- [`helper/material/tool_palette.yaml`](../../../helper/material/tool_palette.yaml)
+- [`helper/material/settings.py`](../../../helper/material/settings.py)
+- [`helper/blender/pipeline.py`](../../../helper/blender/pipeline.py)
+</pre></nav>
+<section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="XR battery elevations" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a></div><p>Three orthographic projections, with a fourth end view on the A4 sheet.</p>
+<pre>python action_helper.py example dimension/battery_pack
+python action_helper.py test dimension/battery_pack</pre></section>
+<section><h2>Parameters</h2><ul><li>part (mapping, required) Battery part with its ID, rating and resolved geometry.</li><li>label (string, default External tool reference) Reference drawing label.</li><li>paper (string, default standalone, choices [&#x27;standalone&#x27;, &#x27;a4&#x27;]) Screen or A4 views.</li></ul><h2>Verification</h2><p>Use the full solid projection for all measured spans. The same foreground clipping and OOBB sheets as the driver hide reverse markings and remove buried edges. The detail_patterns entries follow painting order within each elevation. Plan and side keep the release on the left. The photograph comparison uses independent cameras.
+
+The example checks both SVG formats, visible strokes, four paper views, envelope, scale and print bar. The slide, release and shoulder are reference shapes only.</p></section>
+<section id="usage"><h2>Used by</h2><details><summary>12 matches</summary><ul><li><a href="../../../parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/">tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548</a></li><li><a href="../../../parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_6_amp_hour_dewalt_dcb546/">tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_6_amp_hour_dewalt_dcb546</a></li><li><a href="../../../parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_9_amp_hour_dewalt_dcb547/">tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_9_amp_hour_dewalt_dcb547</a></li><li><a href="../../../parts/tool_battery_pack_18_volt_dewalt_xr_1_3_amp_hour_dewalt_dcb185/">tool_battery_pack_18_volt_dewalt_xr_1_3_amp_hour_dewalt_dcb185</a></li><li><a href="../../../parts/tool_battery_pack_18_volt_dewalt_xr_1_5_amp_hour_dewalt_dcb181/">tool_battery_pack_18_volt_dewalt_xr_1_5_amp_hour_dewalt_dcb181</a></li><li><a href="../../../parts/tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034/">tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034</a></li><li><a href="../../../parts/tool_battery_pack_18_volt_dewalt_xr_2_amp_hour_dewalt_dcb183/">tool_battery_pack_18_volt_dewalt_xr_2_amp_hour_dewalt_dcb183</a></li><li><a href="../../../parts/tool_battery_pack_18_volt_dewalt_xr_3_5_amp_hour_powerstack_dewalt_dcbp318/">tool_battery_pack_18_volt_dewalt_xr_3_5_amp_hour_powerstack_dewalt_dcbp318</a></li><li><a href="../../../parts/tool_battery_pack_18_volt_dewalt_xr_3_amp_hour_dewalt_dcb187/">tool_battery_pack_18_volt_dewalt_xr_3_amp_hour_dewalt_dcb187</a></li><li><a href="../../../parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/">tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182</a></li><li><a href="../../../parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/">tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184</a></li><li><a href="../../../parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/">tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518</a></li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
+const buttons = document.querySelectorAll('[data-mode]');
+let mode = "Helpers";
+function filter(){
+  const terms = document.querySelector('#find').value.toLowerCase().trim().split(/\s+/);
+  const category = document.querySelector('#category').value;
+  let count = 0;
+  for(const card of cards){
+    card.hidden = (category && card.dataset.category !== category) ||
+                  !terms.every(w => card.dataset.text.includes(w));
+    if(!card.hidden) count++;
+    for(const pane of card.querySelectorAll('[data-pane]')){
+      pane.hidden = !pane.dataset.pane.split(' ').includes(mode);
+    }
+  }
+  document.querySelector('#count').textContent = count + " of " + cards.length;
+}
+if(document.querySelector('#find')){
+  for(const button of buttons) button.onclick = () => {
+    mode = button.dataset.mode;
+    for(const other of buttons){
+      other.classList.toggle('active', other === button);
+      other.setAttribute('aria-pressed', String(other === button));
+    }
+    filter();
+  };
+  document.querySelector('#find').oninput = filter;
+  document.querySelector('#category').onchange = filter;
+  filter();
+}
+for(const button of document.querySelectorAll('[data-copy]')){
+  button.onclick = async () => {
+    const source = button.nextElementSibling;
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+      button.textContent = 'Copied';
+    } catch {
+      source.hidden = false;
+      const range = document.createRange();
+      range.selectNodeContents(source);
+      window.getSelection().removeAllRanges();
+      window.getSelection().addRange(range);
+      button.textContent = 'Selected · press Ctrl+C';
+    }
+  };
+}
+</script></html>

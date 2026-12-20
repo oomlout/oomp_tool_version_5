@@ -1,0 +1,29 @@
+length_mm: 110
+width_mm: 80
+height_mm: 45
+shoulder_mm: 26
+rail_width_mm: 52
+rail_end_mm: 93
+latch_x_mm: 38
+latch_width_mm: 24
+contact_offsets_mm:
+- -12
+- -5.5
+- 0
+- 5.5
+- 12
+release_width_mm: 41
+gauge_width_mm: 36
+capacity_ah: 1.5
+model_code: DCB181
+shell: grip rubber
+accent: yellow
+case_variant: compact_xr
+slide_shell: grip rubber
+slide_control: yellow
+terminal_finish: grip rubber
+gauge_housing: yellow
+gauge_face: dark inset
+compact_artwork: classic
+case_upper_finish: grip rubber
+gauge_present: false

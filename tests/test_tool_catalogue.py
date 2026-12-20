@@ -4,12 +4,36 @@ from pathlib import Path
 import pytest
 import trimesh
 import yaml
+from PIL import Image
 
 import working
 import working_oomp
+import working_review
+import tool_catalogue
 from tool_catalogue import ROOT, read_yaml, records
 from working_oomp_populate import holder_members
 from working_tool_declarations import get_tools
+
+
+def test_short_windows_preview_lock_keeps_previous_file(tmp_path, monkeypatch):
+    path = tmp_path / "preview.png"
+    path.write_bytes(b"previous")
+    replace = tool_catalogue.os.replace
+    attempts = []
+
+    def retry_once(source, target):
+        attempts.append(target)
+        assert path.read_bytes() == b"previous"
+        if len(attempts) == 1:
+            error = PermissionError("Preview in use")
+            error.winerror = 32
+            raise error
+        replace(source, target)
+
+    monkeypatch.setattr(tool_catalogue.os, "replace", retry_once)
+    tool_catalogue.write_file(path, b"updated")
+    assert attempts == [path, path]
+    assert path.read_bytes() == b"updated"
 
 
 def test_numbered_taxonomy_and_catalogue_ids():
@@ -48,10 +72,155 @@ def test_cordless_populate_and_publication(tmp_path):
         assert f"({folder.name}/README.md)" in guide
         assert (folder / "README.md").is_file()
         assert not part["holders"]
-        assert not part["oobb_details"]["run_scad"]
-        assert not (folder / "working.svg").exists()
-        assert {path.name for path in folder.iterdir()} == {"README.md", "working.yaml"}
-        assert "![" not in (folder / "README.md").read_text(encoding="utf-8")
+        model = part["taxonomy_15"]
+        lengths = {
+            "dcf85m": 100,
+            "dcf787": 137,
+            "dcd778": 197,
+        }
+        if model in lengths:
+            assert part["oobb_details"]["run_scad"]
+            assert part["model_kind"] == "cordless_driver"
+            assert part["helpers"]["dimension"] == "dimension/cordless_driver"
+            assert part["helpers"]["three_d"] == "three_d/cordless_driver"
+            assert part["parameters"]["body_length_mm"] == lengths[model]
+            assert part.get("run_blender", True)
+            for name in ("working_a4", "working", "label_drawer", "outline"):
+                assert (folder / (name + ".svg")).is_file()
+            assert trimesh.load_mesh(folder / "three_d_model/working.stl").is_volume
+            assert not (folder / "review.png").exists()
+            if model in ("dcf85m", "dcf787"):
+                sheet_text = (folder / "working_a4.svg").read_text(encoding="utf-8")
+                components = part["oobb_details"]["segments"]
+                cap = next(item for item in components if item["name"] == "Rear cap")
+                shoe = next(item for item in components if item["name"] == "Battery shoe")
+                if model == "dcf787":
+                    assert all(label in sheet_text for label in ("57.5 REAR", "67 BASE", "137 OVERALL"))
+                    assert cap["r2"]*2 == 57.5
+                    surround = next(item for item in components if item["name"] == "Foot surround")
+                    across = [v[2] for v in surround["vertices"]]
+                    assert max(across) - min(across) == 67
+                    assert sum(c["name"].startswith("LED ") for c in components) == 1
+                    assert part["specifications"]["type"] == 1
+                else:
+                    assert all(label in sheet_text for label in ("63 REAR", "77 BASE", "104 OVERALL"))
+                    for component, width in ((cap, 63), (shoe, 77)):
+                        across = [v[2] for v in component["vertices"]]
+                        assert max(across) - min(across) == width
+                for item in part["workshop_views"].values():
+                    source = ROOT / "config/part_details" / folder.name / item["file"]
+                    assert (folder / item["file"]).read_bytes() == source.read_bytes()
+                for name in part["review_sheet"]["views"]:
+                    path = folder / "three_d_model" / (name + ".png")
+                    Image.new("RGB", (20, 20), "grey").save(path)
+                working_review.publish(folder=folder, part=part)
+                with Image.open(folder / "review.png") as sheet:
+                    assert sheet.size == (1800, 1350)
+                    sheet.verify()
+                with Image.open(folder / "comparison.png") as sheet:
+                    assert sheet.size == (2160, 1620)
+                    sheet.verify()
+        elif model in ("dcbp318", "dcbp518", "dcb546", "dcb547", "dcb548"):
+            expected_geometry = {
+                "dcbp318": (120, 77, 55),
+                "dcbp518": (132, 85, 64),
+                "dcb546": (123, 82, 91),
+                "dcb547": (138, 86, 98),
+                "dcb548": (138, 86, 98),
+            }
+            assert part["model_kind"] == "battery_pack"
+            assert part["oobb_details"]["run_scad"] and part["run_blender"]
+            mesh = trimesh.load_mesh(folder / "three_d_model/working.stl")
+            assert mesh.is_volume and len(mesh.split()) == 1
+            assert mesh.extents.tolist() == pytest.approx(expected_geometry[model])
+            if model.startswith("dcb5"):
+                assert part["parameters"]["gauge_end"] == "front"
+                assert part["parameters"]["capacity_ah"] == 3 * part["parameters"]["capacity_54v_ah"]
+            for name in ("working_a4", "working", "label_drawer", "outline"):
+                assert (folder / (name + ".svg")).is_file()
+        elif model == "dcbp034":
+            assert part["model_kind"] == "battery_pack"
+            assert part["parameters"]["case_variant"] == "powerstack"
+            assert part["parameters"]["capacity_ah"] == 1.7
+            mesh = trimesh.load_mesh(folder / "three_d_model/working.stl")
+            assert mesh.is_volume and mesh.extents.tolist() == pytest.approx([107, 65, 57])
+        elif model == "dcb187":
+            assert part["model_kind"] == "battery_pack"
+            assert part["parameters"]["case_variant"] == "mid_xr"
+            assert part["parameters"]["capacity_ah"] == 3
+            mesh = trimesh.load_mesh(folder / "three_d_model/working.stl")
+            assert mesh.is_volume and mesh.extents.tolist() == pytest.approx([132, 84, 57])
+        elif model == "dcb185":
+            assert part["model_kind"] == "battery_pack"
+            assert part["parameters"]["compact_artwork"] == "legacy"
+            assert part["parameters"]["gauge_present"] is False
+            assert part["parameters"]["capacity_ah"] == 1.3
+            mesh = trimesh.load_mesh(folder / "three_d_model/working.stl")
+            assert mesh.is_volume and mesh.extents.tolist() == pytest.approx([110, 80, 45])
+        elif model == "dcb181":
+            assert part["model_kind"] == "battery_pack"
+            assert part["parameters"]["gauge_present"] is False
+            assert part["parameters"]["capacity_ah"] == 1.5
+            assert part["specifications"]["nominal_energy_wh"] == 27
+            assert not any(item["name"].startswith("Indicator ") for item in part["oobb_details"]["segments"])
+            mesh = trimesh.load_mesh(folder / "three_d_model/working.stl")
+            assert mesh.is_volume and mesh.extents.tolist() == pytest.approx([110, 80, 45])
+        elif model == "dcb183":
+            assert part["model_kind"] == "battery_pack"
+            assert part["oobb_details"]["run_scad"] and part["run_blender"]
+            assert part["parameters"]["case_variant"] == "compact_xr"
+            assert part["parameters"]["capacity_ah"] == 2
+            assert part["specifications"]["nominal_energy_wh"] == 36
+            mesh = trimesh.load_mesh(folder / "three_d_model/working.stl")
+            assert mesh.is_volume and len(mesh.split()) == 1
+            assert mesh.extents.tolist() == pytest.approx([115, 80, 48])
+            for name in ("working_a4", "working", "label_drawer", "outline"):
+                assert (folder / (name + ".svg")).is_file()
+        elif model == "dcb184":
+            assert part["model_kind"] == "battery_pack"
+            assert part["oobb_details"]["run_scad"] and part["run_blender"]
+            assert part["parameters"]["case_variant"] == "full_badge"
+            assert part["parameters"]["capacity_ah"] == 5
+            assert part["specifications"]["nominal_energy_wh"] == 90
+            mesh = trimesh.load_mesh(folder / "three_d_model/working.stl")
+            assert mesh.is_volume and len(mesh.split()) == 1
+            assert mesh.extents.tolist() == pytest.approx([115, 80, 68])
+            for name in ("working_a4", "working", "label_drawer", "outline"):
+                assert (folder / (name + ".svg")).is_file()
+        elif model == "dcb182":
+            assert part["model_kind"] == "battery_pack"
+            assert part["oobb_details"]["run_scad"] and part["run_blender"]
+            spec = part["specifications"]
+            assert spec["type"] == 2
+            assert spec["capacity_18v_ah"] == part["parameters"]["capacity_ah"] == 4
+            assert spec["nominal_energy_wh"] == 18 * spec["capacity_18v_ah"]
+            for name in ("working_a4", "working", "label_drawer", "outline"):
+                assert (folder / (name + ".svg")).is_file()
+            mesh = trimesh.load_mesh(folder / "three_d_model/working.stl")
+            assert mesh.is_volume and len(mesh.split()) == 1
+            assert mesh.extents.tolist() == pytest.approx([115, 80, 68])
+            assert len(part["workshop_views"]) == 5
+            for item in part["workshop_views"].values():
+                source = ROOT / "config/part_details" / folder.name / item["file"]
+                assert (folder / item["file"]).read_bytes() == source.read_bytes()
+            for name in part["blender"]["views"]:
+                path = folder / "three_d_model" / (name + ".png")
+                Image.new("RGB", (20, 20), "grey").save(path)
+            working_review.publish(folder=folder, part=part)
+            for name, size in (("review", (1800, 1350)), ("comparison", (2160, 1620))):
+                with Image.open(folder / (name + ".png")) as sheet:
+                    assert sheet.size == size
+                    sheet.verify()
+        elif model == "fk_xbj":
+            assert not part["oobb_details"]["run_scad"]
+            assert not (folder / "three_d_model").exists()
+            assert "Not to scale" in (folder / "measurement.svg").read_text(encoding="utf-8")
+            assert "measurement.svg" in (folder / "README.md").read_text(encoding="utf-8")
+        else:
+            assert not part["oobb_details"]["run_scad"]
+            allowed = {"README.md", "working.yaml"}
+            assert {path.name for path in folder.iterdir()} == allowed
+            assert "![" not in (folder / "README.md").read_text(encoding="utf-8")
         parts[part["taxonomy_15"]] = part
 
     expected = {

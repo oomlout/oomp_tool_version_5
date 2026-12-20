@@ -5,8 +5,20 @@ import manifold3d as manifold
 import numpy as np
 import trimesh
 
-from tool_catalogue import records, write_file
-from working_photo_tools import MATERIALS, bevel_panel, expand_sleeve, expand_stroke
+from functools import lru_cache
+
+from helper.blender.pipeline import material as resolve_material
+from tool_catalogue import ROOT, read_yaml, records, write_file
+from working_photo_tools import bevel_panel, expand_sleeve, expand_stroke
+
+
+@lru_cache(maxsize=1)
+def tool_palette():
+    return read_yaml(ROOT / "helper/material/tool_palette.yaml")
+
+
+def finish(name):
+    return resolve_material(tool_palette().get(name, name))
 
 
 def expanded_sections(segments):
@@ -75,7 +87,7 @@ def scad_source(**kwargs):
         position = json.dumps(section["pos"])
         rotation = json.dumps(section["rot"])
         if "material" in section:
-            rgb, _, _ = MATERIALS[section["material"]]
+            rgb = finish(section["material"])["rgb"]
             lines.append(f'    // {section["name"]}')
             lines.append(f'    color({[round(channel / 255, 4) for channel in rgb]})')
         lines.append(f"    translate({position}) rotate({rotation})")
@@ -111,15 +123,13 @@ def coloured_scene(**kwargs):
         geometry = piece.to_mesh()
         mesh = trimesh.Trimesh(vertices=geometry.vert_properties[:, :3], faces=geometry.tri_verts)
         material = section["material"]
-        rgb, metallic, roughness = MATERIALS[material]
-        # The swatches are sRGB. glTF base-colour factors are linear.
-        swatch = np.asarray(rgb, dtype=float) / 255
-        linear = np.where(swatch <= 0.04045, swatch / 12.92, ((swatch + .055) / 1.055) ** 2.4)
+        surface = finish(material)
+        linear = np.asarray(surface["linear"])
         mesh.visual = trimesh.visual.TextureVisuals(material=trimesh.visual.material.PBRMaterial(
             name=material,
             baseColorFactor=[*np.rint(linear * 255).astype(int), 255],
-            metallicFactor=metallic,
-            roughnessFactor=roughness,
+            metallicFactor=surface["metallic"],
+            roughnessFactor=surface["roughness"],
         ))
         mesh.apply_transform(transform)
         scene.add_geometry(mesh, node_name=section["name"], geom_name=section["name"])

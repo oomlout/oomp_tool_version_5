@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Printed piece · Project Base</title><style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(115deg,#ffd6e0,#ffecd2 18%,#fff9c4 33%,#c8f7dc 49%,#c4f1f9 64%,#c3e0ff 78%,#e5d4ff 92%,#ffc8dd) fixed;color:#2d3748;font:16px/1.55 Inter,"Segoe UI",sans-serif}
+<title>Printed piece · OOMP tools</title><style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(115deg,#ffd6e0,#ffecd2 18%,#fff9c4 33%,#c8f7dc 49%,#c4f1f9 64%,#c3e0ff 78%,#e5d4ff 92%,#ffc8dd) fixed;color:#2d3748;font:16px/1.55 Inter,"Segoe UI",sans-serif}
 main{max-width:1300px;margin:auto;padding:28px 4vw 80px}
 h1,h2,h3{font-family:Poppins,"Segoe UI",sans-serif;line-height:1.15;letter-spacing:-.035em;margin:.3em 0 .6em}h1{font-size:clamp(2.2rem,5vw,3.7rem)}h2{font-size:1.55rem}
 header,article,.bar,section{background:#ffffffdc;border:1px solid #fff;border-radius:24px;padding:24px;box-shadow:0 12px 36px #33457610;overflow-wrap:anywhere}
@@ -19,10 +19,10 @@ pre,code{font:14px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:any
 header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{text-decoration:underline}
 .location{display:block;margin:.45rem 0;overflow-wrap:anywhere;font-size:.87rem}.location code{white-space:normal}
 </style>
-<main><nav><a class="brand" href="../../documentation.html">Project Base / Helpers</a>
+<main><nav><a class="brand" href="../../documentation.html">OOMP tools / Helpers</a>
 <a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
 <a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>blender</small><h1>Printed piece</h1><p>Show a printed STL on a transparent background.</p><p>Avoid when a perspective camera or a dimensioned drawing is required.</p>
-<strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/blender/printed/working.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/blender/settings.py"><code>helper/blender/settings.py</code></a><a class="location" href="../../../components/render_printed_pieces.py"><code>components/render_printed_pieces.py</code></a></details></header>
+<strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/blender/printed/working.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/blender/settings.py"><code>helper/blender/settings.py</code></a><a class="location" href="../../../components/render_printed_pieces.py"><code>components/render_printed_pieces.py</code></a><a class="location" href="../../../helper/blender/pipeline.py"><code>helper/blender/pipeline.py</code></a><a class="location" href="../../../helper/blender/example.py"><code>helper/blender/example.py</code></a><a class="location" href="../../../helper/blender/example.yaml"><code>helper/blender/example.yaml</code></a><a class="location" href="../../../helper/material/palette.yaml"><code>helper/material/palette.yaml</code></a></details></header>
 <nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
 <a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># blender/printed
 
@@ -75,6 +75,10 @@ The example validates a camera recipe without starting Blender. The worker fits 
 
 - [`helper/blender/settings.py`](../../../helper/blender/settings.py)
 - [`components/render_printed_pieces.py`](../../../components/render_printed_pieces.py)
+- [`helper/blender/pipeline.py`](../../../helper/blender/pipeline.py)
+- [`helper/blender/example.py`](../../../helper/blender/example.py)
+- [`helper/blender/example.yaml`](../../../helper/blender/example.yaml)
+- [`helper/material/palette.yaml`](../../../helper/material/palette.yaml)
 </pre></nav>
 <section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="Printed piece" src="examples/01_typical/preview.png">examples/01_typical/input.yaml</a></div><p>Orthographic camera, lighting and framing instructions for the Blender worker.</p>
 <pre>python action_helper.py example blender/printed

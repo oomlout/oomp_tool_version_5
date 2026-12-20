@@ -11,14 +11,204 @@ title: DeWalt DCB187 XR battery, 3 Ah at 18 V
 model_label: DCB187
 source_model: DCB187
 battery_platforms:
-  - 18_volt_dewalt_xr
+- 18_volt_dewalt_xr
 specifications:
   chemistry: lithium_ion
   capacity_18v_ah: 3
+  nominal_energy_wh: 54
 sources:
-  - title: DeWalt UK battery table
-    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
-    supports: Voltage and capacity in the DCB187 row.
+- title: DeWalt UK battery table
+  url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
+  supports: Voltage and capacity in the DCB187 row.
+- title: DeWalt DCB187-XJ product information
+  url: https://asia.dewalt.global/product/dcb187-xj/18v-30ah-soc-battery
+  supports: Lists 132 x 84 x 57 mm, 0.54 kg and a charge indicator, without datums or a specified Type.
+- title: DCB187-XJ retailer photographs and dimensions
+  url: https://scule-dewalt.ro/produs.php?pid=838
+  supports: Black compact shell, yellow release and side badge; lists 133 x 84 x 51 mm with unclear axis labels
+    and datum.
+- title: ToolMax DCB187-XJ
+  url: https://www.toolmax.nl/dewalt-dcb187-xj-accu-18v-3-0ah-xr-li-ion.html
+  supports: Lists 110 mm length and 69 mm height, conflicting with manufacturer dimensions; measuring points unspecified.
+measurement_basis:
+  length_mm: 132
+  width_mm: 84
+  height_mm: 57
+  units: mm
+  tolerance_mm: null
+  provenance: DeWalt regional product listing, with no physical specimen or identified measuring datums.
+  uncertainty: Retailer lists 133 x 84 x 51 mm or 110 x 69 mm with unclear datums; Type and shape details unconfirmed.
+  envelope: manufacturer_nominal
+  shoulder: 38 mm estimated from case appearance and inherited slide height
+  slide: Inherited XR slide stations; no physical verification
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
+model_kind: battery_pack
+model_note: Manufacturer nominal 132 x 84 x 57 mm, with conflicting retailer data. Mid-height case, 38 mm shoulder,
+  rails, latch, gauge and underside estimated; no physical specimen.
+identification_status: manufacturer_reference_revision_unconfirmed
+parameters:
+  length_mm: 132
+  width_mm: 84
+  height_mm: 57
+  shoulder_mm: 38
+  rail_width_mm: 52
+  rail_end_mm: 93
+  latch_x_mm: 38
+  latch_width_mm: 24
+  contact_offsets_mm:
+  - -12
+  - -5.5
+  - 0
+  - 5.5
+  - 12
+  release_width_mm: 41
+  gauge_width_mm: 36
+  capacity_ah: 3
+  model_code: DCB187
+  case_variant: mid_xr
+  shell: grip rubber
+  accent: yellow
+  slide_shell: grip rubber
+  slide_control: yellow
+  terminal_finish: grip rubber
+  gauge_housing: grip rubber
+  gauge_face: dark inset
+helpers:
+  three_d: three_d/battery_pack
+  dimension: dimension/battery_pack
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+blender:
+  width: 1080
+  height: 1080
+  samples: 24
+  bevel_mm: 0.19
+  objects:
+  - source: three_d_model/working.glb
+    rotation_deg:
+    - 0
+    - 0
+    - 0
+  views:
+    render:
+      helper: blender/studio
+      eye:
+      - -0.67
+      - -1
+      - 0.53
+      margin: 1.14
+    render_side:
+      helper: blender/studio
+      eye:
+      - 0
+      - -1
+      - 0.001
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye:
+      - 0
+      - 1
+      - 0.001
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye:
+      - -1
+      - 0
+      - 0.001
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye:
+      - 1
+      - 0
+      - 0.001
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - 1
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - -1
+      transparent: true
+detail_patterns:
+  side:
+  - Lower shell
+  - Shoulder
+  - Deck
+  - Slide core
+  - Guide flange
+  - Release hood
+  - Latch
+  - Mid side surround -1
+  - Panel lip -1
+  - Plaque -1
+  - Mid maker field -1
+  top:
+  - Deck
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+  - Guide flange
+  - Terminal bridge
+  - Terminal finger *
+  - Latch
+  - Latch rib *
+  gauge:
+  - Lower shell
+  - Gauge housing
+  - Rear rib *
+  - Gauge rim
+  - Check button
+  - Indicator *
+  - Terminal finger *
+  release:
+  - Lower shell
+  - Front rib *
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Battery
+  primary: DCB187
+  size: 3x2
+  details:
+  - 18 V XR
+  - 3.0 Ah
+print_title: DCB187 XR battery
+run_blender: true
+review_sheet:
+  subtitle: DeWalt DCB187-XJ 18 V XR 3 Ah reference; case revision unconfirmed.
+  views:
+    render: CAD render
+    render_side: Mid-height side
+    render_rear: Fuel gauge
+    render_top: Slide and catch
+    render_bottom: Underside
+  checks:
+    Length: length_mm
+    Width: width_mm
+    Height: height_mm
+  notes:
+  - 132 x 84 x 57 mm from a DeWalt listing.
+  - Retailers provide different sizes and datums.
+  - Shoulder and interface are estimates.
+  - Underside and revision need confirmation.

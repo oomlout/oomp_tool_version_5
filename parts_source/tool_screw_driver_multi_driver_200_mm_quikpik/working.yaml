@@ -1,3 +1,8 @@
+blender:
+  height: 720
+  samples: 20
+  source: three_d_model/working.glb
+  width: 1080
 clearance_style: holder_profile
 distributors: []
 drawing_outputs:
@@ -8,6 +13,7 @@ drawing_outputs:
   photo: false
   standalone: true
 helpers:
+  blender: blender/studio
   dimension: dimension/tool_orthographic
   label: label/drawer
   three_d: three_d/picquic_sixpac

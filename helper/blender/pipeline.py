@@ -68,9 +68,10 @@ def job(**kwargs):
     allowed = {"source", "objects", "views", "width", "height", "samples", "save_scene", "bevel_mm"}
     if config.keys() - allowed:
         raise ValueError(f"Unknown Blender settings {config.keys() - allowed}")
-    helpers = part.get("helpers", {})
+    style, _ = registry().select("blender", part)
+    finish, _ = registry().select("material", part)
     views = config.get("views", {
-        "render": helpers.get("blender", "blender/studio"),
+        "render": style.key if style else "blender/studio",
         "render_top": "blender/top",
     })
     if not isinstance(views, dict) or not views:
@@ -96,7 +97,7 @@ def job(**kwargs):
             raise ValueError(f"Invalid Blender object {mesh}")
         options = mesh.copy()
         source = local(folder, options.pop("source"))
-        options.setdefault("material", helpers.get("material"))
+        options.setdefault("material", finish.key if finish else None)
         objects.append(instance(path=source, **options))
     if any(view["spread"] for view in styles.values()) and (
         len(objects) < 2 or len({tuple(o["explode_mm"]) for o in objects}) < 2

@@ -11,19 +11,6 @@ import numpy as np
 from helper.three_d.primitives import cylinder, outline
 
 
-MATERIALS = {
-    "red vinyl": ([175, 27, 40], 0.0, 0.34),
-    "blue vinyl": ([26, 55, 156], 0.0, 0.34),
-    "bright steel": ([183, 184, 180], 0.78, 0.33),
-    "ground steel": ([150, 151, 147], 0.80, 0.43),
-    "black oxide": ([55, 55, 58], 0.67, 0.42),
-    "brass": ([197, 161, 96], 0.68, 0.36),
-    "charcoal": ([47, 46, 50], 0.0, 0.47),
-    "dark inset": ([27, 26, 31], 0.0, 0.55),
-    "yellow": ([249, 191, 12], 0.0, 0.33),
-}
-
-
 def calibration(**kwargs):
     landmarks = kwargs["scale_path_px"]
     axis = kwargs["axis_px"]

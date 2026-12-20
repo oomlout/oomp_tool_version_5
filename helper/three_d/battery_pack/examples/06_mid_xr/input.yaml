@@ -1,0 +1,26 @@
+length_mm: 132
+width_mm: 84
+height_mm: 57
+shoulder_mm: 38
+rail_width_mm: 52
+rail_end_mm: 93
+latch_x_mm: 38
+latch_width_mm: 24
+contact_offsets_mm:
+- -12
+- -5.5
+- 0
+- 5.5
+- 12
+release_width_mm: 41
+gauge_width_mm: 36
+capacity_ah: 3
+model_code: DCB187
+shell: grip rubber
+accent: yellow
+case_variant: mid_xr
+slide_shell: grip rubber
+slide_control: yellow
+terminal_finish: grip rubber
+gauge_housing: grip rubber
+gauge_face: dark inset

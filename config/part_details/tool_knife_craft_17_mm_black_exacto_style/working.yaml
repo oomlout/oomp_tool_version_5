@@ -444,7 +444,13 @@ note: Exacto is the holder project's spelling. The source gives no manufacturer 
 holder_required: true
 print_title: Closed utility knife, 17 mm
 clearance_style: holder_profile
+blender:
+  source: three_d_model/working.glb
+  width: 1080
+  height: 720
+  samples: 20
 helpers:
+  blender: blender/studio
   three_d: three_d/photo_reference
   dimension: dimension/tool_orthographic
   label: label/drawer

@@ -27,3 +27,6 @@ dependencies:
 - helper/dimension/projection.py
 - working_photo_tools.py
 - tool_model.py
+- helper/material/tool_palette.yaml
+- helper/material/settings.py
+- helper/blender/pipeline.py

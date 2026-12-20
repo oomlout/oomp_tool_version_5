@@ -1,2 +1,10 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Retain generated documents and CAD exports byte for byte.
+*.pdf binary
+*.blend binary
+*.glb binary
+*.stl binary
+*.jpg binary
+*.png binary

@@ -1,0 +1,5 @@
+The side view uses the nose as the datum. The motor length starts at the rear of the head, while the overall span includes the battery shoe. Compare the 100 mm and 108 mm dimensions in the impact example. Front and top views merge projected overlaps so the silhouette stays legible. The A4 views share a scale and a 50 mm print check. Standalone panels scale independently.
+
+The example test parses both SVGs and checks that the shoe projection survives. The paper view is a reference for measurement, with no allowance for a battery, clip or holder tolerance.
+
+List component names or shell-style patterns in side_detail_patterns from farthest to nearest. An empty selection gives just the silhouette. A nested list joins pieces of one moulding before drawing it. The full projection sets the dimensions. The renderer clips fine strokes against nearer layers and the outer edge, leaving a single perimeter and no reverse lettering. Tests cover a crossing seam, the 108 mm span with only the collar selected and an unknown name.

@@ -1,0 +1,50 @@
+title: XR battery elevations
+use: Draw the side, slide and end details of a horizontally mounted pack.
+avoid: the tool is a bare driver or the interface needs a fit drawing.
+result: Three orthographic projections, with a fourth end view on the A4 sheet.
+inputs:
+  part:
+    type: mapping
+    description: Battery part with its ID, rating and resolved geometry.
+  label:
+    type: string
+    description: Reference drawing label.
+    default: External tool reference
+  paper:
+    type: string
+    choices: [standalone, a4]
+    description: Screen or A4 views.
+    default: standalone
+match:
+  fields:
+    model_kind: [battery_pack]
+dependencies:
+  - helper/dimension/cordless_driver/working.py
+  - helper/dimension/tool_orthographic/sheet.py
+  - helper/dimension/tool_orthographic/working.py
+  - helper/dimension/a4.py
+  - helper/dimension/oomlout-LOGO-unshaded-vector.svg
+  - oomp_labels.py
+  - bip_39_wordlist.txt
+  - helper/three_d/battery_pack/helper.yaml
+  - helper/three_d/battery_pack/working.py
+  - helper/three_d/battery_pack/flexvolt.py
+  - helper/three_d/battery_pack/powerstack_mid.py
+  - helper/three_d/battery_pack/powerstack.py
+  - helper/three_d/battery_pack/mid_xr.py
+  - helper/three_d/battery_pack/compact.py
+  - helper/three_d/battery_pack/compact_classic.py
+  - helper/three_d/battery_pack/compact_legacy.py
+  - helper/three_d/battery_pack/slide.py
+  - helper/three_d/battery_pack/markings.py
+  - helper/three_d/cordless_driver/lettering.py
+  - helper/three_d/cordless_driver/single_light.py
+  - helper/three_d/cordless_driver/working.py
+  - helper/three_d/primitives.py
+  - helper/three_d/preview.py
+  - helper/dimension/projection.py
+  - working_photo_tools.py
+  - tool_model.py
+  - helper/material/tool_palette.yaml
+  - helper/material/settings.py
+  - helper/blender/pipeline.py

@@ -20,7 +20,13 @@ sources:
 holder_required: true
 print_title: Medium Prit glue stick
 clearance_style: holder_profile
+blender:
+  source: three_d_model/working.glb
+  width: 1080
+  height: 720
+  samples: 20
 helpers:
+  blender: blender/studio
   three_d: three_d/pritt_stick
   dimension: dimension/tool_orthographic
   label: label/drawer

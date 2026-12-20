@@ -1,6 +1,6 @@
 # OOMP tools helpers
 
-23 helpers · 6 categories · 23 verified · 56 records
+36 helpers · 9 categories · 36 verified · 56 records
 
 [Open gallery](documentation.html) · [Agent guide](AGENTS.md) · [Machine index](documentation.json)
 
@@ -10,22 +10,42 @@
 
 Search with `python action_helper.py search keyword` or trace a record with `python action_helper.py explain --part ID`. Read the matching reference before editing.
 
+## blender
+
+- [blender/exploded](blender/exploded/reference.md) · [`helper/blender/exploded/working.py`](blender/exploded/working.py) · Verified · 0 matches · Separate assembly instances along their declared explode_mm offsets.
+- [blender/printed](blender/printed/reference.md) · [`helper/blender/printed/working.py`](blender/printed/working.py) · Verified · 0 matches · Show a printed STL on a transparent background.
+- [blender/studio](blender/studio/reference.md) · [`helper/blender/studio/working.py`](blender/studio/working.py) · Verified · 33 matches · Show the assembled model with a floor shadow.
+- [blender/top](blender/top/reference.md) · [`helper/blender/top/working.py`](blender/top/working.py) · Verified · 0 matches · Compare footprints from directly above.
+
 ## clearance
 
 - [clearance/holder_profile](clearance/holder_profile/reference.md) · [`helper/clearance/holder_profile/working.py`](clearance/holder_profile/working.py) · Verified · 31 matches · Draw the separate pocket for a tool with an external model.
 
 ## dimension
 
+- [dimension/battery_pack](dimension/battery_pack/reference.md) · [`helper/dimension/battery_pack/working.py`](dimension/battery_pack/working.py) · Verified · 12 matches · Draw the side, slide and end details of a horizontally mounted pack.
+- [dimension/cordless_driver](dimension/cordless_driver/reference.md) · [`helper/dimension/cordless_driver/working.py`](dimension/cordless_driver/working.py) · Verified · 3 matches · Separate nominal head length and overall model span on a drill or impact driver.
 - [dimension/tool_orthographic](dimension/tool_orthographic/reference.md) · [`helper/dimension/tool_orthographic/working.py`](dimension/tool_orthographic/working.py) · Verified · 39 matches · Show plan, side and end views of a resolved tool or clearance.
 
 ## label
 
-- [label/drawer](label/drawer/reference.md) · [`helper/label/drawer/working.py`](label/drawer/working.py) · Verified · 39 matches · Print a drawer label at 38.1 × 25.4 mm or 76.2 × 50.8 mm with BIP39 and MD5-6.
-- [label/generic](label/generic/reference.md) · [`helper/label/generic/working.py`](label/generic/working.py) · Verified · 17 matches · Create a one-line identification label.
+- [label/drawer](label/drawer/reference.md) · [`helper/label/drawer/working.py`](label/drawer/working.py) · Verified · 54 matches · Print a drawer label at 38.1 × 25.4 mm or 76.2 × 50.8 mm with BIP39 and MD5-6.
+- [label/generic](label/generic/reference.md) · [`helper/label/generic/working.py`](label/generic/working.py) · Verified · 2 matches · Create a one-line identification label.
+
+## material
+
+- [material/plastic](material/plastic/reference.md) · [`helper/material/plastic/working.py`](material/plastic/working.py) · Verified · 0 matches · Set the colour and finish of a moulded plastic surface in Blender or glTF.
+- [material/printed_pla](material/printed_pla/reference.md) · [`helper/material/printed_pla/working.py`](material/printed_pla/working.py) · Verified · 0 matches · Set the colour and finish of a printed pla surface in Blender or glTF.
+- [material/rubber](material/rubber/reference.md) · [`helper/material/rubber/working.py`](material/rubber/working.py) · Verified · 0 matches · Set the colour and finish of a rubber grip surface in Blender or glTF.
+- [material/steel](material/steel/reference.md) · [`helper/material/steel/working.py`](material/steel/working.py) · Verified · 0 matches · Set the colour and finish of a brushed steel surface in Blender or glTF.
+
+## measurement
+
+- [measurement/trim_router](measurement/trim_router/reference.md) · [`helper/measurement/trim_router/working.py`](measurement/trim_router/working.py) · Verified · 1 matches · Record an unknown bare trim router before assigning dimensions.
 
 ## outline
 
-- [outline/tool_outline](outline/tool_outline/reference.md) · [`helper/outline/tool_outline/working.py`](outline/tool_outline/working.py) · Verified · 39 matches · Plot the plan silhouette at 1:1 with a 2 mm margin.
+- [outline/tool_outline](outline/tool_outline/reference.md) · [`helper/outline/tool_outline/working.py`](outline/tool_outline/working.py) · Verified · 54 matches · Plot the plan silhouette at 1:1 with a 2 mm margin.
 
 ## photo
 
@@ -33,10 +53,12 @@ Search with `python action_helper.py search keyword` or trace a record with `pyt
 
 ## three_d
 
+- [three_d/battery_pack](three_d/battery_pack/reference.md) · [`helper/three_d/battery_pack/working.py`](three_d/battery_pack/working.py) · Verified · 12 matches · Model the two-tier XR case, clip, release, indicator, label panels and base.
 - [three_d/bounding_box](three_d/bounding_box/reference.md) · [`helper/three_d/bounding_box/working.py`](three_d/bounding_box/working.py) · Verified · 2 matches · Build the bounding box from the supplied dimensions.
 - [three_d/caliper](three_d/caliper/reference.md) · [`helper/three_d/caliper/working.py`](three_d/caliper/working.py) · Verified · 1 matches · Build the caliper from the supplied dimensions.
 - [three_d/coloured_disc](three_d/coloured_disc/reference.md) · [`helper/three_d/coloured_disc/working.py`](three_d/coloured_disc/working.py) · Verified · 2 matches · Build the disc with coloured face from the supplied dimensions.
 - [three_d/combination_spanner](three_d/combination_spanner/reference.md) · [`helper/three_d/combination_spanner/working.py`](three_d/combination_spanner/working.py) · Verified · 4 matches · Build the ring and open spanner from the supplied dimensions.
+- [three_d/cordless_driver](three_d/cordless_driver/reference.md) · [`helper/three_d/cordless_driver/working.py`](three_d/cordless_driver/working.py) · Verified · 3 matches · Build a bare pistol-grip tool using the shared shoe, grip and motor with a selectable nose.
 - [three_d/disc](three_d/disc/reference.md) · [`helper/three_d/disc/working.py`](three_d/disc/working.py) · Verified · 0 matches · Build the plain disc from the supplied dimensions.
 - [three_d/double_ended_bit](three_d/double_ended_bit/reference.md) · [`helper/three_d/double_ended_bit/working.py`](three_d/double_ended_bit/working.py) · Verified · 1 matches · Build the double-ended bit from the supplied dimensions.
 - [three_d/hex_key](three_d/hex_key/reference.md) · [`helper/three_d/hex_key/working.py`](three_d/hex_key/working.py) · Verified · 6 matches · Build the l-shaped hex key from the supplied dimensions.

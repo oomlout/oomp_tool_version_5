@@ -1,0 +1,21 @@
+part:
+  print_title: Example impact driver
+  oomp_id: tool_example_impact
+  side_detail_patterns:
+    - Trigger
+    - Reversing switch
+    - Hammer case
+    - Nose bumper
+    - Quick release collar
+    - Cooling slot 1 *
+    - Battery shoe
+    - Foot vent *
+  parameters:
+    interface: hex
+    body_length_mm: 100
+    motor_end_mm: 55
+    height_mm: 200
+    head_diameter_mm: 60
+    width_mm: 60
+    shoe_length_mm: 94
+    drive_mm: 6.35

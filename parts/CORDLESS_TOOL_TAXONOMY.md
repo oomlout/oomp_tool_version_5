@@ -10,13 +10,15 @@ Each tool body, removable battery and charger has its own OOMP record. Open a pa
 | Part | Source model |
 | --- | --- |
 | [DeWalt DCD778 18 V XR combi drill](tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) | DCD778M2T-GB |
-| [DeWalt DCF787 18 V XR impact driver](tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/README.md) | DCF787 |
+| [DeWalt DCF787 18 V XR impact driver](tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/README.md) | DCF787N-XJ |
 | [DeWalt DCF85M 18 V XR McLaren impact driver](tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/README.md) | DCF85MM1T-GB |
 | [Geebood FK-XBJ cordless trim router (provisional)](tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/README.md) | FK-XBJ |
 
 ## Battery packs
 
 Packs are ordered by capacity at 18 V. Each FLEXVOLT row includes the rating at 54 V for the same pack.
+
+[![Battery packs at a common scale](../output/pdf/battery_all.png)](../output/pdf/battery_all.pdf)
 
 | Part | Source model |
 | --- | --- |

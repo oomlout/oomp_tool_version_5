@@ -10,7 +10,7 @@ source_model: DCF85MM1T-GB
 battery_platforms:
   - 18_volt_dewalt_xr
 specifications:
-  body_length_mm: 100
+  hex_drive_mm: 6.35
   max_torque_nm: 205
 note: McLaren edition with a 100 mm body and 205 Nm maximum torque. The battery and charger in the kit are
   separate items.
@@ -18,6 +18,164 @@ sources:
   - title: DeWalt UK DCF85MM1T-GB
     url: https://www.dewalt.co.uk/en-gb/product/dcf85mm1t-gb/dewalt-x-mclaren-f1-team-18v-xr-brushless-impact-driver-1-4ah-battery
     supports: The kit contents identify the driver body as DCF85M.
+  - title: DeWalt UK DCF85MP1T alternate kit
+    url: https://www.dewalt.co.uk/en-gb/product/dcf85mp1t-gb/dewalt-x-mclaren-f1-team-18v-xr-brushless-impact-driver-1-5ah-battery
+    supports: Lists both a 100 mm compact body and a 101 mm feature length. Keep the 100 mm nominal dimension of the 4 Ah kit.
+  - title: DSide DCF85MP2T comparison
+    url: https://dside.co.uk/product/dewalt-dcf85mp2t-mclaren-f1-18v-xr-brushless-impact-driver-2x-50ah-batteries-charger-and-tstak-case
+    supports: The listing gives 200 by 100 by 60 mm without measuring points. Its 60 mm estimate was superseded by the owner's two caliper readings.
+  - title: TG Tools DCF85MP2T side view
+    url: https://www.tgtools.ie/shop/dcf85mp2t-dewalt-dcf85mp2t-mclaren-f1-18v-xr-bl-1-4in-impact-driver-2x5ah-batt-limited-edition-18899
+    supports: Unloaded profile, hex drive, silver hammer case, reversing button and battery shoe. Used as a visual reference.
+  - title: Power Tool World DCF85MN-XJ
+    url: https://www.powertoolworld.co.uk/dewalt-x-mclaren-f1-dcf85mn-xj-18v-xr-cordless-brushless-impact-driver-body-only
+    supports: Body-only retail variant and compact length.
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
+model_kind: cordless_driver
+model_note: Owner measured 63 mm across the rear housing and 77 mm across the bare base. The 100 mm nominal head and estimated 4 mm rear tab give a 104 mm model span. Height, grip and shoe profile are estimated. Battery, clip and functional mating rails are omitted.
+photo_comparison:
+  order: [side, front, rear]
+  sections:
+    Caliper readings: The rear housing is 63 mm across. The driver base measures 77 mm with the battery removed.
+    Profile changes: The narrower grip has ribs on the front half. The metal nose is shorter and the estimated rear overhang drops from 8 mm to 4 mm.
+    Still approximate: The 200 mm height, back cover, trigger, shoe recess and taper are estimates. Badges and wear are simplified. Check clearances on the tool before making a holder.
+workshop_views:
+  side:
+    file: PXL_20261220_163354077.jpg
+    view: render_side
+    window: [390, 420, 1740, 3120]
+    observation: The trigger sits forward of the grip. The metal case is short and the base has six vents.
+  front:
+    file: PXL_20261220_163359086.jpg
+    view: render_front
+    window: [360, 570, 1710, 3270]
+    observation: Two lights sit above the drive and one below it. The base is wider than the head.
+  rear:
+    file: PXL_20261220_163342630.jpg
+    view: render_rear
+    window: [435, 645, 1785, 3345]
+    observation: Four fasteners surround a broad back cover. A narrow tab projects behind the foot.
+parameters:
+  badge: true
+  badge_finish: graphite
+  housing_profile: compact
+  interface: hex
+  body_length_mm: 100
+  motor_end_mm: 62
+  height_mm: 200
+  head_diameter_mm: 63
+  width_mm: 77
+  shoe_length_mm: 90
+  rear_overhang_mm: 4
+  grip_profile:
+    - [27, 6, 45, 34]
+    - [35, 8, 44, 31]
+    - [43, 8, 44, 30]
+    - [55, 8, 45, 29]
+    - [67, 9, 48, 29]
+    - [82, 11, 52, 30]
+    - [96, 15, 55, 30]
+    - [105, 17, 57, 29]
+    - [113, 16, 63, 30]
+  grip_shift_mm: 0
+  drive_mm: 6.35
+  housing: graphite
+  accent: papaya
+measurement_basis:
+  head: nominal_manufacturer
+  height: secondary_listing_unverified
+  head_diameter_mm: Owner calipers across the back of the motor housing including the wide cover.
+  width_mm: Owner calipers across the battery mounting base of the bare driver. Battery removed.
+  width_tolerance_mm: null
+  proportions: Owner side photograph at one third resolution. Perspective and lens position limit accuracy.
+  head_px: 386
+  height_px: 779
+  shoe_px: 340
+  rear_tab_px: 13
+  scale_px_per_mm: 3.86
+  rear_overhang_mm: Approximate projection of the small tab behind the motor. Round to 4 mm and confirm physically.
+  accuracy: reference_only
+  check: [head_length, shoe_length, overall_height, clip_clearance]
+blender:
+  width: 1080
+  height: 1080
+  samples: 24
+  bevel_mm: 0.36
+  objects:
+    - source: three_d_model/working.glb
+      rotation_deg: [0, 90, 0]
+  views:
+    render:
+      helper: blender/studio
+      eye: [-1, 0.6, 0.34]
+      margin: 1.15
+    render_top: blender/top
+    render_side:
+      helper: blender/studio
+      eye: [-1, 0, 0.001]
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye: [0, 1, 0.001]
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye: [0, -1, 0.001]
+      transparent: true
+review_sheet:
+  subtitle: DeWalt 18 V XR impact driver with a 6.35 mm hex drive, shown without a battery.
+  views:
+    render: CAD render
+    render_side: Side profile
+    render_front: Front
+    render_rear: Rear
+    render_top: Top
+  checks:
+    Published head: body_length_mm
+    Rear housing: head_diameter_mm
+    Bare base: width_mm
+  notes:
+    - Both widths were measured with calipers on the bare driver.
+    - The 200 mm height and 4 mm rear overhang are estimates.
+    - Check the grip, trigger and base profile before designing a holder.
+    - Battery, belt clip and mating rails are omitted.
+print_title: DCF85M McLaren
+side_detail_patterns:
+  - [Trigger, Trigger shroud]
+  - Thumb rest
+  - Reversing switch
+  - Shoulder fastener
+  - Lower nose guard
+  - Hammer case
+  - Nose bumper
+  - Quick release collar
+  - Badge backing
+  - Rear vent
+  - Cooling slot *
+  - Accent 1
+  - Shoe edge 1
+  - Shoe slot *
+  - Clip socket
+  - Mode pad
+helpers:
+  three_d: three_d/cordless_driver
+  dimension: dimension/cordless_driver
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Impact
+  primary: DCF85M
+  size: 3x2
+  details:
+    - 18 V XR
+    - DeWalt

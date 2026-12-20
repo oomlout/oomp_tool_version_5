@@ -1,0 +1,8 @@
+interface: hex
+body_length_mm: 100
+motor_end_mm: 55
+height_mm: 200
+head_diameter_mm: 60
+width_mm: 60
+shoe_length_mm: 94
+drive_mm: 6.35

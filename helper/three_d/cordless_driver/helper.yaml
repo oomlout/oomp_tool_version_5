@@ -1,0 +1,118 @@
+title: Cordless drill and impact driver
+use: Build a bare pistol-grip tool using the shared shoe, grip and motor with a selectable nose.
+avoid: modelling a battery interface, operating chuck or production holder without physical measurements.
+result: A list of coloured millimetre segments, laid flat for the side silhouette.
+inputs:
+  housing_profile:
+    type: string
+    choices: [standard, compact, single_light]
+    default: standard
+    description: Choose the standard shell, four-screw compact body or round vented housing with a lower light.
+  plate_code:
+    type: string
+    description: Optional short model identifier on the single-light identification plate.
+    default: ""
+  rear_overhang_mm:
+    type: number
+    unit: mm
+    min: 0
+    max: 15
+    default: 8
+    description: Distance behind the motor before the grip offset is applied.
+  interface:
+    type: string
+    description: Front assembly style.
+    choices: [hex, chuck]
+  body_length_mm:
+    type: number
+    unit: mm
+    description: Rear of motor to front face of drive.
+    min: 90
+    max: 260
+  motor_end_mm:
+    type: number
+    unit: mm
+    description: Start of the hammer or gear housing from the rear.
+    min: 49
+    max: 145
+  height_mm:
+    type: number
+    unit: mm
+    description: Shoe underside to top of motor.
+    min: 180
+    max: 230
+  head_diameter_mm:
+    type: number
+    unit: mm
+    description: Width across the rear motor housing, modelled as a circular cap.
+    min: 52
+    max: 70
+  width_mm:
+    type: number
+    unit: mm
+    description: Overall width at the shoe.
+    min: 54
+    max: 86
+  shoe_length_mm:
+    type: number
+    unit: mm
+    description: Simplified battery foot length.
+    min: 85
+    max: 120
+  grip_shift_mm:
+    type: number
+    unit: mm
+    description: Common fore and aft offset applied to the grip and foot.
+    min: -5
+    max: 42
+    default: 0
+  drive_mm:
+    type: number
+    unit: mm
+    description: Nominal across flats or maximum chuck opening.
+    min: 4
+    max: 16
+  housing:
+    type: string
+    description: Tool palette entry for the housing.
+    default: graphite
+  accent:
+    type: string
+    description: Tool palette entry for the controls.
+    default: papaya
+  badge:
+    type: boolean
+    description: Add the DeWalt identification plaque.
+    default: false
+  badge_finish:
+    type: string
+    description: Palette entry for raised lettering.
+    default: lens
+  grip_profile:
+    type: array
+    description: Shared reference grip stations in mm as height, rear, front and thickness.
+    default:
+      - [27, -1, 52, 42]
+      - [35, 4, 46, 37]
+      - [40, 6, 43, 35]
+      - [54, 6, 43, 35]
+      - [67, 6, 47, 37]
+      - [78, 9, 52, 39]
+      - [93, 13, 56, 38]
+      - [100, 14, 63, 38]
+      - [107, 14, 60, 37]
+match:
+  fields:
+    model_kind: [cordless_driver]
+dependencies:
+  - helper/three_d/cordless_driver/lettering.py
+  - helper/three_d/cordless_driver/single_light.py
+  - helper/three_d/cordless_driver/compact.py
+  - helper/three_d/primitives.py
+  - helper/three_d/preview.py
+  - helper/dimension/projection.py
+  - working_photo_tools.py
+  - tool_model.py
+  - helper/material/tool_palette.yaml
+  - helper/material/settings.py
+  - helper/blender/pipeline.py

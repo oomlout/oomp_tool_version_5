@@ -1,53 +1,125 @@
 <!-- oomp-tools:start -->
 # OOMP tool catalogue
 
-Workshop tools, batteries, chargers and stationery. Part pages include sourcing, drawings, models and matching OOBB part holder v5 layouts where available.
+[![Impact driver, three battery families, hand tools and printed dimension drawings on the workbench](output/focus/focus.png)](output/focus/focus.png)
 
-[Build guide](BUILD.md) · [Tool definitions](config/part_details/) · [Helper gallery](helper/documentation.md) · [Source files](source_file/tool_references/)
+[Open the Blender scene](output/focus/focus.blend) · [Print the two drawings](BLENDER.md#workbench-scene) · [Scene layout](config/focus.yaml)
+
+Browse 56 workshop tools, batteries, chargers and stationery items by [taxonomy](navigation_oomp/README.md) or [holder layout](HOLDERS.md). Each part page links to its available drawings, models and sources.
+
+[Build guide](BUILD.md) · [Drill and driver guide](DRILL_DRIVER_GUIDE.md) · [Battery guide](BATTERY_GUIDE.md) · [Blender guide](BLENDER.md) · [Tool definitions](config/part_details/) · [Helper gallery](helper/documentation.md) · [Source files](source_file/tool_references/)
 
 [Drawing and render contact sheets (PDF)](output/pdf/tool_contact_sheets.pdf) · [Overview images](output/pdf/)
 
 Example outputs for the Draper stapler · [A4 sheet](parts/tool_stapler_draper_8692/working_a4.svg) · [1:1 outline](parts/tool_stapler_draper_8692/outline.svg) · [Drawer label](parts/tool_stapler_draper_8692/label_drawer.svg)
 
+## Batteries at a common scale
+
+[![Standard XR, POWERSTACK and FLEXVOLT side profiles](output/pdf/battery_all.png)](output/pdf/battery_all.pdf)
+
+[All twelve](output/pdf/battery_all.pdf) · [Standard XR](output/pdf/battery_standard_xr.pdf) · [POWERSTACK](output/pdf/battery_powerstack.pdf) · [FLEXVOLT](output/pdf/battery_flexvolt.pdf)
+
 [Cordless tools, battery sizes and charger](parts/CORDLESS_TOOL_TAXONOMY.md)
 
 ## Blender renders
 
-| [Medium Prit glue stick](parts/stationery_glue_stick_medium_prit_style/README.md) | [Closed utility knife, 17 mm](parts/tool_knife_craft_17_mm_black_exacto_style/README.md) |
-| --- | --- |
-| [![Medium Prit glue stick](parts/stationery_glue_stick_medium_prit_style/three_d_model/render.png)](parts/stationery_glue_stick_medium_prit_style/README.md) | [![Closed utility knife, 17 mm](parts/tool_knife_craft_17_mm_black_exacto_style/three_d_model/render.png)](parts/tool_knife_craft_17_mm_black_exacto_style/README.md) |
+[DCB548 FLEXVOLT review sheet](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/review.png)
 
-| [OLFA DC-3 blade disposal can](parts/tool_knife_utility_blade_disposal_can_olfa_dc_3/README.md) | [Stanley 1-30-696 tape measure, 5 m](parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/README.md) |
-| --- | --- |
-| [![OLFA DC-3 blade disposal can](parts/tool_knife_utility_blade_disposal_can_olfa_dc_3/three_d_model/render.png)](parts/tool_knife_utility_blade_disposal_can_olfa_dc_3/README.md) | [![Stanley 1-30-696 tape measure, 5 m](parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/three_d_model/render.png)](parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/README.md) |
+[DCB546 FLEXVOLT review sheet](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_6_amp_hour_dewalt_dcb546/review.png)
 
-| [Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/README.md) | [Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) |
-| --- | --- |
-| [![Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/three_d_model/render.png)](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/README.md) | [![Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/three_d_model/render.png)](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) |
+[DCB547 FLEXVOLT review sheet](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_9_amp_hour_dewalt_dcb547/review.png)
 
-| [Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) | [Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/README.md) |
-| --- | --- |
-| [![Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/three_d_model/render.png)](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) | [![Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/three_d_model/render.png)](parts/tool_screwdriver_bit_60_mm_profile/README.md) |
+[DCB185 XR battery review sheet](parts/tool_battery_pack_18_volt_dewalt_xr_1_3_amp_hour_dewalt_dcb185/review.png)
 
-| [Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) | [Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/README.md) |
-| --- | --- |
-| [![Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/three_d_model/render.png)](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) | [![Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/three_d_model/render.png)](parts/tool_side_cutters_110_mm_length_red/README.md) |
+[DCB181 XR battery review sheet](parts/tool_battery_pack_18_volt_dewalt_xr_1_5_amp_hour_dewalt_dcb181/review.png)
 
-| [Draper 8692 DIY Series stapler](parts/tool_stapler_draper_8692/README.md) | [Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) |
-| --- | --- |
-| [![Draper 8692 DIY Series stapler](parts/tool_stapler_draper_8692/three_d_model/render.png)](parts/tool_stapler_draper_8692/README.md) | [![Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/three_d_model/render.png)](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) |
+[DCBP034 POWERSTACK review sheet](parts/tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034/review.png)
 
-| [Red wire strippers, 120 mm](parts/tool_wire_strippers_120_mm_length_red/README.md) | [M10 spanner](parts/tool_wrench_m10/README.md) |
-| --- | --- |
-| [![Red wire strippers, 120 mm](parts/tool_wire_strippers_120_mm_length_red/three_d_model/render.png)](parts/tool_wire_strippers_120_mm_length_red/README.md) | [![M10 spanner](parts/tool_wrench_m10/three_d_model/render.png)](parts/tool_wrench_m10/README.md) |
+[DCB183 XR battery review sheet](parts/tool_battery_pack_18_volt_dewalt_xr_2_amp_hour_dewalt_dcb183/review.png)
 
-| [M13 spanner](parts/tool_wrench_m13/README.md) | [M21 spanner](parts/tool_wrench_m21/README.md) |
-| --- | --- |
-| [![M13 spanner](parts/tool_wrench_m13/three_d_model/render.png)](parts/tool_wrench_m13/README.md) | [![M21 spanner](parts/tool_wrench_m21/three_d_model/render.png)](parts/tool_wrench_m21/README.md) |
+[DCBP318 POWERSTACK review sheet](parts/tool_battery_pack_18_volt_dewalt_xr_3_5_amp_hour_powerstack_dewalt_dcbp318/review.png)
 
-| [M7 spanner](parts/tool_wrench_m7/README.md) | [M8 spanner](parts/tool_wrench_m8/README.md) |
+[DCB187 XR battery review sheet](parts/tool_battery_pack_18_volt_dewalt_xr_3_amp_hour_dewalt_dcb187/review.png)
+
+[DCB182 XR battery review sheet](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/review.png) · [Workshop comparison](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/comparison.png)
+
+[DCB184 XR battery review sheet](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/review.png)
+
+[DCBP518 POWERSTACK review sheet](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/review.png)
+
+[DCD778 combi drill review sheet](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/review.png) · [Workshop comparison](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/comparison.png)
+
+[DCF787 impact driver review sheet](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/review.png) · [Workshop comparison](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/comparison.png)
+
+[DCF85M McLaren review sheet](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/review.png) · [Workshop comparison](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/comparison.png)
+
+| [Medium Prit glue stick](parts/stationery_glue_stick_medium_prit_style/README.md) | [DeWalt DCB548 XR FLEXVOLT battery, 12 Ah at 18 V / 4 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/README.md) |
 | --- | --- |
-| [![M7 spanner](parts/tool_wrench_m7/three_d_model/render.png)](parts/tool_wrench_m7/README.md) | [![M8 spanner](parts/tool_wrench_m8/three_d_model/render.png)](parts/tool_wrench_m8/README.md) |
+| [![Medium Prit glue stick](parts/stationery_glue_stick_medium_prit_style/three_d_model/render.png)](parts/stationery_glue_stick_medium_prit_style/README.md) | [![DeWalt DCB548 XR FLEXVOLT battery, 12 Ah at 18 V / 4 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/three_d_model/render.png)](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/README.md) |
+
+| [DeWalt DCB546 XR FLEXVOLT battery, 6 Ah at 18 V / 2 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_6_amp_hour_dewalt_dcb546/README.md) | [DeWalt DCB547 XR FLEXVOLT battery, 9 Ah at 18 V / 3 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_9_amp_hour_dewalt_dcb547/README.md) |
+| --- | --- |
+| [![DeWalt DCB546 XR FLEXVOLT battery, 6 Ah at 18 V / 2 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_6_amp_hour_dewalt_dcb546/three_d_model/render.png)](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_6_amp_hour_dewalt_dcb546/README.md) | [![DeWalt DCB547 XR FLEXVOLT battery, 9 Ah at 18 V / 3 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_9_amp_hour_dewalt_dcb547/three_d_model/render.png)](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_9_amp_hour_dewalt_dcb547/README.md) |
+
+| [DeWalt DCB185 XR battery, 1.3 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_3_amp_hour_dewalt_dcb185/README.md) | [DeWalt DCB181 XR battery, 1.5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_5_amp_hour_dewalt_dcb181/README.md) |
+| --- | --- |
+| [![DeWalt DCB185 XR battery, 1.3 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_3_amp_hour_dewalt_dcb185/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_1_3_amp_hour_dewalt_dcb185/README.md) | [![DeWalt DCB181 XR battery, 1.5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_5_amp_hour_dewalt_dcb181/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_1_5_amp_hour_dewalt_dcb181/README.md) |
+
+| [DeWalt DCBP034 XR POWERSTACK battery, 1.7 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034/README.md) | [DeWalt DCB183 XR battery, 2 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_2_amp_hour_dewalt_dcb183/README.md) |
+| --- | --- |
+| [![DeWalt DCBP034 XR POWERSTACK battery, 1.7 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034/README.md) | [![DeWalt DCB183 XR battery, 2 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_2_amp_hour_dewalt_dcb183/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_2_amp_hour_dewalt_dcb183/README.md) |
+
+| [DeWalt DCBP318 XR POWERSTACK battery, 3.5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_3_5_amp_hour_powerstack_dewalt_dcbp318/README.md) | [DeWalt DCB187 XR battery, 3 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_3_amp_hour_dewalt_dcb187/README.md) |
+| --- | --- |
+| [![DeWalt DCBP318 XR POWERSTACK battery, 3.5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_3_5_amp_hour_powerstack_dewalt_dcbp318/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_3_5_amp_hour_powerstack_dewalt_dcbp318/README.md) | [![DeWalt DCB187 XR battery, 3 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_3_amp_hour_dewalt_dcb187/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_3_amp_hour_dewalt_dcb187/README.md) |
+
+| [DeWalt DCB182 XR battery, 4 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/README.md) | [DeWalt DCB184 XR battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/README.md) |
+| --- | --- |
+| [![DeWalt DCB182 XR battery, 4 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/README.md) | [![DeWalt DCB184 XR battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/README.md) |
+
+| [DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/README.md) | [DeWalt DCD778 18 V XR combi drill](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) |
+| --- | --- |
+| [![DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/README.md) | [![DeWalt DCD778 18 V XR combi drill](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/three_d_model/render.png)](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) |
+
+| [DeWalt DCF787 18 V XR impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/README.md) | [DeWalt DCF85M 18 V XR McLaren impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/README.md) |
+| --- | --- |
+| [![DeWalt DCF787 18 V XR impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/three_d_model/render.png)](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/README.md) | [![DeWalt DCF85M 18 V XR McLaren impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/three_d_model/render.png)](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/README.md) |
+
+| [Closed utility knife, 17 mm](parts/tool_knife_craft_17_mm_black_exacto_style/README.md) | [OLFA DC-3 blade disposal can](parts/tool_knife_utility_blade_disposal_can_olfa_dc_3/README.md) |
+| --- | --- |
+| [![Closed utility knife, 17 mm](parts/tool_knife_craft_17_mm_black_exacto_style/three_d_model/render.png)](parts/tool_knife_craft_17_mm_black_exacto_style/README.md) | [![OLFA DC-3 blade disposal can](parts/tool_knife_utility_blade_disposal_can_olfa_dc_3/three_d_model/render.png)](parts/tool_knife_utility_blade_disposal_can_olfa_dc_3/README.md) |
+
+| [Stanley 1-30-696 tape measure, 5 m](parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/README.md) | [Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/README.md) |
+| --- | --- |
+| [![Stanley 1-30-696 tape measure, 5 m](parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/three_d_model/render.png)](parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/README.md) | [![Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/three_d_model/render.png)](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/README.md) |
+
+| [Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | [Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) |
+| --- | --- |
+| [![Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/three_d_model/render.png)](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | [![Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/three_d_model/render.png)](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) |
+
+| [Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/README.md) | [Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) |
+| --- | --- |
+| [![Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/three_d_model/render.png)](parts/tool_screwdriver_bit_60_mm_profile/README.md) | [![Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/three_d_model/render.png)](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) |
+
+| [Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/README.md) | [Draper 8692 DIY Series stapler](parts/tool_stapler_draper_8692/README.md) |
+| --- | --- |
+| [![Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/three_d_model/render.png)](parts/tool_side_cutters_110_mm_length_red/README.md) | [![Draper 8692 DIY Series stapler](parts/tool_stapler_draper_8692/three_d_model/render.png)](parts/tool_stapler_draper_8692/README.md) |
+
+| [Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) | [Red wire strippers, 120 mm](parts/tool_wire_strippers_120_mm_length_red/README.md) |
+| --- | --- |
+| [![Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/three_d_model/render.png)](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) | [![Red wire strippers, 120 mm](parts/tool_wire_strippers_120_mm_length_red/three_d_model/render.png)](parts/tool_wire_strippers_120_mm_length_red/README.md) |
+
+| [M10 spanner](parts/tool_wrench_m10/README.md) | [M13 spanner](parts/tool_wrench_m13/README.md) |
+| --- | --- |
+| [![M10 spanner](parts/tool_wrench_m10/three_d_model/render.png)](parts/tool_wrench_m10/README.md) | [![M13 spanner](parts/tool_wrench_m13/three_d_model/render.png)](parts/tool_wrench_m13/README.md) |
+
+| [M21 spanner](parts/tool_wrench_m21/README.md) | [M7 spanner](parts/tool_wrench_m7/README.md) |
+| --- | --- |
+| [![M21 spanner](parts/tool_wrench_m21/three_d_model/render.png)](parts/tool_wrench_m21/README.md) | [![M7 spanner](parts/tool_wrench_m7/three_d_model/render.png)](parts/tool_wrench_m7/README.md) |
+
+| [M8 spanner](parts/tool_wrench_m8/README.md) |
+| --- |
+| [![M8 spanner](parts/tool_wrench_m8/three_d_model/render.png)](parts/tool_wrench_m8/README.md) |
 
 [Photographs, dimensions and modelling notes](parts/PHOTO_MODELS.md)
 
@@ -123,19 +195,19 @@ The illustrated booklets show the printed holders and how the tools fit into the
 | [Sharpie standard-tip marker, 13 × 137 mm](parts/stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie/README.md) | External tool reference |
 | [Medium Prit glue stick](parts/stationery_glue_stick_medium_prit_style/README.md) | External tool reference |
 | [DeWalt DCB1104-GB XR 4 A UK charger](parts/tool_battery_charger_dewalt_xr_4_amp_dewalt_dcb1104_gb/README.md) | Catalogue record |
-| [DeWalt DCB546 XR FLEXVOLT battery, 6 Ah at 18 V / 2 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_6_amp_hour_dewalt_dcb546/README.md) | Catalogue record |
-| [DeWalt DCB547 XR FLEXVOLT battery, 9 Ah at 18 V / 3 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_9_amp_hour_dewalt_dcb547/README.md) | Catalogue record |
-| [DeWalt DCB548 XR FLEXVOLT battery, 12 Ah at 18 V / 4 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/README.md) | Catalogue record |
-| [DeWalt DCB185 XR battery, 1.3 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_3_amp_hour_dewalt_dcb185/README.md) | Catalogue record |
-| [DeWalt DCB181 XR battery, 1.5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_5_amp_hour_dewalt_dcb181/README.md) | Catalogue record |
-| [DeWalt DCBP034 XR POWERSTACK battery, 1.7 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034/README.md) | Catalogue record |
-| [DeWalt DCB183 XR battery, 2 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_2_amp_hour_dewalt_dcb183/README.md) | Catalogue record |
-| [DeWalt DCB187 XR battery, 3 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_3_amp_hour_dewalt_dcb187/README.md) | Catalogue record |
-| [DeWalt DCBP318 XR POWERSTACK battery, 3.5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_3_5_amp_hour_powerstack_dewalt_dcbp318/README.md) | Catalogue record |
-| [DeWalt DCB182 XR battery, 4 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/README.md) | Catalogue record |
-| [DeWalt DCB184 XR battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/README.md) | Catalogue record |
-| [DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/README.md) | Catalogue record |
-| [DeWalt DCD778 18 V XR combi drill](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) | Catalogue record |
+| [DeWalt DCB546 XR FLEXVOLT battery, 6 Ah at 18 V / 2 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_6_amp_hour_dewalt_dcb546/README.md) | Battery pack reference |
+| [DeWalt DCB547 XR FLEXVOLT battery, 9 Ah at 18 V / 3 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_9_amp_hour_dewalt_dcb547/README.md) | Battery pack reference |
+| [DeWalt DCB548 XR FLEXVOLT battery, 12 Ah at 18 V / 4 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/README.md) | Battery pack reference |
+| [DeWalt DCB185 XR battery, 1.3 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_3_amp_hour_dewalt_dcb185/README.md) | Battery pack reference |
+| [DeWalt DCB181 XR battery, 1.5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_5_amp_hour_dewalt_dcb181/README.md) | Battery pack reference |
+| [DeWalt DCBP034 XR POWERSTACK battery, 1.7 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034/README.md) | Battery pack reference |
+| [DeWalt DCB183 XR battery, 2 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_2_amp_hour_dewalt_dcb183/README.md) | Battery pack reference |
+| [DeWalt DCB187 XR battery, 3 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_3_amp_hour_dewalt_dcb187/README.md) | Battery pack reference |
+| [DeWalt DCBP318 XR POWERSTACK battery, 3.5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_3_5_amp_hour_powerstack_dewalt_dcbp318/README.md) | Battery pack reference |
+| [DeWalt DCB182 XR battery, 4 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/README.md) | Battery pack reference |
+| [DeWalt DCB184 XR battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/README.md) | Battery pack reference |
+| [DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/README.md) | Battery pack reference |
+| [DeWalt DCD778 18 V XR combi drill](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) | External tool reference |
 | [TDPB M3 drill cleaner](parts/tool_drill_cleaner_m3_tdpb/README.md) | Holder clearance profile |
 | [TDPB M6 drill cleaner](parts/tool_drill_cleaner_m6_tdpb/README.md) | Holder clearance profile |
 | [1.5 mm metric hex key](parts/tool_hex_key_1_5_mm/README.md) | External tool reference |
@@ -144,8 +216,8 @@ The illustrated booklets show the printed holders and how the tools fit into the
 | [3 mm metric hex key](parts/tool_hex_key_3_mm/README.md) | External tool reference |
 | [4 mm metric hex key](parts/tool_hex_key_4_mm/README.md) | External tool reference |
 | [5 mm metric hex key](parts/tool_hex_key_5_mm/README.md) | External tool reference |
-| [DeWalt DCF787 18 V XR impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/README.md) | Catalogue record |
-| [DeWalt DCF85M 18 V XR McLaren impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/README.md) | Catalogue record |
+| [DeWalt DCF787 18 V XR impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/README.md) | External tool reference |
+| [DeWalt DCF85M 18 V XR McLaren impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/README.md) | External tool reference |
 | [Closed utility knife, 17 mm](parts/tool_knife_craft_17_mm_black_exacto_style/README.md) | Photo-based tool model |
 | [Utility knife, 17 mm blade](parts/tool_knife_utility_17_mm_blade/README.md) | Holder clearance profile |
 | [OLFA DC-3 blade disposal can](parts/tool_knife_utility_blade_disposal_can_olfa_dc_3/README.md) | External tool reference |

@@ -11,14 +11,205 @@ title: DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V
 model_label: DCBP518
 source_model: DCBP518-XJ
 battery_platforms:
-  - 18_volt_dewalt_xr
+- 18_volt_dewalt_xr
 specifications:
   chemistry: lithium_ion
   capacity_18v_ah: 5
+  nominal_energy_wh: 90
 sources:
-  - title: DeWalt UK DCBP518-XJ
-    url: https://www.dewalt.co.uk/en-gb/product/dcbp518-xj/18v-powerstack-5ah-battery
-    supports: Product range and retail code.
+- title: DeWalt UK DCBP518-XJ
+  url: https://www.dewalt.co.uk/en-gb/product/dcbp518-xj/18v-powerstack-5ah-battery
+  supports: Product range and retail code.
+- title: DeWalt Belgium DCBP518-XJ
+  url: https://produits.dewalt.be/fr/produit/dcbp518-xj/18v-xr-batterie-powerstack-50ah
+  supports: 132 × 85 × 64 mm, 5 Ah and gauge; datums unspecified.
+- title: DeWalt Nordic POWERSTACK brochure
+  url: https://sht.fi/wp-content/uploads/2024/09/Powerstack_Nordic_2023.pdf#page=9
+  supports: 131.4 × 83.4 × 56 mm; no datums.
+- title: DeWalt Denmark DCBP518-XJ gallery and Type 2 exploded diagram
+  url: https://www.dewalt.dk/produkt/dcbp518-xj/18v-xr-powerstack-5ah-batteri
+  supports: Gallery shows yellow shoulder, ribbed dark shell, badge, and black recessed release; diagram Type 2;
+    photo Type unconfirmed.
+measurement_basis:
+  length_mm: 132
+  width_mm: 85
+  height_mm: 64
+  units: mm
+  tolerance_mm: null
+  provenance: DeWalt regional listing; not physically measured.
+  conflict: DeWalt Nordic brochure lists 131.4 × 83.4 × 56 mm; datums and revisions unspecified.
+  uncertainty: No specimen; release, slide, gauge and underside details unmeasured.
+  envelope: manufacturer_nominal
+  shoulder: 45 mm photograph estimate
+  slide: 52 mm inherited flange; mating clearance unverified
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
+model_kind: battery_pack
+model_note: DeWalt regional listing 132 × 85 × 64 mm; brochure 131.4 × 83.4 × 56 mm. Shoulder and interface details
+  estimated.
+identification_status: manufacturer_reference_revision_unconfirmed
+parameters:
+  length_mm: 132
+  width_mm: 85
+  height_mm: 64
+  shoulder_mm: 45
+  rail_width_mm: 52
+  rail_end_mm: 93
+  latch_x_mm: 38
+  latch_width_mm: 24
+  contact_offsets_mm:
+  - -12
+  - -5.5
+  - 0
+  - 5.5
+  - 12
+  release_width_mm: 41
+  gauge_width_mm: 36
+  capacity_ah: 5
+  model_code: DCBP518
+  case_variant: powerstack_large
+  shell: grip rubber
+  accent: yellow
+  slide_shell: yellow
+  slide_control: dark inset
+  terminal_finish: yellow
+  gauge_housing: graphite
+  gauge_face: dark inset
+helpers:
+  three_d: three_d/battery_pack
+  dimension: dimension/battery_pack
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+blender:
+  width: 1080
+  height: 1080
+  samples: 24
+  bevel_mm: 0.19
+  objects:
+  - source: three_d_model/working.glb
+    rotation_deg:
+    - 0
+    - 0
+    - 0
+  views:
+    render:
+      helper: blender/studio
+      eye:
+      - -0.67
+      - -1
+      - 0.53
+      margin: 1.14
+    render_side:
+      helper: blender/studio
+      eye:
+      - 0
+      - -1
+      - 0.001
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye:
+      - 0
+      - 1
+      - 0.001
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye:
+      - -1
+      - 0
+      - 0.001
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye:
+      - 1
+      - 0
+      - 0.001
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - 1
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - -1
+      transparent: true
+detail_patterns:
+  side:
+  - Lower shell
+  - Shoulder
+  - Deck
+  - Slide core
+  - Guide flange
+  - Release hood
+  - Latch
+  - Mid pouch surround -1
+  - Panel lip -1
+  - Plaque -1
+  - Mid pouch maker field -1
+  top:
+  - Deck
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+  - Guide flange
+  - Terminal bridge
+  - Terminal finger *
+  - Latch
+  - Latch rib *
+  gauge:
+  - Lower shell
+  - Gauge housing
+  - Rear rib *
+  - Gauge rim
+  - Check button
+  - Indicator *
+  - Terminal finger *
+  release:
+  - Lower shell
+  - Front rib *
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Battery
+  primary: DCBP518
+  size: 3x2
+  details:
+  - 18 V XR
+  - 5 Ah POWERSTACK
+print_title: DCBP518 POWERSTACK
+run_blender: true
+review_sheet:
+  subtitle: DeWalt DCBP518-XJ 18 V 5 Ah POWERSTACK; revision unconfirmed.
+  views:
+    render: CAD render
+    render_side: POWERSTACK side
+    render_rear: Fuel gauge
+    render_top: Slide and catch
+    render_bottom: Underside
+  checks:
+    Length: length_mm
+    Width: width_mm
+    Height: height_mm
+  notes:
+  - 132 × 85 × 64 mm from a DeWalt listing.
+  - Brochure lists 131.4 × 83.4 × 56 mm.
+  - Shoulder, slide and base are estimated.
+  - Confirm actual interface before designing a holder.

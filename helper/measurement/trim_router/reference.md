@@ -1,0 +1,48 @@
+# measurement/trim_router
+
+Record an unknown bare trim router before assigning dimensions.
+
+Avoid when a scaled model or hole pattern is needed.
+
+## Source files relative to the project root
+
+- [`helper/measurement/trim_router/working.py`](working.py)
+
+## Run from the repository root
+
+```sh
+python action_helper.py example measurement/trim_router
+python action_helper.py test measurement/trim_router
+python action_helper.py docs measurement/trim_router
+```
+
+## Example input
+
+```yaml
+part:
+  print_title: Example router
+```
+
+## Expected result
+
+A schematic SVG with empty measurement fields.
+
+## Parameters
+
+- part (mapping, required) Catalogue record with a display title.
+
+## Selection
+
+```json
+{}
+```
+
+## Verification
+
+Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+
+The diagram intentionally has no scale. Read the six prompts against the physical tool before creating geometry.
+
+## Local dependencies
+
+No extra local files.

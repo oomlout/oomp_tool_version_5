@@ -11,17 +11,209 @@ title: DeWalt DCBP034 XR POWERSTACK battery, 1.7 Ah at 18 V
 model_label: DCBP034
 source_model: DCBP034-XJ
 battery_platforms:
-  - 18_volt_dewalt_xr
+- 18_volt_dewalt_xr
 specifications:
   chemistry: lithium_ion
   capacity_18v_ah: 1.7
+  nominal_energy_wh: 30.6
 sources:
-  - title: DeWalt UK DCBP034-XJ
-    url: https://www.dewalt.co.uk/en-gb/product/dcbp034-xj/18v-xr-powerstack-compact-battery
-    supports: Product range and retail code.
-  - title: DeWalt UK POWERSTACK battery table
-    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCD776/20/Instruction_Manual/EN/NA165285_DCD771_DCD776_T10_GB_XE.pdf#page=6
-    supports: The DCBP034 row gives the compact pack's 1.7 Ah capacity.
+- title: DeWalt UK DCBP034-XJ
+  url: https://www.dewalt.co.uk/en-gb/product/dcbp034-xj/18v-xr-powerstack-compact-battery
+  supports: Product range and retail code.
+- title: DeWalt UK POWERSTACK battery table
+  url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCD776/20/Instruction_Manual/EN/NA165285_DCD771_DCD776_T10_GB_XE.pdf#page=6
+  supports: The DCBP034 row gives the compact pack's 1.7 Ah capacity.
+- title: DeWalt DCBP034-XJ regional specifications
+  url: https://asia.dewalt.global/product/dcbp034-xj/18v-compact-powerstack-17ah-battery
+  supports: Lists 107 x 65 x 57 mm, 1.7 Ah and three-LED fuel gauge; datums and revision unspecified.
+- title: DCBP034-XJ product sheet
+  url: https://groupe-mb.scene7.com/is/content/groupemb/ft_BLAC08_DCBP034_XJ#page=1
+  supports: Lists 105 x 65 x 50 mm and 30.6 Wh, without comparable datums.
+- title: DCBP034-XJ manufacturer gallery and service documents
+  url: https://www.dewalt.dk/produkt/dcbp034-xj/18v-xr-powerstack-17ah-kompakt-batteri
+  supports: Gallery shows POWERSTACK case, broad XR badge, yellow slide and dark thumb well; links Type 1 exploded
+    diagram.
+measurement_basis:
+  length_mm: 107
+  width_mm: 65
+  height_mm: 57
+  units: mm
+  tolerance_mm: null
+  provenance: Manufacturer regional listing, not a physical measurement.
+  conflict: Product sheet gives 105 x 65 x 50 mm and another sheet 105 x 65 x 47 mm; datums not specified.
+  uncertainty: No physical specimen; rails, grip and all case details unmeasured.
+  envelope: manufacturer_nominal
+  shoulder: 38 mm estimated from photo and slide height
+  slide: 52 mm rail width inherited from XR interface; clearances unverified
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
+model_kind: battery_pack
+model_note: DeWalt nominal 107 x 65 x 57 mm; conflicting sheets list 105 x 65 x 50 or 47 mm. POWERSTACK shoulder
+  38 mm and slide, gauge, underside and release are estimates without a physical specimen.
+identification_status: manufacturer_reference_revision_unconfirmed
+parameters:
+  length_mm: 107
+  width_mm: 65
+  height_mm: 57
+  shoulder_mm: 38
+  rail_width_mm: 52
+  rail_end_mm: 93
+  latch_x_mm: 38
+  latch_width_mm: 24
+  contact_offsets_mm:
+  - -12
+  - -5.5
+  - 0
+  - 5.5
+  - 12
+  release_width_mm: 41
+  gauge_width_mm: 36
+  capacity_ah: 1.7
+  model_code: DCBP034
+  case_variant: powerstack
+  shell: grip rubber
+  accent: yellow
+  slide_shell: yellow
+  slide_control: dark inset
+  terminal_finish: yellow
+  gauge_housing: graphite
+  gauge_face: dark inset
+helpers:
+  three_d: three_d/battery_pack
+  dimension: dimension/battery_pack
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+blender:
+  width: 1080
+  height: 1080
+  samples: 24
+  bevel_mm: 0.19
+  objects:
+  - source: three_d_model/working.glb
+    rotation_deg:
+    - 0
+    - 0
+    - 0
+  views:
+    render:
+      helper: blender/studio
+      eye:
+      - -0.67
+      - -1
+      - 0.53
+      margin: 1.14
+    render_side:
+      helper: blender/studio
+      eye:
+      - 0
+      - -1
+      - 0.001
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye:
+      - 0
+      - 1
+      - 0.001
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye:
+      - -1
+      - 0
+      - 0.001
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye:
+      - 1
+      - 0
+      - 0.001
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - 1
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - -1
+      transparent: true
+detail_patterns:
+  side:
+  - Lower shell
+  - Pouch band
+  - Shoulder
+  - Deck
+  - Slide core
+  - Guide flange
+  - Release hood
+  - Latch
+  - Pouch side -1
+  - Panel lip -1
+  - Plaque -1
+  - Pouch maker field -1
+  top:
+  - Deck
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+  - Guide flange
+  - Terminal bridge
+  - Terminal finger *
+  - Latch
+  - Latch rib *
+  gauge:
+  - Lower shell
+  - Gauge housing
+  - Rear rib *
+  - Gauge rim
+  - Check button
+  - Indicator *
+  - Terminal finger *
+  release:
+  - Lower shell
+  - Front rib *
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Battery
+  primary: DCBP034
+  size: 3x2
+  details:
+  - 18 V XR
+  - 1.7 Ah POWERSTACK
+print_title: DCBP034 POWERSTACK
+run_blender: true
+review_sheet:
+  subtitle: DeWalt DCBP034-XJ 18 V 1.7 Ah POWERSTACK; revision unconfirmed.
+  views:
+    render: CAD render
+    render_side: POWERSTACK side
+    render_rear: Fuel gauge
+    render_top: Slide and catch
+    render_bottom: Underside
+  checks:
+    Length: length_mm
+    Width: width_mm
+    Height: height_mm
+  notes:
+  - 107 x 65 x 57 mm from a DeWalt listing.
+  - Other sheets list 105 x 65 x 50 or 47 mm.
+  - Shoulder, slide and base details are estimated.
+  - Confirm actual interface before designing a holder.

@@ -9,6 +9,7 @@ from tool_model import solids
 
 def view_panel(view, **kwargs):
     label = kwargs.get("label", "Plan")
+    seams = kwargs.get("seams", [])
     box = kwargs.get("box", (28, 124, 610, 158))
     x, y, width, height = box
     contours, low, high = view
@@ -30,6 +31,10 @@ def view_panel(view, **kwargs):
         elif outlines:
             path = " ".join(f"M {outline} Z" for outline in outlines)
             paths.append(f'<path d="{path}" fill-rule="evenodd" class="object"/>')
+    for line in seams:
+        display = (line-centre) * [scale, -scale] + origin
+        path = " L".join(f"{px:.3f},{py:.3f}" for px, py in display)
+        paths.append(f'<path class="seam" d="M{path}"/>')
     left = origin[0] - extent[0] * scale / 2
     right = origin[0] + extent[0] * scale / 2
     baseline = y + height - 16

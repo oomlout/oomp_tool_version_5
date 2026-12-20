@@ -1,0 +1,29 @@
+length_mm: 138
+width_mm: 86
+height_mm: 98
+shoulder_mm: 79
+rail_width_mm: 52
+rail_end_mm: 93
+latch_x_mm: 38
+latch_width_mm: 24
+contact_offsets_mm:
+- -12
+- -5.5
+- 0
+- 5.5
+- 12
+release_width_mm: 41
+gauge_width_mm: 36
+capacity_ah: 9
+model_code: DCB547
+case_variant: flexvolt
+shell: grip rubber
+accent: yellow
+slide_shell: yellow
+slide_control: dark inset
+terminal_finish: yellow
+gauge_end: front
+gauge_housing: grip rubber
+gauge_face: yellow
+capacity_54v_ah: 3
+flex_vent_count: 8

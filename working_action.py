@@ -36,6 +36,8 @@ def model_label(part):
         return f"Bounding box, {dimensions} mm"
     if part["model_kind"] == "holder_envelope":
         return "Holder clearance profile"
+    if part["model_kind"] == "battery_pack":
+        return "Battery pack reference"
     if part["model_kind"] == "photo_reference":
         return "Photo-based tool model"
     return "External tool reference"
@@ -86,6 +88,9 @@ def part_page(**kwargs):
     lines.extend(["", "</details>"])
     files = {
         "Photograph and measurements": [
+            ("Photo and CAD comparison", "comparison.png"),
+            *[(f"{name.capitalize()} photograph", data["file"])
+              for name, data in part.get("workshop_views", {}).items()],
             ("Workshop photograph", part.get("parameters", {}).get("photo", "")),
             ("Measurements and assumptions", "measurements.md"),
             ("Photo with model outline", "photo_overlay.svg"),
@@ -100,8 +105,13 @@ def part_page(**kwargs):
             ("OOMP record", "working.yaml"),
         ],
         "Drawings and views": [
+            ("Review sheet", "review.png"),
+            ("Measurement worksheet", "measurement.svg"),
             ("Studio render", "three_d_model/render.png"),
             ("Top render", "three_d_model/render_top.png"),
+            *[(name.replace("_", " ").capitalize(), f"three_d_model/{name}.png")
+              for name in part.get("blender", {}).get("views", {})
+              if name not in ("render", "render_top")],
             ("Dimension drawing", "working.svg"),
             ("Engineering sheet · A4", "working_a4.svg"),
             ("Plan outline · 1:1", "outline.svg"),
@@ -114,6 +124,11 @@ def part_page(**kwargs):
         links = [f"[{label}]({filename})" for label, filename in entries if (folder / filename).is_file()]
         if links:
             lines.extend(["", f"## {heading}", "", " · ".join(links)])
+    if (folder / "measurement.svg").exists():
+        lines.extend(["", "![Measurement worksheet](measurement.svg)"])
+    if (folder / "comparison.png").exists():
+        reference_label = part.get("photo_comparison", {}).get("reference_label", "Workshop photographs")
+        lines.extend(["", f"![{reference_label} and matching CAD views](comparison.png)"])
     if (folder / "working.svg").exists():
         lines.extend(["", f"![Orthographic drawing of {title}](working.svg)"])
     if part["sources"] or part["distributors"]:
@@ -179,6 +194,8 @@ def cordless_index(**kwargs):
         lines.extend(["", f"## {heading}", ""])
         if subtype == "pack":
             lines.extend(["Packs are ordered by capacity at 18 V. Each FLEXVOLT row includes the rating at 54 V for the same pack.", ""])
+            if (root / "output/pdf/battery_all.png").is_file():
+                lines.extend(["[![Battery packs at a common scale](../output/pdf/battery_all.png)](../output/pdf/battery_all.pdf)", ""])
             group.sort(key=pack_capacity)
         lines.extend(["| Part | Source model |", "| --- | --- |"])
         for part in group:
@@ -245,7 +262,7 @@ def indexes(**kwargs):
     lines = [
         "# Tools by holder", "",
         f"{len(holders)} layouts from the OOBB part holder v5 catalogue. Each entry gives the number of places for each tool. The source checkout stores the original README and print files under `parts/<holder ID>/`.", "",
-        "[Holder inventory](../oomlout_oobb_part_holder_tool_version_5/TOOLS.md) · [Local source snapshot](source_file/tool_references/holder_v5.yaml)", "",
+        f"[Holder inventory]({HOLDER_PROJECT}/blob/main/TOOLS.md) · [Local source snapshot](source_file/tool_references/holder_v5.yaml)", "",
         "| Holder and source preview | Tools and quantities |", "| --- | --- |",
     ]
     for identifier in sorted(holders):
@@ -255,12 +272,22 @@ def indexes(**kwargs):
         if (root / "source_file/tool_references/holders" / (identifier + ".pdf")).is_file():
             entry = f'[{label}]({holder_readme(identifier)}) · [Print booklet (PDF)](source_file/tool_references/holders/{identifier}.pdf)'
         else:
-            entry = f'[{label}](source_file/tool_references/holders/{identifier}.jpg) · [holder files](../oomlout_oobb_part_holder_tool_version_5/parts/{identifier}/README.md)'
+            entry = f'[{label}](source_file/tool_references/holders/{identifier}.jpg) · [holder files]({HOLDER_PROJECT}/blob/main/parts/{identifier}/README.md)'
         lines.append(f'| <a id="{identifier}"></a>{entry} | {"<br>".join(links)} |')
     update_page(root / "HOLDERS.md", lines)
-    lines = ["# OOMP tool catalogue", "",
-             "Workshop tools, batteries, chargers and stationery. Part pages include sourcing, drawings, models and matching OOBB part holder v5 layouts where available.",
-             "", "[Build guide](BUILD.md) · [Tool definitions](config/part_details/) · [Helper gallery](helper/documentation.md) · [Source files](source_file/tool_references/)"]
+    lines = ["# OOMP tool catalogue", ""]
+    if all((root / "output/focus" / name).is_file() for name in ("focus.png", "focus.blend")):
+        lines.extend([
+            "[![Impact driver, three battery families, hand tools and printed dimension drawings on the workbench](output/focus/focus.png)](output/focus/focus.png)",
+            "",
+            "[Open the Blender scene](output/focus/focus.blend) · [Print the two drawings](BLENDER.md#workbench-scene) · [Scene layout](config/focus.yaml)",
+            "",
+        ])
+    lines.extend([
+        f"Browse {published} workshop tools, batteries, chargers and stationery items by [taxonomy](navigation_oomp/README.md) or [holder layout](HOLDERS.md). Each part page links to its available drawings, models and sources.",
+        "",
+        "[Build guide](BUILD.md) · [Drill and driver guide](DRILL_DRIVER_GUIDE.md) · [Battery guide](BATTERY_GUIDE.md) · [Blender guide](BLENDER.md) · [Tool definitions](config/part_details/) · [Helper gallery](helper/documentation.md) · [Source files](source_file/tool_references/)",
+    ])
     if (root / "output/pdf/tool_contact_sheets.pdf").is_file():
         lines.extend(["", "[Drawing and render contact sheets (PDF)](output/pdf/tool_contact_sheets.pdf) · [Overview images](output/pdf/)"])
     sample = "parts/tool_stapler_draper_8692"
@@ -268,11 +295,27 @@ def indexes(**kwargs):
     examples = [f"[{label}]({sample}/{name})" for label, name in drawings if (root / sample / name).is_file()]
     if examples:
         lines.extend(["", "Example outputs for the Draper stapler · " + " · ".join(examples)])
+    if (root / "output/pdf/battery_all.pdf").is_file():
+        lines.extend(["", "## Batteries at a common scale", "",
+                      "[![Standard XR, POWERSTACK and FLEXVOLT side profiles](output/pdf/battery_all.png)](output/pdf/battery_all.pdf)", "",
+                      "[All twelve](output/pdf/battery_all.pdf) · "
+                      "[Standard XR](output/pdf/battery_standard_xr.pdf) · "
+                      "[POWERSTACK](output/pdf/battery_powerstack.pdf) · "
+                      "[FLEXVOLT](output/pdf/battery_flexvolt.pdf)"])
     if cordless:
         cordless_index(root=root, tools=cordless)
         lines.extend(["", "[Cordless tools, battery sizes and charger](parts/CORDLESS_TOOL_TAXONOMY.md)"])
     if rendered_tools:
         lines.extend(["", "## Blender renders", ""])
+        for part in rendered_tools:
+            sheet = f'parts/{part["oomp_id"]}/review.png'
+            if part.get("review_sheet") and (root / sheet).is_file():
+                links = [f'[{part["print_title"]} review sheet]({sheet})']
+                comparison = f'parts/{part["oomp_id"]}/comparison.png'
+                if part.get("photo_comparison") and (root / comparison).is_file():
+                    caption = "Photo comparison" if part["photo_comparison"].get("reference_label") else "Workshop comparison"
+                    links.append(f'[{caption}]({comparison})')
+                lines.extend([" · ".join(links), ""])
         # Two tools per row keeps each preview large enough to inspect on GitHub.
         for start in range(0, len(rendered_tools), 2):
             headings = []
@@ -309,10 +352,15 @@ def main(**kwargs):
             for asset in (ROOT / "source_file/catalogue").glob("*"):
                 if asset.is_file() and asset.name != "CORDLESS_TOOL_TAXONOMY.md":
                     write_file(root / "parts" / asset.name, asset.read_bytes())
+        if part.get("review_sheet"):
+            import working_review
+            working_review.publish(folder=folder, part=part)
         part_page(folder=folder, part=part)
     if kwargs.get("run_contact_sheets", False):
         import working_contact_sheets
         working_contact_sheets.main(root=root)
+        import working_battery_contact_sheets
+        working_battery_contact_sheets.main(root=root)
     indexes(**kwargs)
 
 

@@ -1,0 +1,7 @@
+The driver rests on its side in CAD. The head runs along Y, height is negative X and the lateral dimension is Z. A 90 degree Y rotation stands it upright in Blender. Reuse the grip stations unless measurements indicate another handle. Nominal drive markings are shallow face details. There are no mating rails, internal mechanisms, removable battery or belt clip.
+
+The compact profile shares the grip loft, drive and badge code with the standard body. A broad cover sets the measured rear width. The outer shoe establishes a separate base width. Only the small rear tab reaches the overhang datum. The front recess and side vents describe the visible shape. The workshop comparison uses front, rear and side views of the bare tool, with a separate test for each measured width.
+
+The single_light profile uses a round vented cover, a lamp below the drive, a Type 1 style plate and a partly open shoe. The second example checks the CAD envelope, lamp count and location, caliper width, interface choice and portable YAML round trip. The side and rear photos show different markings. A separate plate on each face keeps the rear grip and both labels clear. See [the drill and driver guide](../../../DRILL_DRIVER_GUIDE.md) for evidence and rebuild steps.
+
+The oblique gallery thumbnails omit small ribs, lettering and through-pins because their full projected shapes would show through the housing. Inspect the Blender images for these details. The underlying recipe and printable silhouette still include them.

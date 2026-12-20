@@ -26,7 +26,13 @@ note: The drive size is 6.35 mm. The holder uses a round 8 × 100 mm clearance p
 holder_required: true
 print_title: Quarter-inch drive bit
 clearance_style: holder_profile
+blender:
+  source: three_d_model/working.glb
+  width: 1080
+  height: 720
+  samples: 20
 helpers:
+  blender: blender/studio
   three_d: three_d/long_driver_bit
   dimension: dimension/tool_orthographic
   label: label/drawer

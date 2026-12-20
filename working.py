@@ -62,6 +62,10 @@ def run(**kwargs):
         import working_blender
         working_blender.main(**kwargs_2)
 
+    if kwargs.get("render_focus") or (kwargs.get("render_blender") and not kwargs.get("filter")):
+        import working_focus
+        working_focus.main(**kwargs_2)
+
     if kwargs.get("run_action", False):
         import working_action
         working_action.main(**kwargs)    

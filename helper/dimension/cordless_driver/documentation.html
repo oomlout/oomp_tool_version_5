@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cordless driver profiles · OOMP tools</title><style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(115deg,#ffd6e0,#ffecd2 18%,#fff9c4 33%,#c8f7dc 49%,#c4f1f9 64%,#c3e0ff 78%,#e5d4ff 92%,#ffc8dd) fixed;color:#2d3748;font:16px/1.55 Inter,"Segoe UI",sans-serif}
+main{max-width:1300px;margin:auto;padding:28px 4vw 80px}
+h1,h2,h3{font-family:Poppins,"Segoe UI",sans-serif;line-height:1.15;letter-spacing:-.035em;margin:.3em 0 .6em}h1{font-size:clamp(2.2rem,5vw,3.7rem)}h2{font-size:1.55rem}
+header,article,.bar,section{background:#ffffffdc;border:1px solid #fff;border-radius:24px;padding:24px;box-shadow:0 12px 36px #33457610;overflow-wrap:anywhere}
+header{padding:clamp(22px,3vw,38px);margin:16px 0}header p{max-width:60rem; font-size:1.12rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:18px}
+.bar,nav,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.bar{margin:18px 0;padding:14px 20px}
+a{color:#4f409f;text-underline-offset:4px;font-weight:650}
+button,input,select{min-width:0;max-width:100%;border:1px solid #c8c9de;background:white;padding:10px 16px;color:inherit;font:inherit;border-radius:14px}input{flex:1 1 235px}button{cursor:pointer}button:hover,button.active{color:white;background:#5743b2}
+small,.pill{font-weight:700;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:#5743b2}.pill{float:right;padding:4px 10px;border-radius:20px;background:#ffecd2;color:#843f00}.Verified{background:#c8f7dc;color:#165d44}
+section{margin:16px 0}article{display:flex;flex-direction:column;gap:12px;min-width:0}article p,article h2{margin:0}article .links{margin-top:auto}img,.missing{width:100%;object-fit:contain;height:180px;background:white;border-radius:16px;padding:8px}.missing{display:grid;place-items:center}section img{height:320px}
+pre,code{font:14px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:18px;border-radius:14px;background:#f4f4ff}summary{cursor:pointer;color:#493b93;font-weight:600}li{margin:5px 0}
+[hidden]{display:none!important}#count{margin-left:auto}nav{padding:0 4px}.brand{font-weight:800;letter-spacing:.06em;color:#5140a9;margin-right:auto}
+@media(max-width:600px){main{padding:14px}article,section{padding:16px}button{padding:8px 10px}}
+@media(prefers-contrast:more){article,header,section,.bar{background:white;border-color:#2d3748}}
+
+header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{text-decoration:underline}
+.location{display:block;margin:.45rem 0;overflow-wrap:anywhere;font-size:.87rem}.location code{white-space:normal}
+</style>
+<main><nav><a class="brand" href="../../documentation.html">OOMP tools / Helpers</a>
+<a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>dimension</small><h1>Cordless driver profiles</h1><p>Separate nominal head length and overall model span on a drill or impact driver.</p><p>Avoid when the source model uses a different orientation.</p>
+<strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/dimension/cordless_driver/working.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/three_d/cordless_driver/lettering.py"><code>helper/three_d/cordless_driver/lettering.py</code></a><a class="location" href="../../../tool_model.py"><code>tool_model.py</code></a><a class="location" href="../../../working_photo_tools.py"><code>working_photo_tools.py</code></a><a class="location" href="../../../helper/three_d/primitives.py"><code>helper/three_d/primitives.py</code></a><a class="location" href="../../../helper/dimension/projection.py"><code>helper/dimension/projection.py</code></a><a class="location" href="../../../helper/dimension/tool_orthographic/sheet.py"><code>helper/dimension/tool_orthographic/sheet.py</code></a><a class="location" href="../../../helper/dimension/a4.py"><code>helper/dimension/a4.py</code></a><a class="location" href="../../../helper/dimension/oomlout-LOGO-unshaded-vector.svg"><code>helper/dimension/oomlout-LOGO-unshaded-vector.svg</code></a><a class="location" href="../../../oomp_labels.py"><code>oomp_labels.py</code></a><a class="location" href="../../../bip_39_wordlist.txt"><code>bip_39_wordlist.txt</code></a><a class="location" href="../../../helper/dimension/tool_orthographic/working.py"><code>helper/dimension/tool_orthographic/working.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/working.py"><code>helper/three_d/cordless_driver/working.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/compact.py"><code>helper/three_d/cordless_driver/compact.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/single_light.py"><code>helper/three_d/cordless_driver/single_light.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/helper.yaml"><code>helper/three_d/cordless_driver/helper.yaml</code></a></details></header>
+<nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
+<a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># dimension/cordless_driver
+
+Separate nominal head length and overall model span on a drill or impact driver.
+
+Avoid when the source model uses a different orientation.
+
+## Source files relative to the project root
+
+- [`helper/dimension/cordless_driver/working.py`](working.py)
+
+## Run from the repository root
+
+```sh
+python action_helper.py example dimension/cordless_driver
+python action_helper.py test dimension/cordless_driver
+python action_helper.py docs dimension/cordless_driver
+```
+
+## Example input
+
+```yaml
+part:
+  print_title: Example impact driver
+  oomp_id: tool_example_impact
+  side_detail_patterns:
+    - Trigger
+    - Reversing switch
+    - Hammer case
+    - Nose bumper
+    - Quick release collar
+    - Cooling slot 1 *
+    - Battery shoe
+    - Foot vent *
+  parameters:
+    interface: hex
+    body_length_mm: 100
+    motor_end_mm: 55
+    height_mm: 200
+    head_diameter_mm: 60
+    width_mm: 60
+    shoe_length_mm: 94
+    drive_mm: 6.35
+```
+
+## Expected result
+
+Side elevation, front and top silhouettes on screen or A4.
+
+## Parameters
+
+- part (mapping, required) Resolved OOMP record with title, ID and millimetre segments.
+- segments (array, optional) Optional alternative geometry in mm.
+- label (string, default External tool reference) Interpretation of the dimensions.
+- paper (string, default standalone, choices [&#x27;standalone&#x27;, &#x27;a4&#x27;]) Screen layout or landscape A4.
+
+## Selection
+
+```json
+{&quot;fields&quot;: {&quot;model_kind&quot;: [&quot;cordless_driver&quot;]}}
+```
+
+## Verification
+
+Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+
+The side view uses the nose as the datum. The motor length starts at the rear of the head, while the overall span includes the battery shoe. Compare the 100 mm and 108 mm dimensions in the impact example. Front and top views merge projected overlaps so the silhouette stays legible. The A4 views share a scale and a 50 mm print check. Standalone panels scale independently.
+
+The example test parses both SVGs and checks that the shoe projection survives. The paper view is a reference for measurement, with no allowance for a battery, clip or holder tolerance.
+
+List component names or shell-style patterns in side_detail_patterns from farthest to nearest. An empty selection gives just the silhouette. A nested list joins pieces of one moulding before drawing it. The full projection sets the dimensions. The renderer clips fine strokes against nearer layers and the outer edge, leaving a single perimeter and no reverse lettering. Tests cover a crossing seam, the 108 mm span with only the collar selected and an unknown name.
+
+## Local dependencies
+
+- [`helper/three_d/cordless_driver/lettering.py`](../../../helper/three_d/cordless_driver/lettering.py)
+- [`tool_model.py`](../../../tool_model.py)
+- [`working_photo_tools.py`](../../../working_photo_tools.py)
+- [`helper/three_d/primitives.py`](../../../helper/three_d/primitives.py)
+- [`helper/dimension/projection.py`](../../../helper/dimension/projection.py)
+- [`helper/dimension/tool_orthographic/sheet.py`](../../../helper/dimension/tool_orthographic/sheet.py)
+- [`helper/dimension/a4.py`](../../../helper/dimension/a4.py)
+- [`helper/dimension/oomlout-LOGO-unshaded-vector.svg`](../../../helper/dimension/oomlout-LOGO-unshaded-vector.svg)
+- [`oomp_labels.py`](../../../oomp_labels.py)
+- [`bip_39_wordlist.txt`](../../../bip_39_wordlist.txt)
+- [`helper/dimension/tool_orthographic/working.py`](../../../helper/dimension/tool_orthographic/working.py)
+- [`helper/three_d/cordless_driver/working.py`](../../../helper/three_d/cordless_driver/working.py)
+- [`helper/three_d/cordless_driver/compact.py`](../../../helper/three_d/cordless_driver/compact.py)
+- [`helper/three_d/cordless_driver/single_light.py`](../../../helper/three_d/cordless_driver/single_light.py)
+- [`helper/three_d/cordless_driver/helper.yaml`](../../../helper/three_d/cordless_driver/helper.yaml)
+</pre></nav>
+<section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="Cordless driver profiles" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a></div><p>Side elevation, front and top silhouettes on screen or A4.</p>
+<pre>python action_helper.py example dimension/cordless_driver
+python action_helper.py test dimension/cordless_driver</pre></section>
+<section><h2>Parameters</h2><ul><li>part (mapping, required) Resolved OOMP record with title, ID and millimetre segments.</li><li>segments (array, optional) Optional alternative geometry in mm.</li><li>label (string, default External tool reference) Interpretation of the dimensions.</li><li>paper (string, default standalone, choices [&#x27;standalone&#x27;, &#x27;a4&#x27;]) Screen layout or landscape A4.</li></ul><h2>Verification</h2><p>The side view uses the nose as the datum. The motor length starts at the rear of the head, while the overall span includes the battery shoe. Compare the 100 mm and 108 mm dimensions in the impact example. Front and top views merge projected overlaps so the silhouette stays legible. The A4 views share a scale and a 50 mm print check. Standalone panels scale independently.
+
+The example test parses both SVGs and checks that the shoe projection survives. The paper view is a reference for measurement, with no allowance for a battery, clip or holder tolerance.
+
+List component names or shell-style patterns in side_detail_patterns from farthest to nearest. An empty selection gives just the silhouette. A nested list joins pieces of one moulding before drawing it. The full projection sets the dimensions. The renderer clips fine strokes against nearer layers and the outer edge, leaving a single perimeter and no reverse lettering. Tests cover a crossing seam, the 108 mm span with only the collar selected and an unknown name.</p></section>
+<section id="usage"><h2>Used by</h2><details><summary>3 matches</summary><ul><li><a href="../../../parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/">tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778</a></li><li><a href="../../../parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/">tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787</a></li><li><a href="../../../parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/">tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m</a></li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
+const buttons = document.querySelectorAll('[data-mode]');
+let mode = "Helpers";
+function filter(){
+  const terms = document.querySelector('#find').value.toLowerCase().trim().split(/\s+/);
+  const category = document.querySelector('#category').value;
+  let count = 0;
+  for(const card of cards){
+    card.hidden = (category && card.dataset.category !== category) ||
+                  !terms.every(w => card.dataset.text.includes(w));
+    if(!card.hidden) count++;
+    for(const pane of card.querySelectorAll('[data-pane]')){
+      pane.hidden = !pane.dataset.pane.split(' ').includes(mode);
+    }
+  }
+  document.querySelector('#count').textContent = count + " of " + cards.length;
+}
+if(document.querySelector('#find')){
+  for(const button of buttons) button.onclick = () => {
+    mode = button.dataset.mode;
+    for(const other of buttons){
+      other.classList.toggle('active', other === button);
+      other.setAttribute('aria-pressed', String(other === button));
+    }
+    filter();
+  };
+  document.querySelector('#find').oninput = filter;
+  document.querySelector('#category').onchange = filter;
+  filter();
+}
+for(const button of document.querySelectorAll('[data-copy]')){
+  button.onclick = async () => {
+    const source = button.nextElementSibling;
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+      button.textContent = 'Copied';
+    } catch {
+      source.hidden = false;
+      const range = document.createRange();
+      range.selectNodeContents(source);
+      window.getSelection().removeAllRanges();
+      window.getSelection().addRange(range);
+      button.textContent = 'Selected · press Ctrl+C';
+    }
+  };
+}
+</script></html>

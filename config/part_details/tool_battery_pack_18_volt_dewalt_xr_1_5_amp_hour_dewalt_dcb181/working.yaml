@@ -11,14 +11,210 @@ title: DeWalt DCB181 XR battery, 1.5 Ah at 18 V
 model_label: DCB181
 source_model: DCB181
 battery_platforms:
-  - 18_volt_dewalt_xr
+- 18_volt_dewalt_xr
 specifications:
   chemistry: lithium_ion
   capacity_18v_ah: 1.5
+  type: 1
+  nominal_energy_wh: 27
 sources:
-  - title: DeWalt UK battery table
-    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
-    supports: Voltage and capacity in the DCB181 row.
+- title: DeWalt UK battery table
+  url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
+  supports: Voltage and capacity in the DCB181 row.
+- title: DeWalt battery catalogue DCB181
+  url: https://www.toolteam.com/es-ES/downloads/dl/file/id/20919/DEWALT_Main_catalog_for_power_tools_and_accessories.pdf#page=82
+  supports: Lists 110 mm length and 45 mm height for DCB181; width, revision and measuring datums are not given.
+- title: DeWalt DCB181-B1 product listing
+  url: https://asia.dewalt.global/product/dcb181-b1/20v-max-15ah-battery-without-fuel-gauge
+  supports: B1 regional variant is explicitly without a fuel gauge; this does not establish the gauge status of
+    every DCB181.
+- title: DeWalt EC declaration for 18 V batteries
+  url: https://byggebasen.husa.is/catalogs/wcf/1641077/23/download#page=1
+  supports: Covers DCB181 and distinguishes Type 1 without fuel gauge from Type 2 with fuel gauge; choose a documented
+    Type, not all variants.
+- title: DCB181-XJ product gallery
+  url: https://qatar.microless.com/product/dewalt-dcb181-xj-18v-xr-lithium-ion-15ah-battery-yellowblack-157-in394-in236-in/
+  supports: Includes a photographed DCB181 18 V 1.5 Ah 27 Wh Type 1 plate. Seller image provenance is not independently
+    verified.
+- title: TG Tools DCB181 dimensions
+  url: https://www.tgtools.ie/shop/dcb181-dewalt-dcb181-18v-xr-li-ion-battery-1-5ah-1314
+  supports: Lists approximate 110 x 80 x 45 mm; measuring points and revision are unspecified.
+measurement_basis:
+  length_mm: 110
+  height_mm: 45
+  width_mm: 80
+  units: mm
+  tolerance_mm: null
+  provenance: Manufacturer catalogue nominal length and height; 80 mm width from retailer approximate listing, with
+    no specimen measurement.
+  uncertainty: Gauge status varies by Type; retailer width and measuring datums are unverified.
+  envelope: mixed_published_reference
+  shoulder: 26 mm estimated from side photography, not a measurement
+  slide: XR shared slide dimensions inherited as estimates
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
+model_kind: battery_pack
+model_note: Type 1 reference without gauge; manufacturer lists 110 x 45 mm, retailer approximates width 80 mm. Shoulder,
+  slide, release, badge and underside are visual estimates. No specimen was measured.
+identification_status: published_type_1_reference
+parameters:
+  length_mm: 110
+  width_mm: 80
+  height_mm: 45
+  shoulder_mm: 26
+  rail_width_mm: 52
+  rail_end_mm: 93
+  latch_x_mm: 38
+  latch_width_mm: 24
+  contact_offsets_mm:
+  - -12
+  - -5.5
+  - 0
+  - 5.5
+  - 12
+  release_width_mm: 41
+  gauge_width_mm: 36
+  capacity_ah: 1.5
+  model_code: DCB181
+  case_variant: compact_xr
+  compact_artwork: classic
+  case_upper_finish: grip rubber
+  gauge_present: false
+  shell: grip rubber
+  accent: yellow
+  slide_shell: grip rubber
+  slide_control: yellow
+  terminal_finish: grip rubber
+helpers:
+  three_d: three_d/battery_pack
+  dimension: dimension/battery_pack
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+blender:
+  width: 1080
+  height: 1080
+  samples: 24
+  bevel_mm: 0.19
+  objects:
+  - source: three_d_model/working.glb
+    rotation_deg:
+    - 0
+    - 0
+    - 0
+  views:
+    render:
+      helper: blender/studio
+      eye:
+      - -0.67
+      - -1
+      - 0.53
+      margin: 1.14
+    render_side:
+      helper: blender/studio
+      eye:
+      - 0
+      - -1
+      - 0.001
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye:
+      - 0
+      - 1
+      - 0.001
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye:
+      - -1
+      - 0
+      - 0.001
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye:
+      - 1
+      - 0
+      - 0.001
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - 1
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - -1
+      transparent: true
+detail_patterns:
+  side:
+  - Lower shell
+  - Shoulder
+  - Deck
+  - Slide core
+  - Guide flange
+  - Release hood
+  - Latch
+  - Compact edge -1
+  - Panel lip -1
+  - Plaque -1
+  - Classic maker field -1
+  top:
+  - Deck
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+  - Guide flange
+  - Terminal bridge
+  - Terminal finger *
+  - Latch
+  - Latch rib *
+  gauge:
+  - Lower shell
+  - Rear housing
+  - Terminal finger *
+  release:
+  - Lower shell
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Battery
+  primary: DCB181
+  size: 3x2
+  details:
+  - 18 V XR
+  - 1.5 Ah
+print_title: DCB181 XR battery
+run_blender: true
+review_sheet:
+  subtitle: DeWalt DCB181 18 V XR 1.5 Ah, Type 1 reference without a fuel gauge.
+  views:
+    render: CAD render
+    render_side: Classic side
+    render_rear: Rear end
+    render_top: Slide and catch
+    render_bottom: Underside
+  checks:
+    Length: length_mm
+    Width: width_mm
+    Height: height_mm
+  notes:
+  - 110 x 45 mm from a DeWalt catalogue.
+  - 80 mm width is a retailer approximation.
+  - Type 1 has no fuel gauge; other Types may differ.
+  - Shoulder, slide, release and underside estimated.

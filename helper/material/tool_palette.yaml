@@ -1,0 +1,65 @@
+# Preserve the reference model colours independently of printed filament colours.
+red vinyl:
+  helper: material/rubber
+  rgb: [175, 27, 40]
+  roughness: 0.34
+blue vinyl:
+  helper: material/rubber
+  rgb: [26, 55, 156]
+  roughness: 0.34
+bright steel:
+  helper: material/steel
+  rgb: [183, 184, 180]
+  metallic: 0.78
+  roughness: 0.33
+ground steel:
+  helper: material/steel
+  rgb: [150, 151, 147]
+  metallic: 0.80
+  roughness: 0.43
+black oxide:
+  helper: material/steel
+  rgb: [55, 55, 58]
+  metallic: 0.67
+  roughness: 0.42
+brass:
+  helper: material/steel
+  rgb: [197, 161, 96]
+  metallic: 0.68
+  roughness: 0.36
+charcoal:
+  helper: material/plastic
+  rgb: [47, 46, 50]
+  roughness: 0.47
+dark inset:
+  helper: material/plastic
+  rgb: [27, 26, 31]
+  roughness: 0.55
+yellow:
+  helper: material/plastic
+  rgb: [249, 191, 12]
+graphite:
+  helper: material/plastic
+  rgb: [65, 67, 72]
+  roughness: 0.49
+grip rubber:
+  helper: material/rubber
+  rgb: [37, 38, 42]
+papaya:
+  helper: material/plastic
+  rgb: [255, 114, 0]
+vent:
+  helper: material/rubber
+  rgb: [13, 14, 17]
+satin alloy:
+  helper: material/steel
+  rgb: [195, 197, 201]
+  metallic: 0.62
+lens:
+  helper: material/plastic
+  rgb: [244, 240, 215]
+
+powerstack blue:
+  helper: material/plastic
+  rgb: [0, 143, 203]
+  roughness: 0.45

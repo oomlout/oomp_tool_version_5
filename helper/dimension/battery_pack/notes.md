@@ -1,0 +1,3 @@
+Use the full solid projection for all measured spans. The same foreground clipping and OOBB sheets as the driver hide reverse markings and remove buried edges. The detail_patterns entries follow painting order within each elevation. Plan and side keep the release on the left. The photograph comparison uses independent cameras.
+
+The example checks both SVG formats, visible strokes, four paper views, envelope, scale and print bar. The slide, release and shoulder are reference shapes only.

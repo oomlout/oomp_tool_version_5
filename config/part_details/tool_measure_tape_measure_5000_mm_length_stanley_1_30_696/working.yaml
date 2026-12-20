@@ -31,7 +31,13 @@ legacy_id: tool_measure_tape_measure_5000_mm_length_stanley_1_30_696
 holder_required: true
 print_title: Stanley tape measure, 5 m
 clearance_style: holder_profile
+blender:
+  source: three_d_model/working.glb
+  width: 1080
+  height: 720
+  samples: 20
 helpers:
+  blender: blender/studio
   three_d: three_d/tape_measure
   dimension: dimension/tool_orthographic
   label: label/drawer

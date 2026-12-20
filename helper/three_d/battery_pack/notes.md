@@ -1,0 +1,3 @@
+Use the slide module for the XR release, guides and five visible terminal openings. Keep case length and width independent of the interface. The side guards and ribs set the external width. The bezel at the gauge and front paddle set length. The release crown sets height.
+
+The example checks one watertight volume, individual surface bounds, a YAML round trip and the indicator, terminal and screw counts. A synthetic second case exercises clip reuse without establishing the dimensions of a second model. The gallery preview omits small markings. Use Blender for the two readable badges and underside. The contact details are visual approximations. See [battery ingestion](../../../BATTERY_GUIDE.md).

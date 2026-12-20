@@ -11,19 +11,213 @@ title: DeWalt DCB547 XR FLEXVOLT battery, 9 Ah at 18 V / 3 Ah at 54 V
 model_label: DCB547
 source_model: DCB547-XJ
 battery_platforms:
-  - 18_volt_dewalt_xr
-  - 18_54_volt_dewalt_xr_flexvolt
+- 18_volt_dewalt_xr
+- 18_54_volt_dewalt_xr_flexvolt
 specifications:
   chemistry: lithium_ion
   capacity_18v_ah: 9
   capacity_54v_ah: 3
+  nominal_energy_wh: 162
 sources:
-  - title: DeWalt UK DCB547-XJ
-    url: https://www.dewalt.co.uk/en-gb/product/dcb547-xj/54v-xr-flexvolt-9ah-battery
-    supports: Product range and retail code.
-  - title: DeWalt UK battery table
-    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
-    supports: Voltage and capacity in the DCB547 row.
+- title: DeWalt UK DCB547-XJ
+  url: https://www.dewalt.co.uk/en-gb/product/dcb547-xj/54v-xr-flexvolt-9ah-battery
+  supports: Product range and retail code.
+- title: DeWalt UK battery table
+  url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
+  supports: Voltage and capacity in the DCB547 row.
+- title: DeWalt Norway DCB547-XJ specification
+  url: https://www.dewalt.no/produkt/dcb547-xj/batteri-xr-flexvolt-54v-90ah
+  supports: 138 × 86 × 98 mm, 9 Ah and charge gauge; datums unspecified.
+- title: DCB547-XJ manufacturer datasheet
+  url: https://assets.cef.co.uk/downloads/pdg/dewalt_dcb547-xj_datasheet/dewalt_dcb547-xj_datasheet.pdf#page=1
+  supports: 18/54 V, 9/3 Ah and 138 × 87 × 97 mm; datums unspecified.
+- title: DeWalt UK DCB547 gallery and Type 1 exploded diagram
+  url: https://www.dewalt.co.uk/en-gb/product/dcb547-xj/54v-xr-flexvolt-9ah-battery
+  supports: Tall dark casing, front gauge, yellow top, FLEXVOLT badge, lower vents; image revision not confirmed.
+measurement_basis:
+  length_mm: 138
+  width_mm: 86
+  height_mm: 98
+  units: mm
+  tolerance_mm: null
+  provenance: DeWalt Norway listing; not physically measured.
+  conflict: Datasheet 138 × 87 × 97 mm; older sales sheets 125 × 85 × 90 mm. Datums/revisions unknown.
+  uncertainty: No specimen; interface, shoulder, vents, gauge and underside estimated.
+  envelope: manufacturer_nominal
+  shoulder: 79 mm estimated from photo and slide
+  slide: 52 mm XR flange inherited; FLEXVOLT contacts and mating tolerances unverified
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
+model_kind: battery_pack
+model_note: DeWalt listing 138 × 86 × 98 mm; datasheet 138 × 87 × 97 mm, older sheet 125 × 85 × 90 mm. Interface
+  and shoulder estimated.
+identification_status: manufacturer_reference_revision_unconfirmed
+parameters:
+  length_mm: 138
+  width_mm: 86
+  height_mm: 98
+  shoulder_mm: 79
+  rail_width_mm: 52
+  rail_end_mm: 93
+  latch_x_mm: 38
+  latch_width_mm: 24
+  contact_offsets_mm:
+  - -12
+  - -5.5
+  - 0
+  - 5.5
+  - 12
+  release_width_mm: 41
+  gauge_width_mm: 36
+  capacity_ah: 9
+  model_code: DCB547
+  case_variant: flexvolt
+  shell: grip rubber
+  accent: yellow
+  slide_shell: yellow
+  slide_control: dark inset
+  terminal_finish: yellow
+  gauge_end: front
+  gauge_housing: grip rubber
+  gauge_face: yellow
+  capacity_54v_ah: 3
+  flex_vent_count: 8
+helpers:
+  three_d: three_d/battery_pack
+  dimension: dimension/battery_pack
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+blender:
+  width: 1080
+  height: 1080
+  samples: 24
+  bevel_mm: 0.19
+  objects:
+  - source: three_d_model/working.glb
+    rotation_deg:
+    - 0
+    - 0
+    - 0
+  views:
+    render:
+      helper: blender/studio
+      eye:
+      - -0.67
+      - -1
+      - 0.53
+      margin: 1.14
+    render_side:
+      helper: blender/studio
+      eye:
+      - 0
+      - -1
+      - 0.001
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye:
+      - 0
+      - 1
+      - 0.001
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye:
+      - -1
+      - 0
+      - 0.001
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye:
+      - 1
+      - 0
+      - 0.001
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - 1
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye:
+      - 0
+      - 0.001
+      - -1
+      transparent: true
+detail_patterns:
+  side:
+  - Lower shell
+  - Shoulder
+  - Deck
+  - Slide core
+  - Guide flange
+  - Release hood
+  - Latch
+  - Flex surround -1
+  - Flex yellow rim -1
+  - Flex plaque -1
+  - Flex maker field -1
+  - Flex fastener -1 *
+  - Flex lower vent -1 *
+  top:
+  - Deck
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+  - Guide flange
+  - Terminal bridge
+  - Terminal finger *
+  - Latch
+  - Latch rib *
+  gauge:
+  - Lower shell
+  - Gauge housing
+  - Gauge rim
+  - Check button
+  - Indicator *
+  - Terminal finger *
+  release:
+  - Lower shell
+  - Front rib *
+  - Release hood
+  - Release paddle
+  - Paddle ridge *
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Battery
+  primary: DCB547
+  size: 3x2
+  details:
+  - 18 V 9 Ah
+  - 54 V 3 Ah FLEXVOLT
+print_title: DCB547 FLEXVOLT
+run_blender: true
+review_sheet:
+  subtitle: DeWalt DCB547-XJ FLEXVOLT 18 V 9 Ah / 54 V 3 Ah; revision unconfirmed.
+  views:
+    render: CAD render
+    render_side: POWERSTACK side
+    render_front: Gauge and release
+    render_top: Slide and catch
+    render_bottom: Underside
+  checks:
+    Length: length_mm
+    Width: width_mm
+    Height: height_mm
+  notes:
+  - 138 × 86 × 98 mm DeWalt listing.
+  - Datasheet 138 × 87 × 97 mm; older sheet differs.
+  - Shoulder, vents and slide are estimated.
+  - Check interface before designing a holder.

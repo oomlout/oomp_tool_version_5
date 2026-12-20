@@ -1,0 +1,42 @@
+title: Cordless driver profiles
+use: Separate nominal head length and overall model span on a drill or impact driver.
+avoid: the source model uses a different orientation.
+result: Side elevation, front and top silhouettes on screen or A4.
+inputs:
+  part:
+    type: mapping
+    description: Resolved OOMP record with title, ID and millimetre segments.
+  segments:
+    type: array
+    description: Optional alternative geometry in mm.
+    required: false
+  label:
+    type: string
+    description: Interpretation of the dimensions.
+    default: External tool reference
+  paper:
+    type: string
+    description: Screen layout or landscape A4.
+    choices:
+    - standalone
+    - a4
+    default: standalone
+match:
+  fields:
+    model_kind: [cordless_driver]
+dependencies:
+- helper/three_d/cordless_driver/lettering.py
+- tool_model.py
+- working_photo_tools.py
+- helper/three_d/primitives.py
+- helper/dimension/projection.py
+- helper/dimension/tool_orthographic/sheet.py
+- helper/dimension/a4.py
+- helper/dimension/oomlout-LOGO-unshaded-vector.svg
+- oomp_labels.py
+- bip_39_wordlist.txt
+- helper/dimension/tool_orthographic/working.py
+- helper/three_d/cordless_driver/working.py
+- helper/three_d/cordless_driver/compact.py
+- helper/three_d/cordless_driver/single_light.py
+- helper/three_d/cordless_driver/helper.yaml
