@@ -1,7 +1,3 @@
-classification: stationery
-color: ''
-description_extra: ''
-description_main: prit_style
 distributors: []
 holder_profile:
 - h: 96
@@ -25,7 +21,6 @@ holders:
   quantity: 1
   source_id: tool_tdpb_glue_stick_prit_medium_knife
 key: tool_tdpb_glue_stick_prit_medium
-manufacturer: ''
 model_kind: pritt_stick
 model_note: Representative PLUS Pritt medium NS-702, approximately 20 g and 26 × 95
   mm. The red closed body and dark twist base are simplified, with estimated cap and
@@ -92,8 +87,6 @@ parameters:
   cap_length_mm: 28
   diameter_mm: 26
   length_mm: 95
-part_number: ''
-size: medium
 sources:
 - supports: Manufacturer lists medium, approximately 20 g, 26 mm diameter and 95 mm
     overall height.
@@ -113,12 +106,11 @@ taxonomy_13: ''
 taxonomy_14: ''
 taxonomy_15: ''
 taxonomy_2: glue_stick
-taxonomy_3: medium
+taxonomy_3: ''
 taxonomy_4: ''
-taxonomy_5: prit_style
+taxonomy_5: medium
 taxonomy_6: ''
-taxonomy_7: ''
+taxonomy_7: prit_style
 taxonomy_8: ''
 taxonomy_9: ''
 title: Medium Prit glue stick
-type: glue_stick

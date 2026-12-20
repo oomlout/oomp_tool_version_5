@@ -1,11 +1,22 @@
 <!-- oomp-tools:start -->
 # Utility knife, 17 mm blade
 
-[Tool catalogue](../../README.md) / [knife utility](../../navigation_oomp/tool/knife_utility/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [knife](../../navigation_oomp/tool/knife/) / [utility](../../navigation_oomp/tool/knife/utility/)
 
 `tool_knife_utility_17_mm_blade`
 
 **Holder clearance profile.** Geometry follows the holder clearance profile. Its dimensions describe the pocket used in the source design. Physical tool dimensions and fit have yet to be measured.
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `knife` |
+| `taxonomy_3` | `utility` |
+| `taxonomy_5` | `17_mm_blade` |
+
+</details>
 
 ## Model files
 

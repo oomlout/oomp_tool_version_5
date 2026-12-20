@@ -1,13 +1,24 @@
 <!-- oomp-tools:start -->
 # Red side cutters, 110 mm
 
-[Tool catalogue](../../README.md) / [side cutters](../../navigation_oomp/tool/side_cutters/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [side cutters](../../navigation_oomp/tool/side_cutters/)
 
 `tool_side_cutters_110_mm_length_red`
 
 **Photo-based tool model.** Open-pose photo trace with a provisional 110 mm closed-length reference (Rapid SA-706 RED). Grip thickness is estimated.
 
 ![Blender render of Red side cutters, 110 mm](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `side_cutters` |
+| `taxonomy_5` | `110_mm_length` |
+| `taxonomy_6` | `red` |
+
+</details>
 
 ## Photograph and measurements
 

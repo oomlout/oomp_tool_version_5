@@ -1,11 +1,22 @@
 <!-- oomp-tools:start -->
 # Sharpie-style felt-tip pen, 13 × 137 mm
 
-[Tool catalogue](../../README.md) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/README.md)
+[Tool catalogue](../../README.md) / [stationery](../../navigation_oomp/stationery/) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/)
 
 `stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style`
 
 **External tool reference.** Nominal capped body from the vertical holder's tool identity. The 14 mm pocket includes clearance. Cap and barrel split are illustrative.
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `stationery` |
+| `taxonomy_2` | `felt_tip_pen` |
+| `taxonomy_5` | `13_mm_diameter_137_mm_length` |
+| `taxonomy_7` | `sharpie_style` |
+
+</details>
 
 ## Model files
 

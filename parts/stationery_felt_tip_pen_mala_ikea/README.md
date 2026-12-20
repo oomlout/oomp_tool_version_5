@@ -1,11 +1,22 @@
 <!-- oomp-tools:start -->
 # IKEA MÅLA marker
 
-[Tool catalogue](../../README.md) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/README.md)
+[Tool catalogue](../../README.md) / [stationery](../../navigation_oomp/stationery/) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/)
 
 `stationery_felt_tip_pen_mala_ikea`
 
 **Holder clearance profile.** Geometry follows the holder clearance profile. Its dimensions describe the pocket used in the source design. Physical tool dimensions and fit have yet to be measured.
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `stationery` |
+| `taxonomy_2` | `felt_tip_pen` |
+| `taxonomy_7` | `mala` |
+| `taxonomy_14` | `ikea` |
+
+</details>
 
 ## Model files
 

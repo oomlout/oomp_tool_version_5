@@ -1,7 +1,3 @@
-classification: tool
-color: ''
-description_extra: ''
-description_main: ''
 distributors: []
 holder_profile:
 - h: 27.5
@@ -22,7 +18,6 @@ holders:
   source_id: tool_knife_utility_blade_disposal_can_olfa_dc_3
 key: tool_knife_utility_blade_disposal_can_olfa_dc_3
 legacy_id: tool_knife_utility_blade_disposal_can_olfa_dc_3
-manufacturer: olfa
 model_kind: olfa_can
 model_note: Round yellow body and red face approximation using OLFA's overall length
   and thickness and product photograph. The sliding door, lettering and rim details
@@ -72,8 +67,6 @@ oomp_id: tool_knife_utility_blade_disposal_can_olfa_dc_3
 parameters:
   depth_mm: 24
   diameter_mm: 67
-part_number: dc_3
-size: ''
 sources:
 - supports: Overall length of 67 mm and thickness of 24 mm.
   title: OLFA Corporation DC-3 dimensions
@@ -102,16 +95,15 @@ taxonomy_12: ''
 taxonomy_13: ''
 taxonomy_14: olfa
 taxonomy_15: dc_3
-taxonomy_2: knife_utility_blade_disposal_can
-taxonomy_3: ''
-taxonomy_4: ''
+taxonomy_2: knife
+taxonomy_3: utility
+taxonomy_4: blade_disposal_can
 taxonomy_5: ''
 taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 title: OLFA DC-3 blade disposal can
-type: knife_utility_blade_disposal_can
 id: tool_knife_utility_blade_disposal_can_olfa_dc_3
 directory: parts/tool_knife_utility_blade_disposal_can_olfa_dc_3
 md5: 9f1af56706b97aca3745404231d33c7e

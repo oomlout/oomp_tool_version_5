@@ -1,7 +1,10 @@
 <!-- oomp-tools:start -->
-# Glue Stick
+# Stationery / Glue Stick
+
+[Up one level](../)
+
 
 | Tool | Geometry |
 | --- | --- |
-| [Medium Prit glue stick](../../../parts/stationery_glue_stick_medium_prit_style/README.md) | External tool reference |
+| [Medium Prit glue stick](../../../parts/stationery_glue_stick_medium_prit_style/) | External tool reference |
 <!-- oomp-tools:end -->

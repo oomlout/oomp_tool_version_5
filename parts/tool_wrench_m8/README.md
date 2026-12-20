@@ -1,13 +1,23 @@
 <!-- oomp-tools:start -->
 # M8 spanner
 
-[Tool catalogue](../../README.md) / [wrench](../../navigation_oomp/tool/wrench/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [wrench](../../navigation_oomp/tool/wrench/)
 
 `tool_wrench_m8`
 
 **External tool reference.** Generic 8 mm combination spanner using Stahlwille OPEN BOX 14 article 40100808 as a dimensional reference. Length and both head widths and thicknesses follow the catalogue. The straight body, head outlines and ring offset are simplified. The workshop specimen has not been measured.
 
 ![Blender render of M8 spanner](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `wrench` |
+| `taxonomy_5` | `m8` |
+
+</details>
 
 ## Model files
 

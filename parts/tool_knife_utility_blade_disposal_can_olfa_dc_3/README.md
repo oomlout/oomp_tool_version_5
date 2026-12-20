@@ -1,13 +1,26 @@
 <!-- oomp-tools:start -->
 # OLFA DC-3 blade disposal can
 
-[Tool catalogue](../../README.md) / [knife utility blade disposal can](../../navigation_oomp/tool/knife_utility_blade_disposal_can/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [knife](../../navigation_oomp/tool/knife/) / [utility](../../navigation_oomp/tool/knife/utility/) / [blade disposal can](../../navigation_oomp/tool/knife/utility/blade_disposal_can/)
 
 `tool_knife_utility_blade_disposal_can_olfa_dc_3`
 
 **External tool reference.** Round yellow body and red face approximation using OLFA's overall length and thickness and product photograph. The sliding door, lettering and rim details are omitted.
 
 ![Blender render of OLFA DC-3 blade disposal can](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `knife` |
+| `taxonomy_3` | `utility` |
+| `taxonomy_4` | `blade_disposal_can` |
+| `taxonomy_14` | `olfa` |
+| `taxonomy_15` | `dc_3` |
+
+</details>
 
 ## Model files
 

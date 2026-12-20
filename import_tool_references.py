@@ -18,6 +18,9 @@ def collect_holders(**kwargs):
     manifest = source / "parts_source" / "catalogue.txt"
     for identifier in manifest.read_text(encoding="utf-8").splitlines():
         record = read_yaml(source / "parts_source" / identifier / "working.yaml")
+        if "box_config" in record:
+            # The holder explorer can define boxes without a catalogue tool.
+            continue
         profile = record["profile"]
         # Match new holder taxonomy to the original OOMP tool record keys.
         profile = profile.replace("tool_spanner_", "tool_wrench_").replace("_precision_tall_60_mm", "_wera_60_mm")

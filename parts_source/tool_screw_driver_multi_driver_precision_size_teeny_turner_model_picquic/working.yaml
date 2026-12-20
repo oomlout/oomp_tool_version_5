@@ -1,7 +1,3 @@
-classification: tool
-color: ''
-description_extra: ''
-description_main: teeny_turner_model
 distributors: []
 holder_profile:
 - h: 28
@@ -22,7 +18,6 @@ holders:
   source_id: oobb_part_tool_holder_vertical_3_width_3_height_31_mm_depth_tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic_tool_extra
 key: picquic_teeny_turner
 legacy_id: tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic
-manufacturer: picquic
 model_kind: stepped_body
 model_note: Four coaxial sections follow the archived OOMP drawing, read at its document
   scale. The handle and exposed bit use simplified round sections.
@@ -101,8 +96,6 @@ parameters:
   - 4
   - 7
   - 41.5
-part_number: ''
-size: precision_size
 sources:
 - supports: Product identification and supplied bits.
   title: Picquic Teeny Turner
@@ -128,13 +121,12 @@ taxonomy_12: ''
 taxonomy_13: ''
 taxonomy_14: picquic
 taxonomy_15: ''
-taxonomy_2: screw_driver_multi_driver
-taxonomy_3: precision_size
+taxonomy_2: screw_driver
+taxonomy_3: multi_driver
 taxonomy_4: ''
-taxonomy_5: teeny_turner_model
+taxonomy_5: precision_size
 taxonomy_6: ''
-taxonomy_7: ''
+taxonomy_7: teeny_turner_model
 taxonomy_8: ''
 taxonomy_9: ''
 title: Picquic Teeny Turner precision multi-driver
-type: screw_driver_multi_driver

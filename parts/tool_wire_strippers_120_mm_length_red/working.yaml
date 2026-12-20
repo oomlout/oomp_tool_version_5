@@ -1,7 +1,3 @@
-classification: tool
-color: red
-description_extra: ''
-description_main: ''
 distributors: []
 holder_profile:
 - h: 11
@@ -41,7 +37,6 @@ holders:
   quantity: 1
   source_id: tool_wire_strippers_generic_120_red
 key: tool_wire_strippers_generic_120_red
-manufacturer: ''
 model_kind: photo_reference
 model_note: Open-pose photo trace scaled to the candidate Anvil AV-LDWS catalogue
   length of 130 mm. The 120 mm OOMP label is retained. Thickness is estimated.
@@ -373,8 +368,6 @@ parameters:
   - - 197.5
     - 22.5
   trace_divisor: 8
-part_number: ''
-size: 120_mm_length
 sources:
 - supports: Upstream tool naming and clearance geometry used in the holder migration.
   title: OOBB v4 tool shapes
@@ -390,15 +383,14 @@ taxonomy_13: ''
 taxonomy_14: ''
 taxonomy_15: ''
 taxonomy_2: wire_strippers
-taxonomy_3: 120_mm_length
-taxonomy_4: red
-taxonomy_5: ''
-taxonomy_6: ''
+taxonomy_3: ''
+taxonomy_4: ''
+taxonomy_5: 120_mm_length
+taxonomy_6: red
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 title: Red wire strippers, 120 mm
-type: wire_strippers
 id: tool_wire_strippers_120_mm_length_red
 directory: parts/tool_wire_strippers_120_mm_length_red
 md5: 4684bcf9faf844762ccb39887b7e83e3

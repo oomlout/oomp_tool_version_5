@@ -1,7 +1,3 @@
-classification: stationery
-color: ''
-description_extra: ''
-description_main: clear_lid
 distributors: []
 holder_profile:
 - h: 112
@@ -36,7 +32,6 @@ holders:
   quantity: 6
   source_id: tool_marker_bic_clear_lid_x6
 key: tool_marker_bic_clear_lid
-manufacturer: bic
 model_kind: holder_envelope
 model_note: Geometry follows the holder clearance profile. Its dimensions describe
   the pocket used in the source design. Physical tool dimensions and fit have yet
@@ -75,8 +70,6 @@ oobb_details:
   units: mm
 oobb_type: tool_reference
 oomp_id: stationery_felt_tip_pen_clear_lid_bic
-part_number: ''
-size: ''
 sources:
 - supports: Upstream tool naming and clearance geometry used in the holder migration.
   title: OOBB v4 tool shapes
@@ -94,10 +87,9 @@ taxonomy_15: ''
 taxonomy_2: felt_tip_pen
 taxonomy_3: ''
 taxonomy_4: ''
-taxonomy_5: clear_lid
+taxonomy_5: ''
 taxonomy_6: ''
-taxonomy_7: ''
+taxonomy_7: clear_lid
 taxonomy_8: ''
 taxonomy_9: ''
 title: BIC clear-lid marker
-type: felt_tip_pen

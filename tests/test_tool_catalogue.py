@@ -7,8 +7,45 @@ import yaml
 
 import working
 import working_oomp
-from tool_catalogue import ROOT, read_yaml
+from tool_catalogue import ROOT, read_yaml, records
 from working_oomp_populate import holder_members
+from working_tool_declarations import get_tools
+
+
+def test_numbered_taxonomy_and_catalogue_ids():
+    legacy_fields = {"classification", "type", "size", "color", "description_main",
+                     "description_extra", "manufacturer", "part_number"}
+    declared = {}
+    for tool in get_tools():
+        assert not legacy_fields.intersection(tool)
+        values = [tool.get(f"taxonomy_{n}", "") for n in range(1, 16)]
+        identifier = "_".join(value for value in values if value)
+        assert identifier not in declared
+        assert identifier == tool.get("legacy_id", identifier)
+        declared[identifier] = values
+    for stage in ("parts_source", "parts"):
+        found = set()
+        for folder, part in records(stage=stage):
+            assert not legacy_fields.intersection(part)
+            assert [part[f"taxonomy_{n}"] for n in range(1, 16)] == declared[folder.name]
+            assert part["oomp_id"] == folder.name
+            found.add(folder.name)
+        assert found == set(declared)
+
+
+def test_pliers_branches_and_stanley_dimensions():
+    pliers = {p["taxonomy_3"]: (folder, p) for folder, p in records(filter="tool_pliers_")}
+    for subtype in ("needle_nose", "locking"):
+        folder, part = pliers[subtype]
+        assert (part["taxonomy_1"], part["taxonomy_2"]) == ("tool", "pliers")
+        page = ROOT / "navigation_oomp" / "tool" / "pliers" / subtype / "README.md"
+        assert folder.name in page.read_text(encoding="utf-8")
+    folder, part = pliers["locking"]
+    assert (part["taxonomy_14"], part["taxonomy_15"]) == ("stanley", "fmht0_75467")
+    assert part["model_kind"] == "box"
+    mesh = trimesh.load_mesh(folder / "three_d_model/working.stl")
+    assert mesh.is_volume and mesh.extents.tolist() == pytest.approx([75, 180, 22])
+    assert mesh.volume == pytest.approx(75 * 180 * 22)
 
 
 def test_compound_holder_membership():

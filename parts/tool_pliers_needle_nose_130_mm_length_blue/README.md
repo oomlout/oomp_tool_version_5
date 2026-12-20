@@ -1,13 +1,25 @@
 <!-- oomp-tools:start -->
 # Blue needle-nose pliers, 130 mm
 
-[Tool catalogue](../../README.md) / [pliers needle nose](../../navigation_oomp/tool/pliers_needle_nose/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [pliers](../../navigation_oomp/tool/pliers/) / [needle nose](../../navigation_oomp/tool/pliers/needle_nose/)
 
 `tool_pliers_needle_nose_130_mm_length_blue`
 
 **Photo-based tool model.** Open-pose photo trace with a provisional 130 mm closed-length reference (Rapid PC-022). Jaw and grip depths are estimated.
 
 ![Blender render of Blue needle-nose pliers, 130 mm](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `pliers` |
+| `taxonomy_3` | `needle_nose` |
+| `taxonomy_5` | `130_mm_length` |
+| `taxonomy_6` | `blue` |
+
+</details>
 
 ## Photograph and measurements
 

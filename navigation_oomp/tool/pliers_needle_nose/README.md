@@ -1,7 +1,5 @@
 <!-- oomp-tools:start -->
-# Pliers Needle Nose
+# Pliers / Needle Nose
 
-| Tool | Geometry |
-| --- | --- |
-| [Blue needle-nose pliers, 130 mm](../../../parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | Photo-based tool model |
+[Browse Pliers / Needle Nose](../pliers/needle_nose/)
 <!-- oomp-tools:end -->

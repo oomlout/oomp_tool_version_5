@@ -726,6 +726,26 @@ profiles:
     - 0
     - 0
     shape: cylinder
+  tool_pliers_locking_stanley_fmht0_75467:
+  - h: 24
+    points:
+    - - -38.5
+      - 0
+    - - -38.5
+      - 96
+    - - 38.5
+      - 96
+    - - 38.5
+      - 0
+    pos:
+    - 0
+    - -40.25
+    - 1
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: polygon
   tool_pliers_needlenose_generic_130_mm_blue:
   - h: 10
     points:
@@ -1104,6 +1124,26 @@ profiles:
     - 0
     - 0
     shape: polygon
+  tool_stapler_draper_8692:
+  - h: 26
+    points:
+    - - -51
+      - 0
+    - - -51
+      - 80
+    - - 51
+      - 80
+    - - 51
+      - 0
+    pos:
+    - 0
+    - -32.75
+    - 1
+    rot:
+    - 0
+    - 0
+    - 0
+    shape: polygon
   tool_measure_tape_measure_5000_mm_length_stanley_1_30_696:
   - h: 42
     points:
@@ -1221,6 +1261,13 @@ layouts:
     count: 8
     layered: false
     source_id: tool_screwdriver_driver_bit_x8
+  oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x2x12:
+    profile: quarter_inch
+    title: Quarter-inch drive bit
+    layout: 7_place
+    count: 7
+    layered: false
+    source_id: oobb_part_tool_holder_vertical_9_width_3_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_7_multiple_extra
   oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x3x12:
     profile: quarter_inch
     title: Quarter-inch drive bit
@@ -1235,6 +1282,13 @@ layouts:
     count: 7
     layered: false
     source_id: oobb_part_tool_holder_vertical_9_width_4_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_7_multiple_extra
+  oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x2x12:
+    profile: quarter_inch
+    title: Quarter-inch drive bit
+    layout: 8_place
+    count: 8
+    layered: false
+    source_id: oobb_part_tool_holder_vertical_9_width_3_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_8_multiple_extra
   oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x3x12:
     profile: quarter_inch
     title: Quarter-inch drive bit
@@ -1249,6 +1303,13 @@ layouts:
     count: 8
     layered: false
     source_id: oobb_part_tool_holder_vertical_9_width_4_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_8_multiple_extra
+  oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12:
+    profile: quarter_inch
+    title: Quarter-inch drive bit
+    layout: 8_plus_7_layered
+    count: 8
+    layered: true
+    source_id: oobb_part_tool_holder_vertical_9_width_3_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_8_multiple_layered_extra
   oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12:
     profile: quarter_inch
     title: Quarter-inch drive bit
@@ -1263,6 +1324,14 @@ layouts:
     count: 8
     layered: true
     source_id: oobb_part_tool_holder_vertical_9_width_4_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_8_multiple_layered_extra
+  oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24:
+    profile: quarter_inch
+    title: Quarter-inch drive bit block, 3 rows
+    layout: block_3_rows
+    count: 8
+    layered: false
+    source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24
+    row_count: 3
   oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x3x24:
     profile: quarter_inch
     title: Quarter-inch drive bit block, 3 rows
@@ -1271,6 +1340,14 @@ layouts:
     layered: false
     source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x3x24
     row_count: 3
+  oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x2x36:
+    profile: quarter_inch
+    title: Quarter-inch drive bit block, 5 rows
+    layout: block_5_rows
+    count: 8
+    layered: false
+    source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x2x36
+    row_count: 5
   oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36:
     profile: quarter_inch
     title: Quarter-inch drive bit block, 5 rows
@@ -1279,6 +1356,14 @@ layouts:
     layered: false
     source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36
     row_count: 5
+  oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48:
+    profile: quarter_inch
+    title: Quarter-inch drive bit block, 7 rows
+    layout: block_7_rows
+    count: 8
+    layered: false
+    source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48
+    row_count: 7
   oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48:
     profile: quarter_inch
     title: Quarter-inch drive bit block, 7 rows
@@ -1462,6 +1547,13 @@ layouts:
     count: 1
     layered: false
     source_id: tool_tdpb_nozzle_changer
+  oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28:
+    profile: tool_pliers_locking_stanley_fmht0_75467
+    title: Stanley FATMAX straight-jaw locking pliers, 180 mm
+    layout: 1_place
+    count: 1
+    layered: false
+    source_id: tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467
   oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12:
     profile: tool_pliers_needlenose_generic_130_mm_blue
     title: Blue needle-nose pliers, 130 mm
@@ -1595,6 +1687,13 @@ layouts:
     count: 1
     layered: false
     source_id: oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5
+  oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30:
+    profile: tool_stapler_draper_8692
+    title: Draper 8692 stapler
+    layout: 1_place
+    count: 1
+    layered: false
+    source_id: tool_stapler_draper_8692
   oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44:
     profile: tool_measure_tape_measure_5000_mm_length_stanley_1_30_696
     title: Stanley 1-30-696 tape measure, 5 m

@@ -436,6 +436,21 @@ def picquic_sixpac(**kwargs):
     return result
 
 
+def box(**kwargs):
+    dimensions = kwargs["dimensions_mm"]
+    material = kwargs.get("material", "yellow")
+    sections = []
+    sections.append({
+        "name": "Overall dimensions",
+        "shape": "cube",
+        "size": list(dimensions),
+        "material": material,
+        "pos": [0, 0, 0],
+        "rot": [0, 0, 0],
+    })
+    return sections
+
+
 def model_segments(**kwargs):
     kind = kwargs.get("model_kind", "holder_envelope")
     parameters = kwargs.get("parameters", {})
@@ -462,6 +477,7 @@ def model_segments(**kwargs):
             lengths_mm=[length * .04, length * .68, length * .24, length * .04],
         )
     builders = {
+        "box": box,
         "picquic_sixpac": picquic_sixpac,
         "pritt_stick": pritt_stick,
         "open_spanner": open_spanner,

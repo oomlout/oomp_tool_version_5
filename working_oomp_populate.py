@@ -97,20 +97,11 @@ def make_record(**kwargs):
     legacy = kwargs.get("legacy", {})
     holders = kwargs["holders"]
     profiles = kwargs["profiles"]
-    levels = {
-        1: "classification",
-        2: "type",
-        3: "size",
-        4: "color",
-        5: "description_main",
-        6: "description_extra",
-        14: "manufacturer",
-        15: "part_number",
-    }
     key = tool["key"]
-    for level, field in levels.items():
-        tool[field] = tool.get(field, legacy.get(field, ""))
-        tool[f"taxonomy_{level}"] = tool[field]
+    for level in range(1, 16):
+        tool.setdefault(f"taxonomy_{level}", "")
+    if not tool["taxonomy_1"] or not tool["taxonomy_2"]:
+        raise ValueError(f"Missing taxonomy root or family for {key}")
     identifier = build_oomp_id(tool)
     if tool.get("legacy_id", identifier) != identifier:
         raise ValueError(f"Legacy identity changed for {identifier}")
@@ -122,7 +113,7 @@ def make_record(**kwargs):
     tool["holders"] = holders
     tool["model_kind"] = tool.get("model_kind", "holder_envelope")
     tool.setdefault("model_note", "Geometry follows the holder clearance profile. Its dimensions describe the pocket used in the source design. Physical tool dimensions and fit have yet to be measured.")
-    tool["holder_profile"] = single_profile(key=key, profiles=profiles)
+    tool["holder_profile"] = single_profile(key=key, profiles=profiles) if holders else []
     tool["oobb_type"] = "tool_reference"
     tool["oobb_details"] = {
         "oobb_type": "tool_reference",
@@ -142,7 +133,13 @@ def make_record(**kwargs):
             "url": "https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical/blob/93a962a09e0c275c3cfa62187182ac3203bde1b2/scad.py",
             "supports": "Original vertical holder tool selection and pocket dimensions.",
         })
-    else:
+    elif tool["model_kind"] == "box" and holders:
+        sources.append({
+            "title": "OOBB wall holder",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/" + holders[0]["id"],
+            "supports": "Pocket dimensions for the upright tool, based on its overall bounding box.",
+        })
+    elif holders:
         sources.append({
             "title": "OOBB v4 tool shapes",
             "url": "https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_get_items_base_old.py",
@@ -172,7 +169,7 @@ def make_record(**kwargs):
             source.setdefault("part_file", "image.jpg")
         if source.get("image"):
             source.setdefault("part_image", "image.jpg")
-    tool["distributors"] = []
+    tool.setdefault("distributors", [])
     if legacy.get("link_distributor_amazon"):
         tool["distributors"].append({
             "name": "Amazon UK",
@@ -204,7 +201,7 @@ def main(**kwargs):
     extras = []
     for tool in tools:
         key = tool["key"]
-        if not memberships[key]:
+        if not memberships[key] and tool.get("holder_required", True):
             raise ValueError(f"No holder for {key}")
         record = make_record(
             tool=tool,

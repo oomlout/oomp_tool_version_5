@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Closed utility knife, 17 mm
 
-[Tool catalogue](../../README.md) / [knife craft](../../navigation_oomp/tool/knife_craft/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [knife](../../navigation_oomp/tool/knife/) / [craft](../../navigation_oomp/tool/knife/craft/)
 
 `tool_knife_craft_17_mm_black_exacto_style`
 
@@ -10,6 +10,19 @@
 Exacto is the holder project's spelling. The source gives no manufacturer article number.
 
 ![Blender render of Closed utility knife, 17 mm](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `knife` |
+| `taxonomy_3` | `craft` |
+| `taxonomy_5` | `17_mm` |
+| `taxonomy_6` | `black` |
+| `taxonomy_7` | `exacto_style` |
+
+</details>
 
 ## Photograph and measurements
 

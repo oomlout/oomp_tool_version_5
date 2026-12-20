@@ -1,13 +1,23 @@
 <!-- oomp-tools:start -->
 # M7 spanner
 
-[Tool catalogue](../../README.md) / [wrench](../../navigation_oomp/tool/wrench/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [wrench](../../navigation_oomp/tool/wrench/)
 
 `tool_wrench_m7`
 
 **External tool reference.** Generic 7 mm open-end spanner using the FACOM 34.7 as a dimensional reference. Length, maximum head width and thickness follow the catalogue. The square-on jaws and shank are simplified, and the workshop specimen has not been measured.
 
 ![Blender render of M7 spanner](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `wrench` |
+| `taxonomy_5` | `m7` |
+
+</details>
 
 ## Model files
 

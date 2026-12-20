@@ -1,11 +1,25 @@
 <!-- oomp-tools:start -->
 # Mitutoyo 500-196-30 digital caliper, 150 mm
 
-[Tool catalogue](../../README.md) / [measure caliper digital](../../navigation_oomp/tool/measure_caliper_digital/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [measure](../../navigation_oomp/tool/measure/) / [caliper](../../navigation_oomp/tool/measure/caliper/) / [digital](../../navigation_oomp/tool/measure/caliper/digital/)
 
 `tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30`
 
 **External tool reference.** Closed caliper. Overall length, beam width and outside jaw length follow the Mitutoyo dimensional drawing. Slider, jaws and display are simplified for identification.
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `measure` |
+| `taxonomy_3` | `caliper` |
+| `taxonomy_4` | `digital` |
+| `taxonomy_5` | `150_mm_length` |
+| `taxonomy_14` | `mitutoyo` |
+| `taxonomy_15` | `mit500_196_30` |
+
+</details>
 
 ## Model files
 

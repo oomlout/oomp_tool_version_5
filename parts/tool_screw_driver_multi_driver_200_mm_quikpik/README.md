@@ -1,13 +1,25 @@
 <!-- oomp-tools:start -->
 # Quikpik multi-driver, 200 mm
 
-[Tool catalogue](../../README.md) / [screw driver multi driver](../../navigation_oomp/tool/screw_driver_multi_driver/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [screw driver](../../navigation_oomp/tool/screw_driver/) / [multi driver](../../navigation_oomp/tool/screw_driver/multi_driver/)
 
 `tool_screw_driver_multi_driver_200_mm_quikpik`
 
 **External tool reference.** Representative Picquic SIXPAC Plus, 200 mm overall and 32 mm handle diameter from a distributor listing. Picquic specifies 3-inch quarter-inch bits and a 7/16-inch hex bolster. Exposed bit, shank and bolster lengths are estimates for the stored-bit pose. The handle contour, stored bits and workshop specimen have not been measured.
 
 ![Blender render of Quikpik multi-driver, 200 mm](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `screw_driver` |
+| `taxonomy_3` | `multi_driver` |
+| `taxonomy_5` | `200_mm` |
+| `taxonomy_7` | `quikpik` |
+
+</details>
 
 ## Model files
 

@@ -1,7 +1,3 @@
-classification: tool
-color: ''
-description_extra: ''
-description_main: ''
 distributors: []
 holder_profile:
 - h: 10
@@ -29,7 +25,6 @@ holders:
   quantity: 1
   source_id: oobb_part_holder_tool_spanner_m21_1_place_5x5x12
 key: tool_wrench_m21
-manufacturer: ''
 model_kind: combination_spanner
 model_note: Generic 21 mm combination spanner using Stahlwille OPEN BOX 14 article
   40102121 as a dimensional reference. Length and both head widths and thicknesses
@@ -272,8 +267,6 @@ parameters:
   length_mm: 280
   ring_thickness_mm: 13
   ring_width_mm: 29.8
-part_number: ''
-size: m21
 sources:
 - supports: 21 mm jaw, 280 mm length, 43 mm open head width, 29.8 mm ring width, and
     8.5 mm and 13 mm head thicknesses.
@@ -293,15 +286,14 @@ taxonomy_13: ''
 taxonomy_14: ''
 taxonomy_15: ''
 taxonomy_2: wrench
-taxonomy_3: m21
+taxonomy_3: ''
 taxonomy_4: ''
-taxonomy_5: ''
+taxonomy_5: m21
 taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 title: M21 spanner
-type: wrench
 id: tool_wrench_m21
 directory: parts/tool_wrench_m21
 md5: a6e5c9078a69a7120614ba47924ba550

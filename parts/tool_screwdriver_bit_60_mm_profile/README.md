@@ -1,13 +1,24 @@
 <!-- oomp-tools:start -->
 # Driver bit, 60 mm profile
 
-[Tool catalogue](../../README.md) / [screwdriver bit](../../navigation_oomp/tool/screwdriver_bit/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [screwdriver](../../navigation_oomp/tool/screwdriver/) / [bit](../../navigation_oomp/tool/screwdriver/bit/)
 
 `tool_screwdriver_bit_60_mm_profile`
 
 **External tool reference.** Representative 60 mm quarter-inch double-ended PH2/PZ2 bit. Length and drive size follow the HiKOKI product. The tapered hexagonal tips are simplified and their length and end diameter are estimates.
 
 ![Blender render of Driver bit, 60 mm profile](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `screwdriver` |
+| `taxonomy_3` | `bit` |
+| `taxonomy_5` | `60_mm_profile` |
+
+</details>
 
 ## Model files
 

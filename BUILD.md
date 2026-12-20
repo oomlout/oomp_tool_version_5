@@ -28,7 +28,7 @@ Each stage accepts the same `--filter` option. The global indexes include every 
 
 Run `python working.py --filter tool_side_cutters_110 --render-blender` for a photographed tool or `python working.py --filter tool_wrench_m10 --render-blender` for a dimensioned spanner. Run `python working_blender.py` to render all supported studio models. Blender produces two PNG views and an editable scene. Each photo model also has a measurement sheet and an outline registered to the original image. [Measurements and photo capture notes](parts/PHOTO_MODELS.md) · [Holder modelling queue](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/presentation/tool-model-handoff)
 
-Edit the multiline dictionaries in [working_tool_declarations.py](working_tool_declarations.py). Each declaration names a source profile and either specifies the OOMP identity fields or selects a legacy identity. Add dimensions under `parameters`, explain what they describe under `model_note`, and list the documents that support them under `sources`. The shape builders and their defaults live in [working_tool_geometry.py](working_tool_geometry.py).
+Edit the multiline dictionaries in [working_tool_declarations.py](working_tool_declarations.py). Each declaration names a source profile and supplies its numbered taxonomy. For archived tools, populate also checks that the generated ID matches the archived ID. Add dimensions under `parameters`, explain what they describe under `model_note`, and list the documents that support them under `sources`. The shape builders and their defaults live in [working_tool_geometry.py](working_tool_geometry.py).
 
 [Populate](working_oomp_populate.py) assigns tool quantities per layout. The paired glue-stick holder takes one glue stick and one craft knife. The two layered bit holders each have 15 places. The mixed stand accepts two M10 wrenches and the first five sizes of the six-key metric set. Each of these shares a tool record with the single-tool layouts. The two 13 × 137 mm marker records retain the branded and generic identities used by their source projects.
 
@@ -36,7 +36,22 @@ For local changes to a canonical part, create `parts/<id>/working_manual.yaml`. 
 
 ## Taxonomy and sourcing
 
-Levels 1–6 hold classification, type, size, colour, main description and extra description, in that order. Levels 7–13 are available for future refinements. Levels 14 and 15 hold manufacturer and part number. Joining non-empty levels yields the canonical ID. Existing OOMP records keep their original identifiers, including the `stationery` classification and legacy manufacturer number formatting. Blank manufacturer and part-number fields mean the source did not identify them. Archived distributor references retain their original identifiers and URLs.
+Declare identities directly with numbered fields in `working_tool_declarations.py`. Populate fills unused levels with empty strings. The shared OOMP helper joins the nonempty values in numeric order to produce the ID. The profile lookup `key` and archived evidence lookup `legacy_id` are separate from the current taxonomy. Preserve existing IDs when splitting a family into levels.
+
+| Level | Meaning | Stanley example |
+| --- | --- | --- |
+| `taxonomy_1` | Catalogue root | `tool` |
+| `taxonomy_2` | Family | `pliers` |
+| `taxonomy_3` | Subtype | `locking` |
+| `taxonomy_4` | Further variant or series | |
+| `taxonomy_5` | Nominal size or dimensions | `180_mm_length` |
+| `taxonomy_6` | Colour where part of the identity | |
+| `taxonomy_7` | Distinguishing feature or style | `straight_jaw` |
+| `taxonomy_8` to `taxonomy_13` | Additional refinements if needed | |
+| `taxonomy_14` | Manufacturer | `stanley` |
+| `taxonomy_15` | Manufacturer part number | `fmht0_75467` |
+
+The navigation tree groups tools by the first four levels. Every part page shows its populated levels. Keep distributors' own part numbers and original source fields in the supporting evidence. For a box model, give `parameters.dimensions_mm` in X, Y, Z order and record the provenance of the dimensions. Run the full catalogue build after moving branches so every affected page and index is regenerated.
 
 The local [holder snapshot](source_file/tool_references/holder_v5.yaml) contains each layout's source ID and the original clearance primitives. [Legacy OOMP evidence](source_file/tool_references/legacy.yaml) records the identity, archived supplier fields and available CorelDRAW outlines. Wera and Mitutoyo PDFs, the OLFA photograph and the Wera datasheet product images are in [tool references](source_file/tool_references/), with source URLs on the relevant tool pages. Each holder thumbnail comes from that layout's `3dpr_presentation.png`. Links labelled “holder files” open the original part page when the holder checkout sits beside this repository.
 

@@ -1,11 +1,24 @@
 <!-- oomp-tools:start -->
 # Picquic Teeny Turner precision multi-driver
 
-[Tool catalogue](../../README.md) / [screw driver multi driver](../../navigation_oomp/tool/screw_driver_multi_driver/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [screw driver](../../navigation_oomp/tool/screw_driver/) / [multi driver](../../navigation_oomp/tool/screw_driver/multi_driver/)
 
 `tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic`
 
 **External tool reference.** Four coaxial sections follow the archived OOMP drawing, read at its document scale. The handle and exposed bit use simplified round sections.
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `screw_driver` |
+| `taxonomy_3` | `multi_driver` |
+| `taxonomy_5` | `precision_size` |
+| `taxonomy_7` | `teeny_turner_model` |
+| `taxonomy_14` | `picquic` |
+
+</details>
 
 ## Model files
 

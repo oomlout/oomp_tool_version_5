@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # OOMP tool catalogue
 
-Workshop tools and stationery used by OOBB part holder v5. Each part page includes a dimension drawing, editable OpenSCAD, exchange models and the layouts that use it.
+Workshop tools and stationery with dimension drawings, editable OpenSCAD and exchange models. Part pages link to matching OOBB part holder v5 layouts where available.
 
 [Build and edit the catalogue](BUILD.md) · [Source files](source_file/tool_references/)
 
@@ -15,17 +15,21 @@ Workshop tools and stationery used by OOBB part holder v5. Each part page includ
 | --- | --- |
 | [![OLFA DC-3 blade disposal can](parts/tool_knife_utility_blade_disposal_can_olfa_dc_3/three_d_model/render.png)](parts/tool_knife_utility_blade_disposal_can_olfa_dc_3/README.md) | [![Stanley 1-30-696 tape measure, 5 m](parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/three_d_model/render.png)](parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/README.md) |
 
-| [Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | [Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) |
+| [Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/README.md) | [Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) |
 | --- | --- |
-| [![Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/three_d_model/render.png)](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | [![Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/three_d_model/render.png)](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) |
+| [![Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/three_d_model/render.png)](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/README.md) | [![Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/three_d_model/render.png)](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) |
 
-| [Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/README.md) | [Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) |
+| [Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) | [Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/README.md) |
 | --- | --- |
-| [![Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/three_d_model/render.png)](parts/tool_screwdriver_bit_60_mm_profile/README.md) | [![Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/three_d_model/render.png)](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) |
+| [![Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/three_d_model/render.png)](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) | [![Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/three_d_model/render.png)](parts/tool_screwdriver_bit_60_mm_profile/README.md) |
 
-| [Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/README.md) | [Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) |
+| [Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) | [Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/README.md) |
 | --- | --- |
-| [![Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/three_d_model/render.png)](parts/tool_side_cutters_110_mm_length_red/README.md) | [![Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/three_d_model/render.png)](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) |
+| [![Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/three_d_model/render.png)](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) | [![Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/three_d_model/render.png)](parts/tool_side_cutters_110_mm_length_red/README.md) |
+
+| [Draper 8692 DIY Series stapler](parts/tool_stapler_draper_8692/README.md) | [Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) |
+| --- | --- |
+| [![Draper 8692 DIY Series stapler](parts/tool_stapler_draper_8692/three_d_model/render.png)](parts/tool_stapler_draper_8692/README.md) | [![Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/three_d_model/render.png)](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) |
 
 | [Red wire strippers, 120 mm](parts/tool_wire_strippers_120_mm_length_red/README.md) | [M10 spanner](parts/tool_wrench_m10/README.md) |
 | --- | --- |
@@ -53,6 +57,7 @@ The illustrated booklets show the printed holders and how the tools fit into the
 - [Closed utility knife, 17 mm holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38.pdf)
 - [OLFA DC-3 blade disposal can holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5.pdf)
 - [Stanley 1-30-696 tape measure, 5 m holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44.pdf)
+- [Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28.pdf)
 - [Blue needle-nose pliers, 130 mm holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66.pdf)
 - [Blue needle-nose pliers, 130 mm holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12.pdf)
 - [Quikpik multi-driver, 200 mm holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66.pdf)
@@ -61,17 +66,24 @@ The illustrated booklets show the printed holders and how the tools fit into the
 - [Driver bit, 60 mm profile holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10.pdf)
 - [Driver bit, 60 mm profile holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_6_place_7x3x10/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_driver_bit_60mm_6_place_7x3x10.pdf)
 - [Driver bit, 60 mm profile holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_8_place_9x3x10/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_driver_bit_60mm_8_place_9x3x10.pdf)
+- [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x2x12/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x2x12.pdf)
 - [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x3x12/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x3x12.pdf)
 - [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12.pdf)
+- [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x2x12/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x2x12.pdf)
 - [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x3x12/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x3x12.pdf)
 - [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12.pdf)
+- [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12.pdf)
 - [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12.pdf)
 - [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x4x12/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x4x12.pdf)
+- [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24.pdf)
 - [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x3x24/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x3x24.pdf)
+- [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x2x36/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x2x36.pdf)
 - [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36.pdf)
+- [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48.pdf)
 - [Quarter-inch drive bit holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48.pdf)
 - [Red side cutters, 110 mm holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66.pdf)
 - [Red side cutters, 110 mm holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_side_cutters_generic_110mm_1_place_5x5x13/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_side_cutters_generic_110mm_1_place_5x5x13.pdf)
+- [Draper 8692 DIY Series stapler holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30.pdf)
 - [Round black timer, 80 × 30 mm holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34.pdf)
 - [Red wire strippers, 120 mm holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66.pdf)
 - [Red wire strippers, 120 mm holder README](https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/blob/main/parts/oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13/README.md#assembly) · [Print booklet (PDF)](source_file/tool_references/holders/oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13.pdf)
@@ -93,7 +105,7 @@ The illustrated booklets show the printed holders and how the tools fit into the
 
 ## Catalogue
 
-37 tool records cover 64 holder layouts. Browse by [OOMP taxonomy](navigation_oomp/README.md) or [holder layout](HOLDERS.md).
+39 tool records cover 72 holder layouts. Browse by [OOMP taxonomy](navigation_oomp/README.md) or [holder layout](HOLDERS.md).
 
 | Tool | Geometry |
 | --- | --- |
@@ -101,8 +113,8 @@ The illustrated booklets show the printed holders and how the tools fit into the
 | [BIC clear-lid marker](parts/stationery_felt_tip_pen_clear_lid_bic/README.md) | Holder clearance profile |
 | [Large German marker](parts/stationery_felt_tip_pen_large_german_style/README.md) | Holder clearance profile |
 | [IKEA MÅLA marker](parts/stationery_felt_tip_pen_mala_ikea/README.md) | Holder clearance profile |
-| [Sharpie standard-tip marker, 13 × 137 mm](parts/stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie/README.md) | External tool reference |
 | [Thick patterned marker](parts/stationery_felt_tip_pen_thick_patterned/README.md) | Holder clearance profile |
+| [Sharpie standard-tip marker, 13 × 137 mm](parts/stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie/README.md) | External tool reference |
 | [Medium Prit glue stick](parts/stationery_glue_stick_medium_prit_style/README.md) | External tool reference |
 | [TDPB M3 drill cleaner](parts/tool_drill_cleaner_m3_tdpb/README.md) | Holder clearance profile |
 | [TDPB M6 drill cleaner](parts/tool_drill_cleaner_m6_tdpb/README.md) | Holder clearance profile |
@@ -118,6 +130,7 @@ The illustrated booklets show the printed holders and how the tools fit into the
 | [Mitutoyo 500-196-30 digital caliper, 150 mm](parts/tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30/README.md) | External tool reference |
 | [Stanley 1-30-696 tape measure, 5 m](parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/README.md) | External tool reference |
 | [TDPB nozzle changer](parts/tool_nozzle_changer_tdpb/README.md) | Holder clearance profile |
+| [Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/README.md) | Bounding box, 75 × 180 × 22 mm |
 | [Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | Photo-based tool model |
 | [Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) | External tool reference |
 | [Picquic Teeny Turner precision multi-driver](parts/tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic/README.md) | External tool reference |
@@ -127,6 +140,7 @@ The illustrated booklets show the printed holders and how the tools fit into the
 | [Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/README.md) | External tool reference |
 | [Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) | External tool reference |
 | [Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/README.md) | Photo-based tool model |
+| [Draper 8692 DIY Series stapler](parts/tool_stapler_draper_8692/README.md) | Bounding box, 155 × 100 × 24 mm |
 | [Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) | External tool reference |
 | [Red wire strippers, 120 mm](parts/tool_wire_strippers_120_mm_length_red/README.md) | Photo-based tool model |
 | [M10 spanner](parts/tool_wrench_m10/README.md) | External tool reference |

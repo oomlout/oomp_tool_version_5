@@ -1,7 +1,3 @@
-classification: stationery
-color: ''
-description_extra: ''
-description_main: german_style
 distributors: []
 holder_profile:
 - h: 115
@@ -25,7 +21,6 @@ holders:
   quantity: 4
   source_id: tool_marker_german_big_x4
 key: tool_marker_german_big
-manufacturer: ''
 model_kind: holder_envelope
 model_note: Geometry follows the holder clearance profile. Its dimensions describe
   the pocket used in the source design. Physical tool dimensions and fit have yet
@@ -53,8 +48,6 @@ oobb_details:
   units: mm
 oobb_type: tool_reference
 oomp_id: stationery_felt_tip_pen_large_german_style
-part_number: ''
-size: large
 sources:
 - supports: Upstream tool naming and clearance geometry used in the holder migration.
   title: OOBB v4 tool shapes
@@ -70,15 +63,14 @@ taxonomy_13: ''
 taxonomy_14: ''
 taxonomy_15: ''
 taxonomy_2: felt_tip_pen
-taxonomy_3: large
+taxonomy_3: ''
 taxonomy_4: ''
-taxonomy_5: german_style
+taxonomy_5: large
 taxonomy_6: ''
-taxonomy_7: ''
+taxonomy_7: german_style
 taxonomy_8: ''
 taxonomy_9: ''
 title: Large German marker
-type: felt_tip_pen
 id: stationery_felt_tip_pen_large_german_style
 directory: parts/stationery_felt_tip_pen_large_german_style
 md5: 295439dc25850ccc35782aac95feb5cc

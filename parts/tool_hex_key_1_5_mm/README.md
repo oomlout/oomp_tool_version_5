@@ -1,11 +1,21 @@
 <!-- oomp-tools:start -->
 # 1.5 mm metric hex key
 
-[Tool catalogue](../../README.md) / [hex key](../../navigation_oomp/tool/hex_key/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [hex key](../../navigation_oomp/tool/hex_key/)
 
 `tool_hex_key_1_5_mm`
 
 **External tool reference.** The holder specifies the hex size. Arm lengths follow the Wiha 350 short series as a representative example. The holder source leaves the key manufacturer unspecified. The elbow is simplified.
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `hex_key` |
+| `taxonomy_5` | `1_5_mm` |
+
+</details>
 
 ## Model files
 

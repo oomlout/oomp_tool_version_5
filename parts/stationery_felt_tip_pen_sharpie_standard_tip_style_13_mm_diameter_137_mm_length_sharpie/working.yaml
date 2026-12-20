@@ -1,7 +1,3 @@
-classification: stationery
-color: ''
-description_extra: ''
-description_main: sharpie_standard_tip_style_13_mm_diameter_137_mm_length
 distributors: []
 holder_profile:
 - h: 137
@@ -38,7 +34,6 @@ holders:
   source_id: tool_holder_basic
 key: tool_marker_sharpie
 legacy_id: stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie
-manufacturer: sharpie
 model_kind: marker
 model_note: The standard-tip OOMP record matches the branded v4 profile in diameter
   and length. Cap and barrel split are illustrative.
@@ -110,8 +105,6 @@ oomp_id: stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_m
 parameters:
   diameter_mm: 13
   length_mm: 137
-part_number: ''
-size: ''
 sources:
 - supports: Upstream tool naming and clearance geometry used in the holder migration.
   title: OOBB v4 tool shapes
@@ -130,15 +123,14 @@ taxonomy_13: ''
 taxonomy_14: sharpie
 taxonomy_15: ''
 taxonomy_2: felt_tip_pen
-taxonomy_3: ''
+taxonomy_3: sharpie_standard_tip_style
 taxonomy_4: ''
-taxonomy_5: sharpie_standard_tip_style_13_mm_diameter_137_mm_length
+taxonomy_5: 13_mm_diameter_137_mm_length
 taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 title: Sharpie standard-tip marker, 13 × 137 mm
-type: felt_tip_pen
 id: stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie
 directory: parts/stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie
 md5: 5cc8db7cf4b282572ce4ce9812b2a064

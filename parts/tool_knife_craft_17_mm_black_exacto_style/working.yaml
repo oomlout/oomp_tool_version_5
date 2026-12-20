@@ -1,7 +1,3 @@
-classification: tool
-color: black
-description_extra: ''
-description_main: exacto_style
 distributors: []
 holder_profile:
 - h: 27.5
@@ -41,7 +37,6 @@ holders:
   quantity: 1
   source_id: tool_screwdriver_multi_quikpik_200_mm_knife
 key: tool_knife_exacto_17mm_black
-manufacturer: ''
 model_kind: photo_reference
 model_note: Closed exterior based on the photo and a provisional 165 mm STANLEY 0-10-151
   reference. The 17 mm OOMP label is retained. Size variant awaits measurement.
@@ -928,8 +923,6 @@ parameters:
   - - 142.7
     - 409.7
   trace_divisor: 8
-part_number: ''
-size: 17_mm
 sources:
 - supports: Upstream tool naming and clearance geometry used in the holder migration.
   title: OOBB v4 tool shapes
@@ -944,16 +937,15 @@ taxonomy_12: ''
 taxonomy_13: ''
 taxonomy_14: ''
 taxonomy_15: ''
-taxonomy_2: knife_craft
-taxonomy_3: 17_mm
-taxonomy_4: black
-taxonomy_5: exacto_style
-taxonomy_6: ''
-taxonomy_7: ''
+taxonomy_2: knife
+taxonomy_3: craft
+taxonomy_4: ''
+taxonomy_5: 17_mm
+taxonomy_6: black
+taxonomy_7: exacto_style
 taxonomy_8: ''
 taxonomy_9: ''
 title: Closed utility knife, 17 mm
-type: knife_craft
 id: tool_knife_craft_17_mm_black_exacto_style
 directory: parts/tool_knife_craft_17_mm_black_exacto_style
 md5: 3ed7d22b2fe767aa640e0ad35fbcb6b1

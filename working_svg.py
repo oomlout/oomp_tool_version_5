@@ -96,8 +96,9 @@ def main(**kwargs):
             write_file(folder / "working.svg", drawing(part=part, label="Holder clearance profile"))
         else:
             write_file(folder / "working.svg", drawing(part=part))
-            pocket = drawing(part=part, segments=part["holder_profile"], label="Holder clearance profile")
-            write_file(folder / "holder_profile.svg", pocket)
+            if part["holder_profile"]:
+                pocket = drawing(part=part, segments=part["holder_profile"], label="Holder clearance profile")
+                write_file(folder / "holder_profile.svg", pocket)
             if part["model_kind"] == "photo_reference":
                 from working_photo_measurements import publish
                 publish(folder=folder, part=part)

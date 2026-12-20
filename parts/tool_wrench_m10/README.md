@@ -1,13 +1,23 @@
 <!-- oomp-tools:start -->
 # M10 spanner
 
-[Tool catalogue](../../README.md) / [wrench](../../navigation_oomp/tool/wrench/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [wrench](../../navigation_oomp/tool/wrench/)
 
 `tool_wrench_m10`
 
 **External tool reference.** Generic 10 mm combination spanner using the Bahco 111M-10 as a dimensional reference. Length and head widths and thicknesses follow the catalogue. The straight shank, jaw outline and six-point ring are simplified. The workshop specimen has not been measured.
 
 ![Blender render of M10 spanner](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `wrench` |
+| `taxonomy_5` | `m10` |
+
+</details>
 
 ## Model files
 

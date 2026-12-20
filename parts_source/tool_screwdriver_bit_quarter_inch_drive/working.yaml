@@ -1,7 +1,3 @@
-classification: tool
-color: ''
-description_extra: ''
-description_main: ''
 distributors: []
 holder_profile:
 - h: 100
@@ -16,6 +12,10 @@ holder_profile:
   - 0
   shape: cylinder
 holders:
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x2x12
+  layout: 7_place
+  quantity: 7
+  source_id: oobb_part_tool_holder_vertical_9_width_3_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_7_multiple_extra
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x3x12
   layout: 7_place
   quantity: 7
@@ -24,6 +24,10 @@ holders:
   layout: 7_place
   quantity: 7
   source_id: oobb_part_tool_holder_vertical_9_width_4_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_7_multiple_extra
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x2x12
+  layout: 8_place
+  quantity: 8
+  source_id: oobb_part_tool_holder_vertical_9_width_3_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_8_multiple_extra
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x3x12
   layout: 8_place
   quantity: 8
@@ -32,6 +36,10 @@ holders:
   layout: 8_place
   quantity: 8
   source_id: oobb_part_tool_holder_vertical_9_width_4_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_8_multiple_extra
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12
+  layout: 8_plus_7_layered
+  quantity: 15
+  source_id: oobb_part_tool_holder_vertical_9_width_3_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_8_multiple_layered_extra
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12
   layout: 8_plus_7_layered
   quantity: 15
@@ -40,20 +48,31 @@ holders:
   layout: 8_plus_7_layered
   quantity: 15
   source_id: oobb_part_tool_holder_vertical_9_width_4_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_8_multiple_layered_extra
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24
+  layout: block_3_rows
+  quantity: 23
+  source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x3x24
   layout: block_3_rows
   quantity: 23
   source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x3x24
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x2x36
+  layout: block_5_rows
+  quantity: 38
+  source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x2x36
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36
   layout: block_5_rows
   quantity: 38
   source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48
+  layout: block_7_rows
+  quantity: 53
+  source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48
   layout: block_7_rows
   quantity: 53
   source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48
 key: quarter_inch
-manufacturer: ''
 model_kind: long_driver_bit
 model_note: Representative Wera 851/4 Z PH2 bit, 89 mm long with a quarter-inch drive.
   The tapered tip is simplified and its length and end diameter are estimated.
@@ -106,8 +125,6 @@ parameters:
   length_mm: 89
   tip_diameter_mm: 3.2
   tip_length_mm: 8
-part_number: ''
-size: quarter_inch_drive
 sources:
 - file: wera_05059775001.pdf
   part_file: datasheet.pdf
@@ -127,13 +144,12 @@ taxonomy_12: ''
 taxonomy_13: ''
 taxonomy_14: ''
 taxonomy_15: ''
-taxonomy_2: screwdriver_bit
-taxonomy_3: quarter_inch_drive
+taxonomy_2: screwdriver
+taxonomy_3: bit
 taxonomy_4: ''
-taxonomy_5: ''
+taxonomy_5: quarter_inch_drive
 taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 title: Quarter-inch drive bit
-type: screwdriver_bit

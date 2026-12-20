@@ -1,13 +1,24 @@
 <!-- oomp-tools:start -->
 # Red wire strippers, 120 mm
 
-[Tool catalogue](../../README.md) / [wire strippers](../../navigation_oomp/tool/wire_strippers/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [wire strippers](../../navigation_oomp/tool/wire_strippers/)
 
 `tool_wire_strippers_120_mm_length_red`
 
 **Photo-based tool model.** Open-pose photo trace scaled to the candidate Anvil AV-LDWS catalogue length of 130 mm. The 120 mm OOMP label is retained. Thickness is estimated.
 
 ![Blender render of Red wire strippers, 120 mm](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `wire_strippers` |
+| `taxonomy_5` | `120_mm_length` |
+| `taxonomy_6` | `red` |
+
+</details>
 
 ## Photograph and measurements
 

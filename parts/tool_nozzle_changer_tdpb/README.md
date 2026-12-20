@@ -1,11 +1,21 @@
 <!-- oomp-tools:start -->
 # TDPB nozzle changer
 
-[Tool catalogue](../../README.md) / [nozzle changer](../../navigation_oomp/tool/nozzle_changer/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [nozzle changer](../../navigation_oomp/tool/nozzle_changer/)
 
 `tool_nozzle_changer_tdpb`
 
 **Holder clearance profile.** Geometry follows the holder clearance profile. Its dimensions describe the pocket used in the source design. Physical tool dimensions and fit have yet to be measured.
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `nozzle_changer` |
+| `taxonomy_7` | `tdpb` |
+
+</details>
 
 ## Model files
 

@@ -1,13 +1,24 @@
 <!-- oomp-tools:start -->
 # Round black timer, 80 × 30 mm
 
-[Tool catalogue](../../README.md) / [timer](../../navigation_oomp/tool/timer/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [timer](../../navigation_oomp/tool/timer/)
 
 `tool_timer_80_mm_diameter_30_mm_depth_black`
 
 **External tool reference.** External body envelope from the OOMP timer record. The holder has clearance around both faces and the rim.
 
 ![Blender render of Round black timer, 80 × 30 mm](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `timer` |
+| `taxonomy_5` | `80_mm_diameter_30_mm_depth` |
+| `taxonomy_6` | `black` |
+
+</details>
 
 ## Model files
 

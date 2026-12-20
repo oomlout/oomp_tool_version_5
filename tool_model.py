@@ -26,7 +26,9 @@ def solids(**kwargs):
     facets = kwargs.get("facets", 64)
     result = []
     for section in expanded_sections(segments):
-        if section["shape"] == "cylinder":
+        if section["shape"] == "cube":
+            solid = manifold.Manifold.cube(section["size"])
+        elif section["shape"] == "cylinder":
             solid = manifold.Manifold.cylinder(
                 section["h"], section["r"], section.get("r2", section["r"]),
                 section.get("facets", facets),
@@ -77,7 +79,9 @@ def scad_source(**kwargs):
             lines.append(f'    // {section["name"]}')
             lines.append(f'    color({[round(channel / 255, 4) for channel in rgb]})')
         lines.append(f"    translate({position}) rotate({rotation})")
-        if section["shape"] == "cylinder":
+        if section["shape"] == "cube":
+            lines.append(f'        cube({json.dumps(section["size"])});')
+        elif section["shape"] == "cylinder":
             radius = section["r"]
             end = section.get("r2", radius)
             count = section.get("facets", facets)

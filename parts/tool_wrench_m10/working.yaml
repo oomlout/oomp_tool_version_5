@@ -1,7 +1,3 @@
-classification: tool
-color: ''
-description_extra: ''
-description_main: ''
 distributors: []
 holder_profile:
 - h: 7
@@ -49,7 +45,6 @@ holders:
   quantity: 1
   source_id: oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10
 key: tool_wrench_m10
-manufacturer: ''
 model_kind: combination_spanner
 model_note: Generic 10 mm combination spanner using the Bahco 111M-10 as a dimensional
   reference. Length and head widths and thicknesses follow the catalogue. The straight
@@ -292,8 +287,6 @@ parameters:
   length_mm: 144
   ring_thickness_mm: 6.5
   ring_width_mm: 15.7
-part_number: ''
-size: m10
 sources:
 - supports: 111M-10 across-flats size, length, two head widths and two head thicknesses.
   title: Bahco 111M metric flat combination spanners
@@ -312,15 +305,14 @@ taxonomy_13: ''
 taxonomy_14: ''
 taxonomy_15: ''
 taxonomy_2: wrench
-taxonomy_3: m10
+taxonomy_3: ''
 taxonomy_4: ''
-taxonomy_5: ''
+taxonomy_5: m10
 taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 title: M10 spanner
-type: wrench
 id: tool_wrench_m10
 directory: parts/tool_wrench_m10
 md5: 9ee74bb7ba9c07d38f6191ba309cbd0c

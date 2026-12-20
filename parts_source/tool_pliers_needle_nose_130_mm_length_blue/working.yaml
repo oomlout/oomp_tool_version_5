@@ -1,7 +1,3 @@
-classification: tool
-color: blue
-description_extra: ''
-description_main: ''
 distributors: []
 holder_profile:
 - h: 10
@@ -41,7 +37,6 @@ holders:
   quantity: 1
   source_id: tool_pliers_needlenose_generic_130_mm_blue
 key: tool_pliers_needlenose_generic_130_mm_blue
-manufacturer: ''
 model_kind: photo_reference
 model_note: Open-pose photo trace with a provisional 130 mm closed-length reference
   (Rapid PC-022). Jaw and grip depths are estimated.
@@ -434,8 +429,6 @@ parameters:
   - - 54.5
     - 349.5
   trace_divisor: 8
-part_number: ''
-size: 130_mm_length
 sources:
 - supports: Upstream tool naming and clearance geometry used in the holder migration.
   title: OOBB v4 tool shapes
@@ -450,13 +443,12 @@ taxonomy_12: ''
 taxonomy_13: ''
 taxonomy_14: ''
 taxonomy_15: ''
-taxonomy_2: pliers_needle_nose
-taxonomy_3: 130_mm_length
-taxonomy_4: blue
-taxonomy_5: ''
-taxonomy_6: ''
+taxonomy_2: pliers
+taxonomy_3: needle_nose
+taxonomy_4: ''
+taxonomy_5: 130_mm_length
+taxonomy_6: blue
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 title: Blue needle-nose pliers, 130 mm
-type: pliers_needle_nose

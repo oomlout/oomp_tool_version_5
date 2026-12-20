@@ -1,11 +1,23 @@
 <!-- oomp-tools:start -->
 # Sharpie standard-tip marker, 13 × 137 mm
 
-[Tool catalogue](../../README.md) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/README.md)
+[Tool catalogue](../../README.md) / [stationery](../../navigation_oomp/stationery/) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/) / [sharpie standard tip style](../../navigation_oomp/stationery/felt_tip_pen/sharpie_standard_tip_style/)
 
 `stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie`
 
 **External tool reference.** The standard-tip OOMP record matches the branded v4 profile in diameter and length. Cap and barrel split are illustrative.
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `stationery` |
+| `taxonomy_2` | `felt_tip_pen` |
+| `taxonomy_3` | `sharpie_standard_tip_style` |
+| `taxonomy_5` | `13_mm_diameter_137_mm_length` |
+| `taxonomy_14` | `sharpie` |
+
+</details>
 
 ## Model files
 

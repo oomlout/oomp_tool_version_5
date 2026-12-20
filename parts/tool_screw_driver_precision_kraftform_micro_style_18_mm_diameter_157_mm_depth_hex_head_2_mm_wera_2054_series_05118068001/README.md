@@ -1,11 +1,26 @@
 <!-- oomp-tools:start -->
 # Tall precision hex screwdriver, 2 × 60 mm
 
-[Tool catalogue](../../README.md) / [screw driver precision](../../navigation_oomp/tool/screw_driver_precision/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [screw driver](../../navigation_oomp/tool/screw_driver/) / [precision](../../navigation_oomp/tool/screw_driver/precision/) / [kraftform micro style](../../navigation_oomp/tool/screw_driver/precision/kraftform_micro_style/)
 
 `tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_mm_wera_2054_series_05118068001`
 
 **External tool reference.** Wera specifies the shaft diameter, shaft length and handle length. The archived OOMP record supplies the 18 mm handle envelope. Grip taper, cap and tip transition are illustrative.
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `screw_driver` |
+| `taxonomy_3` | `precision` |
+| `taxonomy_4` | `kraftform_micro_style` |
+| `taxonomy_5` | `18_mm_diameter_157_mm_depth` |
+| `taxonomy_7` | `hex_head_2_mm` |
+| `taxonomy_14` | `wera` |
+| `taxonomy_15` | `2054_series_05118068001` |
+
+</details>
 
 ## Model files
 

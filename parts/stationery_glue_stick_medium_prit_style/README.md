@@ -1,13 +1,24 @@
 <!-- oomp-tools:start -->
 # Medium Prit glue stick
 
-[Tool catalogue](../../README.md) / [glue stick](../../navigation_oomp/stationery/glue_stick/README.md)
+[Tool catalogue](../../README.md) / [stationery](../../navigation_oomp/stationery/) / [glue stick](../../navigation_oomp/stationery/glue_stick/)
 
 `stationery_glue_stick_medium_prit_style`
 
 **External tool reference.** Representative PLUS Pritt medium NS-702, approximately 20 g and 26 × 95 mm. The red closed body and dark twist base are simplified, with estimated cap and base lengths. The workshop specimen has not been measured.
 
 ![Blender render of Medium Prit glue stick](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `stationery` |
+| `taxonomy_2` | `glue_stick` |
+| `taxonomy_5` | `medium` |
+| `taxonomy_7` | `prit_style` |
+
+</details>
 
 ## Model files
 

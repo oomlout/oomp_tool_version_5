@@ -1,11 +1,22 @@
 <!-- oomp-tools:start -->
 # TDPB M6 drill cleaner
 
-[Tool catalogue](../../README.md) / [drill cleaner](../../navigation_oomp/tool/drill_cleaner/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [drill cleaner](../../navigation_oomp/tool/drill_cleaner/)
 
 `tool_drill_cleaner_m6_tdpb`
 
 **Holder clearance profile.** Geometry follows the holder clearance profile. Its dimensions describe the pocket used in the source design. Physical tool dimensions and fit have yet to be measured.
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `drill_cleaner` |
+| `taxonomy_5` | `m6` |
+| `taxonomy_7` | `tdpb` |
+
+</details>
 
 ## Model files
 

@@ -1,13 +1,26 @@
 <!-- oomp-tools:start -->
 # Stanley 1-30-696 tape measure, 5 m
 
-[Tool catalogue](../../README.md) / [measure tape measure](../../navigation_oomp/tool/measure_tape_measure/README.md)
+[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [measure](../../navigation_oomp/tool/measure/) / [tape measure](../../navigation_oomp/tool/measure/tape_measure/)
 
 `tool_measure_tape_measure_5000_mm_length_stanley_1_30_696`
 
 **External tool reference.** Retracted Stanley Tylon 1-30-696, modelled with a 69 × 72 × 40 mm case from a distributor listing. The outline and coloured face follow the manufacturer photograph. The lock, hook and belt clip are simplified or omitted; dimensions and physical fit require confirmation on the actual tool.
 
 ![Blender render of Stanley 1-30-696 tape measure, 5 m](three_d_model/render.png)
+
+<details><summary>OOMP taxonomy</summary>
+
+| Level | Value |
+| --- | --- |
+| `taxonomy_1` | `tool` |
+| `taxonomy_2` | `measure` |
+| `taxonomy_3` | `tape_measure` |
+| `taxonomy_5` | `5000_mm_length` |
+| `taxonomy_14` | `stanley` |
+| `taxonomy_15` | `1_30_696` |
+
+</details>
 
 ## Model files
 

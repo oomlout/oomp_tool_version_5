@@ -1,7 +1,3 @@
-classification: tool
-color: red
-description_extra: ''
-description_main: ''
 distributors: []
 holder_profile:
 - h: 11
@@ -41,7 +37,6 @@ holders:
   quantity: 1
   source_id: tool_side_cutters_generic_110_mm_red
 key: tool_side_cutters_generic_110_mm_red
-manufacturer: ''
 model_kind: photo_reference
 model_note: Open-pose photo trace with a provisional 110 mm closed-length reference
   (Rapid SA-706 RED). Grip thickness is estimated.
@@ -404,8 +399,6 @@ parameters:
   - - 352.2
     - 34.6
   trace_divisor: 8
-part_number: ''
-size: 110_mm_length
 sources:
 - supports: Upstream tool naming and clearance geometry used in the holder migration.
   title: OOBB v4 tool shapes
@@ -421,12 +414,11 @@ taxonomy_13: ''
 taxonomy_14: ''
 taxonomy_15: ''
 taxonomy_2: side_cutters
-taxonomy_3: 110_mm_length
-taxonomy_4: red
-taxonomy_5: ''
-taxonomy_6: ''
+taxonomy_3: ''
+taxonomy_4: ''
+taxonomy_5: 110_mm_length
+taxonomy_6: red
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 title: Red side cutters, 110 mm
-type: side_cutters

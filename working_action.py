@@ -29,6 +29,9 @@ def update_page(path, lines):
 
 
 def model_label(part):
+    if part["model_kind"] == "box":
+        dimensions = " × ".join(str(size) for size in part["parameters"]["dimensions_mm"])
+        return f"Bounding box, {dimensions} mm"
     if part["model_kind"] == "holder_envelope":
         return "Holder clearance profile"
     if part["model_kind"] == "photo_reference":
@@ -36,18 +39,46 @@ def model_label(part):
     return "External tool reference"
 
 
+FAMILY_ALIASES = {
+    "pliers_needle_nose": ("tool", "pliers", "needle_nose"),
+    "knife_craft": ("tool", "knife", "craft"),
+    "knife_utility": ("tool", "knife", "utility"),
+    "knife_utility_blade_disposal_can": ("tool", "knife", "utility", "blade_disposal_can"),
+    "measure_caliper_digital": ("tool", "measure", "caliper", "digital"),
+    "measure_tape_measure": ("tool", "measure", "tape_measure"),
+    "screw_driver_multi_driver": ("tool", "screw_driver", "multi_driver"),
+    "screw_driver_precision": ("tool", "screw_driver", "precision"),
+    "screwdriver_bit": ("tool", "screwdriver", "bit"),
+}
+
+
+def taxonomy_branch(part):
+    """Browse the root, family, subtype and variant. Dimensions stay on the tool page."""
+    return tuple(part[f"taxonomy_{n}"] for n in range(1, 5) if part[f"taxonomy_{n}"])
+
+
 def part_page(**kwargs):
     folder = kwargs["folder"]
     part = kwargs["part"]
     title = part["title"]
-    family = part["type"]
-    family_path = f'../../navigation_oomp/{part["classification"]}/{family}/README.md'
-    lines = [f"# {title}", "", f'[Tool catalogue](../../README.md) / [{family.replace("_", " ")}]({family_path})',
-             "", f'`{part["oomp_id"]}`', "", f'**{model_label(part)}.** {part["model_note"]}']
+    branch = taxonomy_branch(part)
+    links = ["[Tool catalogue](../../README.md)"]
+    for depth, label in enumerate(branch, 1):
+        path = "/".join(branch[:depth])
+        links.append(f'[{label.replace("_", " ")}](../../navigation_oomp/{path}/)')
+    lines = [f"# {title}", "", " / ".join(links), "", f'`{part["oomp_id"]}`',
+             "", f'**{model_label(part)}.** {part["model_note"]}']
     if part.get("note"):
         lines.extend(["", part["note"]])
     if (folder / "three_d_model/render.png").is_file():
         lines.extend(["", f"![Blender render of {title}](three_d_model/render.png)"])
+    lines.extend(["", "<details><summary>OOMP taxonomy</summary>", "",
+                  "| Level | Value |", "| --- | --- |"])
+    for number in range(1, 16):
+        field = f"taxonomy_{number}"
+        if part[field]:
+            lines.append(f"| `{field}` | `{part[field]}` |")
+    lines.extend(["", "</details>"])
     files = {
         "Photograph and measurements": [
             ("Workshop photograph", part.get("parameters", {}).get("photo", "")),
@@ -85,11 +116,15 @@ def part_page(**kwargs):
             links.append(f"[Local copy]({local})")
         lines.append(f'- {source["supports"]} {" · ".join(links)}')
     for supplier in part["distributors"]:
-        lines.append(f'- Archived distributor reference [{supplier["name"]} {supplier["part_number"]}]({supplier["url"]}).')
+        label = "Archived distributor reference" if supplier.get("source") == "Archived OOMP record" else "Distributor listing"
+        lines.append(f'- {label} [{supplier["name"]} {supplier["part_number"]}]({supplier["url"]}).')
     for source in part["sources"]:
         photo = source.get("part_image", source.get("image", source.get("part_file", "")))
-        if photo.endswith(".jpg"):
+        if photo.endswith((".jpg", ".webp")):
             lines.extend(["", f'![{source["title"]} product image]({photo})'])
+    if not part["holders"]:
+        update_page(folder / "README.md", lines)
+        return
     lines.extend(["", "## Holder layouts", "", "| Layout | Places for this tool |", "| --- | ---: |"])
     for holder in part["holders"]:
         identifier = holder["id"]
@@ -126,29 +161,36 @@ def indexes(**kwargs):
         published += 1
         if (folder / "three_d_model/render.png").is_file():
             rendered_tools.append(part)
-        families[(part["classification"], part["type"])].append(part)
+        families[taxonomy_branch(part)].append(part)
         for holder in part["holders"]:
             holders[holder["id"]].append((part, holder["quantity"]))
     nav = root / "navigation_oomp"
-    nav_page = ["# Tool taxonomy", ""]
-    classes = defaultdict(list)
-    for (classification, family), tools in sorted(families.items()):
-        classes[classification].append(family)
-        lines = [f'# {family.replace("_", " ").title()}', "", "| Tool | Geometry |", "| --- | --- |"]
-        for part in tools:
-            lines.append(f'| [{part["title"]}](../../../parts/{part["oomp_id"]}/README.md) | {model_label(part)} |')
-        update_page(nav / classification / family / "README.md", lines)
-    for classification, groups in classes.items():
-        lines = [f"# {classification.title()}", ""]
-        nav_page.extend([f"## [{classification.title()}]({classification}/README.md)", ""])
-        for family in groups:
-            label = family.replace("_", " ").title()
-            count = len(families[classification, family])
-            lines.append(f"- [{label}]({family}/README.md) ({count})")
-            nav_page.append(f"- [{label}]({classification}/{family}/README.md) ({count})")
-        nav_page.append("")
-        update_page(nav / classification / "README.md", lines)
-    update_page(nav / "README.md", nav_page)
+    children = defaultdict(set)
+    totals = defaultdict(int)
+    for branch, tools in families.items():
+        for depth, label in enumerate(branch):
+            children[branch[:depth]].add(label)
+            totals[branch[:depth + 1]] += len(tools)
+    for branch in sorted(children.keys() | families.keys()):
+        heading = " / ".join(level.replace("_", " ").title() for level in branch)
+        lines = [f"# {heading or 'Tool taxonomy'}", ""]
+        if branch:
+            lines.extend(["[Up one level](../)", ""])
+        for label in sorted(children.get(branch, ())):
+            count = totals[branch + (label,)]
+            lines.append(f"- [{label.replace('_', ' ').title()}]({label}/) ({count})")
+        if branch in families:
+            prefix = "../" * (len(branch) + 1)
+            lines.extend(["", "| Tool | Geometry |", "| --- | --- |"])
+            for part in families[branch]:
+                lines.append(f'| [{part["title"]}]({prefix}parts/{part["oomp_id"]}/) | {model_label(part)} |')
+        update_page(nav.joinpath(*branch, "README.md"), lines)
+    # Preserve links to the previous flat family pages after splitting their levels.
+    for old, target in FAMILY_ALIASES.items():
+        if target in totals:
+            label = " / ".join(target[1:]).replace("_", " ").title()
+            update_page(nav / target[0] / old / "README.md",
+                        [f"# {label}", "", f"[Browse {label}](../{'/'.join(target[1:])}/)"])
     lines = [
         "# Tools by holder", "",
         f"{len(holders)} layouts from the OOBB part holder v5 catalogue. Each entry gives the number of places for each tool. The source checkout stores the original README and print files under `parts/<holder ID>/`.", "",
@@ -166,7 +208,7 @@ def indexes(**kwargs):
         lines.append(f'| <a id="{identifier}"></a>{entry} | {"<br>".join(links)} |')
     update_page(root / "HOLDERS.md", lines)
     lines = ["# OOMP tool catalogue", "",
-             "Workshop tools and stationery used by OOBB part holder v5. Each part page includes a dimension drawing, editable OpenSCAD, exchange models and the layouts that use it.",
+             "Workshop tools and stationery with dimension drawings, editable OpenSCAD and exchange models. Part pages link to matching OOBB part holder v5 layouts where available.",
              "", "[Build and edit the catalogue](BUILD.md) · [Source files](source_file/tool_references/)"]
     if rendered_tools:
         lines.extend(["", "## Blender renders", ""])
