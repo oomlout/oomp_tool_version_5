@@ -1,0 +1,44 @@
+key: tool_wrench_m8
+taxonomy_1: tool
+taxonomy_2: wrench
+taxonomy_5: m8
+title: M8 spanner
+model_kind: combination_spanner
+parameters:
+  across_flats_mm: 8
+  length_mm: 145
+  ring_width_mm: 12.1
+  jaw_width_mm: 17.5
+  ring_thickness_mm: 7
+  jaw_thickness_mm: 5
+model_note: Generic 8 mm combination spanner using Stahlwille OPEN BOX 14 article 40100808 as a dimensional
+  reference. Length and both head widths and thicknesses follow the catalogue. The straight body, head outlines
+  and ring offset are simplified. The workshop specimen has not been measured.
+sources:
+  - title: Stahlwille OPEN BOX 14 article 40100808
+    url: https://stahlwille.com/en_gb/products/detail/874570
+    supports: 8 mm jaw, 145 mm length, 17.5 mm open head width, 12.1 mm ring width, and 5 mm and 7 mm head
+      thicknesses.
+  - title: FACOM 34 metric open-end spanners
+    url: https://facom.eu/products/34-midget-double-open-end-wrenches-metric
+    supports: Alternative FACOM 34.8 has an 18.5 mm head, wider than the 18 mm single-holder pocket.
+holder_required: true
+print_title: M8 spanner
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/combination_spanner
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Wrench
+  primary: M8 spanner
+  details: []

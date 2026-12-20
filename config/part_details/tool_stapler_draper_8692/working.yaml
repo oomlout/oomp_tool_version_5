@@ -1,0 +1,44 @@
+key: tool_stapler_draper_8692
+taxonomy_1: tool
+taxonomy_2: stapler
+taxonomy_14: draper
+taxonomy_15: '8692'
+title: Draper 8692 DIY Series stapler
+holder_required: false
+model_kind: box
+parameters:
+  dimensions_mm: [155, 100, 24]
+  material: yellow
+model_note: The box represents the user-supplied overall dimensions in X, Y and Z.
+note: Rapid describes a plastic-bodied tacker with a removable plastic anvil, supplied with 100 staples. The
+  listed staples have 6–8 mm legs and a 12 mm crown.
+sources:
+  - title: Rapid Electronics
+    url: https://static.rapidonline.com/catalogueimages/product/91/70/s91-7069p01wl.jpg
+    supports: Product photograph of the Draper 8692 with its anvil fitted.
+    file: draper_8692.jpg
+distributors:
+  - name: Rapid Electronics
+    part_number: 91-7069
+    url: https://www.rapidonline.com/draper-8692-diy-series-staple-gun-tacker-complete-with-12mm-staples-91-7069
+    source: Rapid Electronics product listing
+print_title: Draper 8692 stapler
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/bounding_box
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Stapler
+  primary: Draper 8692 stapler
+  details:
+  - 155 x 100 x 24 mm

@@ -1,9 +1,17 @@
 from __future__ import annotations
 
+from datetime import date
+from math import isfinite
 from pathlib import Path
+from tempfile import NamedTemporaryFile
+from threading import Lock
 from typing import Any
 
 import yaml
+
+
+MANUAL_VALUE_LIMIT = 4096
+_part_manual_lock = Lock()
 
 
 class ValidationError(ValueError):
@@ -114,11 +122,21 @@ def _load_manual_document(manual_path: Path) -> dict[str, Any]:
     raise ValidationError(f"{manual_path} is not a valid manual entry file.")
 
 
-def _canonical_manual_document(document: dict[str, Any]) -> dict[str, Any]:
-    options = document.get("options", [])
-    if not isinstance(options, list):
-        options = []
-    return {"options": options}
+def load_manual_options(manual_path: Path) -> list[dict[str, Any]]:
+    """Read durable Add item options, including older entry formats."""
+    return _load_manual_document(manual_path)["options"]
+
+
+def write_yaml_atomically(path: Path, document: dict[str, Any]) -> None:
+    temporary_path = None
+    try:
+        with NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as handle:
+            temporary_path = Path(handle.name)
+            yaml.safe_dump(document, handle, allow_unicode=False, sort_keys=False)
+        temporary_path.replace(path)
+    finally:
+        if temporary_path is not None:
+            temporary_path.unlink(missing_ok=True)
 
 
 def load_yaml_mapping(document_path: Path) -> dict[str, Any]:
@@ -127,8 +145,10 @@ def load_yaml_mapping(document_path: Path) -> dict[str, Any]:
         return {}
 
     with path.open("r", encoding="utf-8") as handle:
-        loaded = yaml.safe_load(handle) or {}
+        loaded = yaml.safe_load(handle)
 
+    if loaded is None:
+        return {}
     if not isinstance(loaded, dict):
         raise ValidationError(f"{path} must contain a YAML mapping.")
 
@@ -153,37 +173,65 @@ def build_single_line_field_values(
     return values
 
 
-def write_part_manual_fields(
-    document_path: Path,
-    form_data: dict[str, str],
-    field_names: list[str],
-) -> dict[str, Any]:
+def parse_part_manual_value(raw_value: Any, field: dict[str, Any]) -> Any:
+    label = field["label"]
+    control = field.get("input_type", "text")
+    if control == "boolean" and type(raw_value) is bool:
+        return raw_value
+    if not isinstance(raw_value, str) or len(raw_value) > MANUAL_VALUE_LIMIT:
+        raise ValidationError(f"{label} must be at most {MANUAL_VALUE_LIMIT} characters.")
+
+    allowed_whitespace = ("\r", "\n", "\t") if control == "textarea" else ()
+    if any(ord(char) < 32 and char not in allowed_whitespace for char in raw_value):
+        raise ValidationError(f"{label} contains an invalid character.")
+    value = raw_value.strip()
+    if not value:
+        if field.get("required"):
+            raise ValidationError(f"{label} is required.")
+        return ""
+    if control == "boolean":
+        if value.lower() in {"true", "false"}:
+            return value.lower() == "true"
+        raise ValidationError(f"Choose On or Off for {label}.")
+    if control == "number":
+        try:
+            number = float(value)
+            if isfinite(number):
+                return _parse_number(value)
+        except ValueError:
+            pass
+        raise ValidationError(f"Enter a valid number for {label}.")
+    if control == "date":
+        try:
+            parsed = date.fromisoformat(value)
+            if parsed.isoformat() == value:
+                return value
+        except ValueError:
+            pass
+        raise ValidationError(f"Enter a valid date for {label}.")
+    if control == "select" and value not in field.get("choices", {}):
+        raise ValidationError(f"Choose a listed option for {label}.")
+    return value
+
+
+def write_part_manual_fields(document_path: Path, changes: dict[str, Any]) -> dict[str, Any]:
     path = Path(document_path)
-    document = load_yaml_mapping(path)
-    saved_values: dict[str, str] = {}
+    with _part_manual_lock:
+        if path.is_symlink():
+            raise ValidationError("The manual attributes file is a symbolic link.")
+        document = load_yaml_mapping(path)
+        for name, value in changes.items():
+            if value == "":
+                document.pop(name, None)
+            else:
+                document[name] = value
 
-    for field_name in field_names:
-        value = str(form_data.get(field_name, "")).strip()
-        saved_values[field_name] = value
-        if value:
-            document[field_name] = value
+        if document:
+            write_yaml_atomically(path, document)
         else:
-            document.pop(field_name, None)
+            path.unlink(missing_ok=True)
 
-    file_exists = bool(document)
-    if file_exists:
-        path.parent.mkdir(parents=True, exist_ok=True)
-        with path.open("w", encoding="utf-8") as handle:
-            yaml.safe_dump(document, handle, allow_unicode=False, sort_keys=False)
-    elif path.exists():
-        path.unlink()
-
-    return {
-        "target_file": path,
-        "document": document,
-        "saved_values": saved_values,
-        "file_exists": file_exists,
-    }
+    return {"document": document, "file_exists": bool(document)}
 
 
 def write_manual_entry(
@@ -192,14 +240,13 @@ def write_manual_entry(
     family_config: dict[str, Any],
 ) -> dict[str, Any]:
     values = build_form_response(form_data, family_config)
-    document = _canonical_manual_document(_load_manual_document(Path(manual_path)))
-    options = document.setdefault("options", [])
-    options.append(values)
-
     manual_path = Path(manual_path)
-    manual_path.parent.mkdir(parents=True, exist_ok=True)
-    with manual_path.open("w", encoding="utf-8") as handle:
-        yaml.safe_dump(document, handle, allow_unicode=False, sort_keys=False)
+    with _part_manual_lock:
+        document = _load_manual_document(manual_path)
+        options = document["options"]
+        options.append(values)
+        manual_path.parent.mkdir(parents=True, exist_ok=True)
+        write_yaml_atomically(manual_path, document)
 
     return {
         "target_file": manual_path,

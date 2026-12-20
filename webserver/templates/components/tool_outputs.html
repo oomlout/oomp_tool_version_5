@@ -1,0 +1,13 @@
+<div class="toolbar toolbar--stacked">
+  {% for key, caption in [('standalone', 'Orthographic'), ('a4', 'A4 engineering sheet'), ('outline', 'Full-size outline')] %}
+    <label><input type="checkbox" name="{{ key }}" {% if outputs.get(key) %}checked{% endif %}> {{ caption }}</label>
+  {% endfor %}
+  <label class="field">
+    <span class="field__label">Label helper</span>
+    <select class="input" name="label">
+      <option value="">No label</option>
+      <option value="label/generic" {% if label == 'label/generic' %}selected{% endif %}>Simple label</option>
+      <option value="label/drawer" {% if label == 'label/drawer' %}selected{% endif %}>Drawer label</option>
+    </select>
+  </label>
+</div>

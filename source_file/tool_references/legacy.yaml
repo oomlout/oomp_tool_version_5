@@ -109,3 +109,29 @@ stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_
   manufacturer: sharpie
   part_number: ''
   link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie
+tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778:
+  classification: tool
+  type: drill_hammer
+  size: 18_volt_dewalt_xr
+  color: ''
+  description_main: ''
+  description_extra: ''
+  manufacturer: dewalt
+  part_number: dcd778
+  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778
+  link_buy_1: https://www.amazon.co.uk/gp/product/B07YSH4N1H
+  link_distributor_amazon: https://www.amazon.co.uk/gp/product/B07YSH4N1H
+  part_number_distributor_amazon: B07YSH4N1H
+tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787:
+  classification: tool
+  type: impact_driver
+  size: 18_volt_dewalt_xr
+  color: ''
+  description_main: ''
+  description_extra: ''
+  manufacturer: dewalt
+  part_number: dcf787
+  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787
+  link_buy_1: https://www.amazon.co.uk/gp/product/B08S3RVHT8
+  link_distributor_amazon: https://www.amazon.co.uk/gp/product/B08S3RVHT8
+  part_number_distributor_amazon: B08S3RVHT8

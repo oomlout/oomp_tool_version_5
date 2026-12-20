@@ -6,6 +6,7 @@ def main(**kwargs):
     kwargs["run_oomp"] = True
 
     kwargs["run_action"] = True
+    kwargs.setdefault("run_contact_sheets", True)
     #kwargs["run_action"] = False
 
     kwargs["run_scad"] = True
@@ -23,6 +24,9 @@ def main(**kwargs):
 
     import working
     working.run(**kwargs)
+    from helper._framework.discovery import ROOT
+    from helper._framework.documentation import generate_documentation
+    generate_documentation(ROOT)
 
 if __name__ == '__main__':
     from tool_catalogue import cli_options

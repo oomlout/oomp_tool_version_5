@@ -1,0 +1,55 @@
+battery_platforms:
+- 12_volt_dewalt_xr
+- 18_volt_dewalt_xr
+- 18_54_volt_dewalt_xr_flexvolt
+distributors: []
+holder_profile: []
+holder_required: false
+holders: []
+key: dewalt_dcb1104_gb
+model_kind: catalogue
+model_label: DCB1104-GB
+model_note: Overall dimensions and holder fit have yet to be measured.
+name: tool_battery_charger_dewalt_xr_4_amp_dewalt_dcb1104_gb
+name_proper: DeWalt DCB1104-GB XR 4 A UK charger
+name_space: tool battery charger dewalt xr 4 amp dewalt dcb1104 gb
+name_upper: DEWALT DCB1104-GB XR 4 A UK CHARGER
+note: UK 4 A charger for DeWalt 12 V and 18 V XR lithium-ion packs and 54 V XR FLEXVOLT
+  packs.
+oobb_details:
+  oobb_type: tool_reference
+  run_scad: false
+  run_solidcraft: false
+  segments: []
+  units: mm
+oobb_type: tool_reference
+oomp_id: tool_battery_charger_dewalt_xr_4_amp_dewalt_dcb1104_gb
+sources:
+- supports: UK charger variant, charge current and supported packs.
+  title: DeWalt UK DCB1104-GB
+  url: https://www.dewalt.co.uk/en-gb/product/dcb1104-gb/xr-4a-charger
+specifications:
+  battery_voltages_v:
+  - 12
+  - 18
+  - 54
+  charge_current_a: 4
+svg_details:
+  svg_name: tool_reference
+  units: mm
+taxonomy_1: tool
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: dewalt
+taxonomy_15: dcb1104_gb
+taxonomy_2: battery
+taxonomy_3: charger
+taxonomy_4: dewalt_xr
+taxonomy_5: 4_amp
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: DeWalt DCB1104-GB XR 4 A UK charger

@@ -1,11 +1,13 @@
 from __future__ import annotations
 
-from typing import Any
+from copy import deepcopy
 
 from flask import Blueprint, current_app, redirect, render_template, request, url_for
 
+from webserver.catalogue import listing_rows, print_shortcuts
 from webserver.presentation import SORT_OPTIONS, selected_search_fields, selected_sort
 from webserver.services import parts_repository
+from webserver.services.request_security import csrf_token
 
 explore_blueprint = Blueprint("explore", __name__)
 
@@ -19,7 +21,7 @@ def index():
 def explore():
     cache = current_app.config["PARTS_CACHE"]
     current_ui_config = current_app.config["CONFIG_UI"]
-    all_parts = cache.get_parts()
+    catalogue = cache.catalogue()
     taxonomy_filters = {
         key: request.args.get(key, "").strip()
         for key in [field for field in request.args.keys() if field.startswith("taxonomy_")]
@@ -30,39 +32,30 @@ def explore():
         request.args.getlist("search_fields"),
     )
     sort_name = selected_sort(request.args.get("sort"))
-    filtered_parts = parts_repository.filter_parts(
-        all_parts,
-        taxonomy_filters,
-        query,
-        selected_fields,
-        sort_name=sort_name,
+    all_parts = catalogue.sorted[sort_name]
+    filtered_parts = all_parts
+    if query or taxonomy_filters:
+        filtered_parts = parts_repository.filter_parts(
+            all_parts, taxonomy_filters, query, selected_fields, sort_name=None,
+        )
+    navigation = (
+        parts_repository.build_taxonomy_navigation(all_parts, taxonomy_filters)
+        if taxonomy_filters else deepcopy(catalogue.navigation)
     )
-    navigation = parts_repository.build_taxonomy_navigation(all_parts, taxonomy_filters)
-    breadcrumb_params: dict[str, Any] = {}
+    path_params = {"search_fields": selected_fields, "sort": sort_name}
+    if query:
+        path_params["q"] = query
     for pair in navigation["selected"]:
-        breadcrumb_params[pair["key"]] = pair["value"]
-        pair["params"] = dict(breadcrumb_params)
-        if query:
-            pair["params"]["q"] = query
-        if sort_name:
-            pair["params"]["sort"] = sort_name
-        for field_name in selected_fields:
-            pair["params"].setdefault("search_fields", [])
-            pair["params"]["search_fields"].append(field_name)
-        pair["url"] = url_for("explore.explore", **pair["params"])
+        pair["remove_url"] = url_for("explore.explore", **path_params)
+        path_params[pair["key"]] = pair["value"]
+        pair["url"] = url_for("explore.explore", **path_params)
     for option in navigation["options"]:
-        params = {key: value for key, value in taxonomy_filters.items() if value}
-        params[option["key"]] = option["value"]
-        if query:
-            params["q"] = query
-        if selected_fields:
-            params["search_fields"] = list(selected_fields)
-        if sort_name:
-            params["sort"] = sort_name
-        option["params"] = params
-        option["url"] = url_for("explore.explore", **params)
+        option["url"] = url_for("explore.explore", **path_params, **{option["key"]: option["value"]})
+    token = csrf_token()
     return render_template(
         "explore.html",
+        rows=listing_rows(catalogue, "explore", filtered_parts, token),
+        token=token,
         all_parts=all_parts,
         parts=filtered_parts,
         taxonomy_filters=taxonomy_filters,
@@ -74,4 +67,5 @@ def explore():
         navigation=navigation,
         cache_errors=cache.get_errors(),
         image_viewer_enabled=True,
+        print_shortcuts=print_shortcuts(),
     )

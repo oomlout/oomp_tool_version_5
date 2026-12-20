@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # OLFA DC-3 blade disposal can
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [knife](../../navigation_oomp/tool/knife/) / [utility](../../navigation_oomp/tool/knife/utility/) / [blade disposal can](../../navigation_oomp/tool/knife/utility/blade_disposal_can/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_knife_utility_blade_disposal_can_olfa_dc_3/working.yaml) / [tool](../../navigation_oomp/tool/) / [knife](../../navigation_oomp/tool/knife/) / [utility](../../navigation_oomp/tool/knife/utility/) / [blade disposal can](../../navigation_oomp/tool/knife/utility/blade_disposal_can/)
 
 `tool_knife_utility_blade_disposal_can_olfa_dc_3`
 
@@ -28,7 +28,7 @@
 
 ## Drawings and views
 
-[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of OLFA DC-3 blade disposal can](working.svg)
 

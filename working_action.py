@@ -29,6 +29,8 @@ def update_page(path, lines):
 
 
 def model_label(part):
+    if part["model_kind"] == "catalogue":
+        return "Catalogue record"
     if part["model_kind"] == "box":
         dimensions = " × ".join(str(size) for size in part["parameters"]["dimensions_mm"])
         return f"Bounding box, {dimensions} mm"
@@ -63,6 +65,9 @@ def part_page(**kwargs):
     title = part["title"]
     branch = taxonomy_branch(part)
     links = ["[Tool catalogue](../../README.md)"]
+    definition = f'config/part_details/{part["oomp_id"]}/working.yaml'
+    if (folder.parents[1] / definition).is_file():
+        links.append(f"[Edit source](../../{definition})")
     for depth, label in enumerate(branch, 1):
         path = "/".join(branch[:depth])
         links.append(f'[{label.replace("_", " ")}](../../navigation_oomp/{path}/)')
@@ -87,7 +92,7 @@ def part_page(**kwargs):
             *[(f"Identification research ({note.stem.removeprefix('research_')})", note.name)
               for note in sorted(folder.glob("research_*.md"))],
         ],
-        "Model files": [
+        ("Part record" if part["model_kind"] == "catalogue" else "Model files"): [
             ("OpenSCAD", "three_d_model/working.scad"),
             ("STL · mm", "three_d_model/working.stl"),
             ("glTF · metres", "three_d_model/working.glb"),
@@ -98,6 +103,10 @@ def part_page(**kwargs):
             ("Studio render", "three_d_model/render.png"),
             ("Top render", "three_d_model/render_top.png"),
             ("Dimension drawing", "working.svg"),
+            ("Engineering sheet · A4", "working_a4.svg"),
+            ("Plan outline · 1:1", "outline.svg"),
+            ("Drawer label", "label_drawer.svg"),
+            ("Simple label", "label.svg"),
             ("Holder clearance drawing", "holder_profile.svg"),
         ],
     }
@@ -146,6 +155,43 @@ def part_page(**kwargs):
     update_page(folder / "README.md", lines)
 
 
+def pack_capacity(part):
+    return part.get("specifications", {}).get("capacity_18v_ah", 0)
+
+
+def cordless_index(**kwargs):
+    root = kwargs.get("root", ROOT)
+    tools = kwargs["tools"]
+    lines = [
+        "# Cordless tools and DeWalt XR batteries", "",
+        "[Tool catalogue](../README.md) · [Populate declarations](../config/part_details/)", "",
+        "Each tool body, removable battery and charger has its own OOMP record. "
+        "Open a part for the exact model, taxonomy and source links.",
+    ]
+    groups = defaultdict(list)
+    for part in tools:
+        subtype = part["taxonomy_3"] if part["taxonomy_2"] == "battery" else "body"
+        groups[subtype].append(part)
+    for heading, subtype in (("Tool bodies", "body"), ("Battery packs", "pack"), ("Chargers", "charger")):
+        group = groups[subtype]
+        if not group:
+            continue
+        lines.extend(["", f"## {heading}", ""])
+        if subtype == "pack":
+            lines.extend(["Packs are ordered by capacity at 18 V. Each FLEXVOLT row includes the rating at 54 V for the same pack.", ""])
+            group.sort(key=pack_capacity)
+        lines.extend(["| Part | Source model |", "| --- | --- |"])
+        for part in group:
+            directory = part["oomp_id"]
+            model = part.get("source_model", part["model_label"])
+            lines.append(f'| [{part["title"]}]({directory}/README.md) | {model} |')
+    guide = root / "parts/CORDLESS_TOOL_TAXONOMY.md"
+    if not guide.exists():
+        notes = (ROOT / "source_file/catalogue" / guide.name).read_text(encoding="utf-8")
+        write_file(guide, START + "\n" + END + "\n\n" + notes)
+    update_page(guide, lines)
+
+
 def indexes(**kwargs):
     root = Path(kwargs.get("root", ROOT))
     manifest = (root / "parts_source/catalogue.txt").read_text(encoding="utf-8").splitlines()
@@ -153,12 +199,15 @@ def indexes(**kwargs):
     holders = defaultdict(list)
     published = 0
     rendered_tools = []
+    cordless = []
     for identifier in manifest:
         folder = root / "parts" / identifier
         if not (folder / "README.md").exists():
             continue
         part = read_yaml(folder / "working.yaml")
         published += 1
+        if "18_volt_dewalt_xr" in part.get("battery_platforms", []) + part.get("reported_battery_platforms", []):
+            cordless.append(part)
         if (folder / "three_d_model/render.png").is_file():
             rendered_tools.append(part)
         families[taxonomy_branch(part)].append(part)
@@ -168,6 +217,8 @@ def indexes(**kwargs):
     children = defaultdict(set)
     totals = defaultdict(int)
     for branch, tools in families.items():
+        if branch[:3] == ("tool", "battery", "pack"):
+            tools.sort(key=pack_capacity)
         for depth, label in enumerate(branch):
             children[branch[:depth]].add(label)
             totals[branch[:depth + 1]] += len(tools)
@@ -208,8 +259,18 @@ def indexes(**kwargs):
         lines.append(f'| <a id="{identifier}"></a>{entry} | {"<br>".join(links)} |')
     update_page(root / "HOLDERS.md", lines)
     lines = ["# OOMP tool catalogue", "",
-             "Workshop tools and stationery with dimension drawings, editable OpenSCAD and exchange models. Part pages link to matching OOBB part holder v5 layouts where available.",
-             "", "[Build and edit the catalogue](BUILD.md) · [Source files](source_file/tool_references/)"]
+             "Workshop tools, batteries, chargers and stationery. Part pages include sourcing, drawings, models and matching OOBB part holder v5 layouts where available.",
+             "", "[Build guide](BUILD.md) · [Tool definitions](config/part_details/) · [Helper gallery](helper/documentation.md) · [Source files](source_file/tool_references/)"]
+    if (root / "output/pdf/tool_contact_sheets.pdf").is_file():
+        lines.extend(["", "[Drawing and render contact sheets (PDF)](output/pdf/tool_contact_sheets.pdf) · [Overview images](output/pdf/)"])
+    sample = "parts/tool_stapler_draper_8692"
+    drawings = [("A4 sheet", "working_a4.svg"), ("1:1 outline", "outline.svg"), ("Drawer label", "label_drawer.svg")]
+    examples = [f"[{label}]({sample}/{name})" for label, name in drawings if (root / sample / name).is_file()]
+    if examples:
+        lines.extend(["", "Example outputs for the Draper stapler · " + " · ".join(examples)])
+    if cordless:
+        cordless_index(root=root, tools=cordless)
+        lines.extend(["", "[Cordless tools, battery sizes and charger](parts/CORDLESS_TOOL_TAXONOMY.md)"])
     if rendered_tools:
         lines.extend(["", "## Blender renders", ""])
         # Two tools per row keeps each preview large enough to inspect on GitHub.
@@ -242,11 +303,18 @@ def indexes(**kwargs):
 
 
 def main(**kwargs):
+    root = Path(kwargs.get("root", ROOT))
     for folder, part in records(**kwargs):
+        if part["model_kind"] == "photo_reference":
+            for asset in (ROOT / "source_file/catalogue").glob("*"):
+                if asset.is_file() and asset.name != "CORDLESS_TOOL_TAXONOMY.md":
+                    write_file(root / "parts" / asset.name, asset.read_bytes())
         part_page(folder=folder, part=part)
+    if kwargs.get("run_contact_sheets", False):
+        import working_contact_sheets
+        working_contact_sheets.main(root=root)
     indexes(**kwargs)
 
 
 if __name__ == "__main__":
     main(**cli_options())
-

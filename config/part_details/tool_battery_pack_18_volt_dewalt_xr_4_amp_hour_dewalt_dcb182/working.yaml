@@ -1,0 +1,27 @@
+key: dewalt_dcb182
+taxonomy_1: tool
+taxonomy_2: battery
+taxonomy_3: pack
+taxonomy_4: 18_volt_dewalt_xr
+taxonomy_5: 4_amp_hour
+taxonomy_7: ''
+taxonomy_14: dewalt
+taxonomy_15: dcb182
+title: DeWalt DCB182 XR battery, 4 Ah at 18 V
+model_label: DCB182
+source_model: DCB182-XJ
+battery_platforms:
+  - 18_volt_dewalt_xr
+specifications:
+  chemistry: lithium_ion
+  capacity_18v_ah: 4
+sources:
+  - title: DeWalt UK DCB182-XJ
+    url: https://www.dewalt.co.uk/en-gb/product/dcb182-xj/18v-xr-4ah-battery
+    supports: Product range and retail code.
+  - title: DeWalt UK battery table
+    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
+    supports: Voltage and capacity in the DCB182 row.
+holder_required: false
+model_kind: catalogue
+model_note: Overall dimensions and holder fit have yet to be measured.

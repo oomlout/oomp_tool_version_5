@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Picquic Teeny Turner precision multi-driver
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [screw driver](../../navigation_oomp/tool/screw_driver/) / [multi driver](../../navigation_oomp/tool/screw_driver/multi_driver/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic/working.yaml) / [tool](../../navigation_oomp/tool/) / [screw driver](../../navigation_oomp/tool/screw_driver/) / [multi driver](../../navigation_oomp/tool/screw_driver/multi_driver/)
 
 `tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic`
 
@@ -26,7 +26,7 @@
 
 ## Drawings and views
 
-[Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Picquic Teeny Turner precision multi-driver](working.svg)
 

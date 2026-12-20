@@ -1,0 +1,40 @@
+key: tool_wrench_m10
+taxonomy_1: tool
+taxonomy_2: wrench
+taxonomy_5: m10
+title: M10 spanner
+model_kind: combination_spanner
+parameters:
+  across_flats_mm: 10
+  length_mm: 144
+  ring_width_mm: 15.7
+  jaw_width_mm: 22.9
+  ring_thickness_mm: 6.5
+  jaw_thickness_mm: 5.1
+model_note: Generic 10 mm combination spanner using the Bahco 111M-10 as a dimensional reference. Length and
+  head widths and thicknesses follow the catalogue. The straight shank, jaw outline and six-point ring are
+  simplified. The workshop specimen has not been measured.
+sources:
+  - title: Bahco 111M metric flat combination spanners
+    url: https://www.bahco.com/int_en/metric-flat-combination-wrenches-with-chrome-finish-pb_111m_.html
+    supports: 111M-10 across-flats size, length, two head widths and two head thicknesses.
+holder_required: true
+print_title: M10 spanner
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/combination_spanner
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Wrench
+  primary: M10 spanner
+  details: []

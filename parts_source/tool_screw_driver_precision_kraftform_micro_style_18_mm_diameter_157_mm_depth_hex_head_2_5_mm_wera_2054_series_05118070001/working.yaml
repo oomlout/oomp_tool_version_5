@@ -1,4 +1,16 @@
+clearance_style: holder_profile
 distributors: []
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: false
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/screwdriver
 holder_profile:
 - h: 60
   pos:
@@ -22,6 +34,7 @@ holder_profile:
   - 0
   - 0
   shape: cylinder
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66
   layout: bench
@@ -44,6 +57,14 @@ holders:
   quantity: 5
   source_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20
 key: tool_screwdriver_hex_m2d5_wera_60_mm
+label_details:
+  details:
+  - 2.5 × 60 mm
+  - Tall precision screwdriver
+  heading: TOOL
+  package: Screw Driver
+  primary: Wera hex driver
+  size: 3x2
 legacy_id: tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001
 model_kind: wera
 model_note: Wera specifies the shaft diameter, shaft length and handle length. The
@@ -159,6 +180,7 @@ parameters:
   handle_length_mm: 97
   shaft_diameter_mm: 4
   shaft_length_mm: 60
+print_title: Wera hex driver, 2.5 × 60 mm
 sources:
 - file: wera_05118070001.pdf
   image: wera_05118070001.jpg

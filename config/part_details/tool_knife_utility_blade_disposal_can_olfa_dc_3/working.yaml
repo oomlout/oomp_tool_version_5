@@ -1,0 +1,46 @@
+key: tool_knife_utility_blade_disposal_can_olfa_dc_3
+taxonomy_1: tool
+taxonomy_2: knife
+taxonomy_3: utility
+taxonomy_4: blade_disposal_can
+taxonomy_14: olfa
+taxonomy_15: dc_3
+title: OLFA DC-3 blade disposal can
+legacy_id: tool_knife_utility_blade_disposal_can_olfa_dc_3
+model_kind: olfa_can
+parameters:
+  diameter_mm: 67
+  depth_mm: 24
+model_note: Round yellow body and red face approximation using OLFA's overall length and thickness and product
+  photograph. The sliding door, lettering and rim details are omitted.
+sources:
+  - title: OLFA Corporation DC-3 dimensions
+    url: https://www.olfa.co.jp/en/products/504.html
+    supports: Overall length of 67 mm and thickness of 24 mm.
+  - title: OLFA DC-3 product page
+    url: https://olfa.com/products/dc-3-pocket-size-blade-disposal-can
+    supports: Identifies the pocket disposal can and OLFA article 1056984.
+  - title: OLFA product photograph
+    url: https://olfa.com/cdn/shop/products/2e875173077f4421b16fb9e034db3cad.800.jpg?v=1629300618
+    supports: Manufacturer photograph of the DC-3.
+    file: olfa_dc3.jpg
+holder_required: true
+print_title: OLFA DC-3 blade disposal can
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/coloured_disc
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Knife
+  primary: OLFA DC-3 blade disposal can
+  details: []

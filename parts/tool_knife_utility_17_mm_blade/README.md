@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Utility knife, 17 mm blade
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [knife](../../navigation_oomp/tool/knife/) / [utility](../../navigation_oomp/tool/knife/utility/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_knife_utility_17_mm_blade/working.yaml) / [tool](../../navigation_oomp/tool/) / [knife](../../navigation_oomp/tool/knife/) / [utility](../../navigation_oomp/tool/knife/utility/)
 
 `tool_knife_utility_17_mm_blade`
 
@@ -24,7 +24,7 @@
 
 ## Drawings and views
 
-[Dimension drawing](working.svg)
+[Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg)
 
 ![Orthographic drawing of Utility knife, 17 mm blade](working.svg)
 

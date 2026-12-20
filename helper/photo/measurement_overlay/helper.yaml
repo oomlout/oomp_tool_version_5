@@ -1,0 +1,19 @@
+title: Photo measurement audit
+use: Map a silhouette to the original image using the recorded landmarks.
+avoid: calibration landmarks are unavailable.
+result: SVG overlay and Markdown audit.
+inputs:
+  part:
+    type: mapping
+    description: Resolved OOMP record with title, ID and millimetre segments.
+  image_size:
+    type: array
+    description: Original pixel width and height.
+match:
+  fields:
+    model_kind:
+    - photo_reference
+dependencies:
+- tool_model.py
+- working_photo_tools.py
+- helper/three_d/primitives.py

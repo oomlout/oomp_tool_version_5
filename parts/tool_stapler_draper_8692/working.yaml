@@ -1,8 +1,20 @@
+clearance_style: holder_profile
 distributors:
 - name: Rapid Electronics
   part_number: 91-7069
   source: Rapid Electronics product listing
   url: https://www.rapidonline.com/draper-8692-diy-series-staple-gun-tacker-complete-with-12mm-staples-91-7069
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: false
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/bounding_box
 holder_profile:
 - h: 26
   points:
@@ -30,6 +42,13 @@ holders:
   quantity: 1
   source_id: tool_stapler_draper_8692
 key: tool_stapler_draper_8692
+label_details:
+  details:
+  - 155 x 100 x 24 mm
+  heading: TOOL
+  package: Stapler
+  primary: Draper 8692 stapler
+  size: 3x2
 model_kind: box
 model_note: The box represents the user-supplied overall dimensions in X, Y and Z.
 name: tool_stapler_draper_8692
@@ -67,6 +86,7 @@ parameters:
   - 100
   - 24
   material: yellow
+print_title: Draper 8692 stapler
 sources:
 - file: draper_8692.jpg
   part_file: image.jpg
@@ -100,4 +120,5 @@ id: tool_stapler_draper_8692
 directory: parts/tool_stapler_draper_8692
 md5: 40e8ecfbffdbc69aa5ec59ab3f8d9a03
 md5_6: 40e8ec
-md5_6_alpha: 2j6cs
+md5_6_alpha: 2j6csb
+md5_6_alpha_legacy: 2j6cs

@@ -2,5 +2,5 @@
 # Tool taxonomy
 
 - [Stationery](stationery/) (7)
-- [Tool](tool/) (32)
+- [Tool](tool/) (49)
 <!-- oomp-tools:end -->

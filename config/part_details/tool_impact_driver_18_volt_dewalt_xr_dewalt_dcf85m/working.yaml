@@ -1,0 +1,23 @@
+key: dewalt_dcf85m
+taxonomy_1: tool
+taxonomy_2: impact_driver
+taxonomy_4: 18_volt_dewalt_xr
+taxonomy_14: dewalt
+taxonomy_15: dcf85m
+title: DeWalt DCF85M 18 V XR McLaren impact driver
+model_label: DCF85M
+source_model: DCF85MM1T-GB
+battery_platforms:
+  - 18_volt_dewalt_xr
+specifications:
+  body_length_mm: 100
+  max_torque_nm: 205
+note: McLaren edition with a 100 mm body and 205 Nm maximum torque. The battery and charger in the kit are
+  separate items.
+sources:
+  - title: DeWalt UK DCF85MM1T-GB
+    url: https://www.dewalt.co.uk/en-gb/product/dcf85mm1t-gb/dewalt-x-mclaren-f1-team-18v-xr-brushless-impact-driver-1-4ah-battery
+    supports: The kit contents identify the driver body as DCF85M.
+holder_required: false
+model_kind: catalogue
+model_note: Overall dimensions and holder fit have yet to be measured.

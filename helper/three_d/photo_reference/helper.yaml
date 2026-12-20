@@ -1,0 +1,29 @@
+title: Calibrated photo traces
+use: Convert editable image landmarks into material-labelled solids using the reference length.
+avoid: the supplied dimensions or assumed clearances have not been checked for the intended use.
+result: Millimetre segments for SCAD, mesh export and projection.
+inputs:
+  reference_length_mm:
+    type: number
+    description: Reference length.
+    unit: mm
+    min: 0.001
+  scale_path_px:
+    type: array
+    description: Scale path px.
+  axis_px:
+    type: array
+    description: Axis px.
+  traces:
+    type: array
+    description: Traces.
+match:
+  fields:
+    model_kind:
+    - photo_reference
+dependencies:
+- helper/three_d/primitives.py
+- helper/three_d/preview.py
+- helper/dimension/projection.py
+- working_photo_tools.py
+- tool_model.py

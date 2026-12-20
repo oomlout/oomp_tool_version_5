@@ -1,0 +1,40 @@
+key: tool_wrench_m13
+taxonomy_1: tool
+taxonomy_2: wrench
+taxonomy_5: m13
+title: M13 spanner
+model_kind: combination_spanner
+parameters:
+  across_flats_mm: 13
+  length_mm: 169
+  ring_width_mm: 19.7
+  jaw_width_mm: 29.2
+  ring_thickness_mm: 7.6
+  jaw_thickness_mm: 5.8
+model_note: Generic 13 mm combination spanner using the Bahco 111M-13 as a dimensional reference. Length and
+  head widths and thicknesses follow the catalogue. The straight shank, jaw outline and six-point ring are
+  simplified. The workshop specimen has not been measured.
+sources:
+  - title: Bahco 111M metric flat combination spanners
+    url: https://www.bahco.com/int_en/metric-flat-combination-wrenches-with-chrome-finish-pb_111m_.html
+    supports: 111M-13 across-flats size, length, two head widths and two head thicknesses.
+holder_required: true
+print_title: M13 spanner
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/combination_spanner
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Wrench
+  primary: M13 spanner
+  details: []

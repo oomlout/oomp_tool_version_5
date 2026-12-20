@@ -1,0 +1,39 @@
+key: tool_wrench_m7
+taxonomy_1: tool
+taxonomy_2: wrench
+taxonomy_5: m7
+title: M7 spanner
+model_kind: open_spanner
+parameters:
+  across_flats_mm: 7
+  length_mm: 80
+  head_width_mm: 15
+  thickness_mm: 2.7
+  shank_width_mm: 6
+model_note: Generic 7 mm open-end spanner using the FACOM 34.7 as a dimensional reference. Length, maximum
+  head width and thickness follow the catalogue. The square-on jaws and shank are simplified, and the workshop
+  specimen has not been measured.
+sources:
+  - title: FACOM 34 metric open-end spanners
+    url: https://facom.eu/products/34-midget-double-open-end-wrenches-metric
+    supports: 34.7 nominal jaw size, overall length, head width and thickness.
+holder_required: true
+print_title: M7 spanner
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/open_spanner
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Wrench
+  primary: M7 spanner
+  details: []

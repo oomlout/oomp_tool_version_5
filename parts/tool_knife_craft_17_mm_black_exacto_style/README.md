@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Closed utility knife, 17 mm
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [knife](../../navigation_oomp/tool/knife/) / [craft](../../navigation_oomp/tool/knife/craft/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_knife_craft_17_mm_black_exacto_style/working.yaml) / [tool](../../navigation_oomp/tool/) / [knife](../../navigation_oomp/tool/knife/) / [craft](../../navigation_oomp/tool/knife/craft/)
 
 `tool_knife_craft_17_mm_black_exacto_style`
 
@@ -34,7 +34,7 @@ Exacto is the holder project's spelling. The source gives no manufacturer articl
 
 ## Drawings and views
 
-[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Closed utility knife, 17 mm](working.svg)
 

@@ -1,4 +1,16 @@
+clearance_style: holder_profile
 distributors: []
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: true
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/photo_reference
 holder_profile:
 - h: 11
   points:
@@ -27,6 +39,7 @@ holder_profile:
   - 0
   - 0
   shape: polygon
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66
   layout: bench
@@ -37,6 +50,14 @@ holders:
   quantity: 1
   source_id: tool_wire_strippers_generic_120_red
 key: tool_wire_strippers_generic_120_red
+label_details:
+  details:
+  - 120 mm
+  - Photo reference
+  heading: TOOL
+  package: Wire Strippers
+  primary: Red wire strippers
+  size: 3x2
 model_kind: photo_reference
 model_note: Open-pose photo trace scaled to the candidate Anvil AV-LDWS catalogue
   length of 130 mm. The 120 mm OOMP label is retained. Thickness is estimated.
@@ -357,6 +378,31 @@ parameters:
   axis_px:
   - 0.08
   - -1
+  checks: Measure this tool closed. The candidate Anvil listing gives 130 mm and the
+    OOMP identity says 120 mm. Choosing 120 mm would multiply every photo-derived
+    planar dimension by 120/130, a reduction of about 7.7%. The pale heads on the
+    fresh photo are modelled as bright metal.
+  features:
+  - - Right jaw tip to pivot centre
+    - - 285
+      - 256
+    - - 275.8
+      - 212.6
+  - - Distance between the two jaw tips
+    - - 258.4
+      - 252.6
+    - - 285
+      - 256
+  - - Angled arm slot end-to-end
+    - - 287.2
+      - 194
+    - - 322.4
+      - 149.5
+  - - Straight arm screw head diameter
+    - - 227.2
+      - 140
+    - - 238.8
+      - 140
   photo: PXL_20261119_134708286.jpg
   recipe: stripper
   reference_length_mm: 130
@@ -368,6 +414,233 @@ parameters:
   - - 197.5
     - 22.5
   trace_divisor: 8
+  traces:
+  - bottom_mm: 3
+    depth_mm: 3
+    holes:
+    - - - 287
+        - 188
+      - - 313
+        - 151
+      - - 317
+        - 148
+      - - 321
+        - 149
+      - - 323
+        - 152
+      - - 322
+        - 156
+      - - 295
+        - 193
+      - - 291
+        - 195
+      - - 287
+        - 194
+      - - 285.8
+        - 191
+    - - - 254
+        - 225
+      - - 255
+        - 222.8
+      - - 258
+        - 222
+      - - 260
+        - 224
+      - - 259.8
+        - 227
+      - - 257
+        - 228
+      - - 254.5
+        - 227
+    material: black oxide
+    name: Slotted arm with pierced jaw
+    points:
+    - - 258.4
+      - 252.6
+    - - 251
+      - 248
+    - - 246
+      - 241
+    - - 245
+      - 232
+    - - 246.5
+      - 226
+    - - 251
+      - 219
+    - - 314
+      - 132
+    - - 320
+      - 124
+    - - 350
+      - 139
+    - - 340
+      - 152
+    - - 313
+      - 190
+    - - 283
+      - 225
+    - - 272
+      - 230
+    - - 265
+      - 241
+    - - 259.5
+      - 242
+    - - 261
+      - 246
+    primitive: sheet
+  - bottom_mm: 5.7
+    depth_mm: 2.7
+    material: black oxide
+    name: Straight arm and hooked jaw
+    points:
+    - - 217
+      - 129
+    - - 243
+      - 115
+    - - 250
+      - 126
+    - - 297
+      - 229
+    - - 300
+      - 238
+    - - 300
+      - 246
+    - - 296
+      - 251
+    - - 286
+      - 256
+    - - 282
+      - 251
+    - - 282
+      - 248
+    - - 285
+      - 245
+    - - 279
+      - 243
+    - - 275
+      - 228
+    - - 263
+      - 223
+    - - 259
+      - 217
+    primitive: sheet
+  - bottom_mm: 8.2
+    centre:
+    - 275.8
+    - 212.6
+    diameter_mm: 10.2
+    material: ground steel
+    name: Pivot rim
+    primitive: pin
+  - bottom_mm: 9.0
+    centre:
+    - 275.8
+    - 212.6
+    diameter_mm: 8.3
+    material: black oxide
+    name: Pivot centre
+    primitive: pin
+  - bottom_mm: 5.6
+    centre:
+    - 305.8
+    - 172.2
+    depth_mm: 2.3
+    diameter_mm: 8
+    material: black oxide
+    name: Adjuster head
+    primitive: pin
+  - bottom_mm: 7.7
+    depth_mm: 0.3
+    material: dark inset
+    name: Adjuster screw slot
+    path:
+    - - 300
+      - 174.6
+    - - 311.5
+      - 169.6
+    primitive: stroke
+    width_mm: 0.7
+  - bottom_mm: 8.2
+    centre:
+    - 233
+    - 140
+    diameter_mm: 5.7
+    material: bright steel
+    name: Straight arm screw
+    primitive: pin
+  - bottom_mm: 5.8
+    centre:
+    - 330
+    - 148.5
+    diameter_mm: 5.7
+    material: bright steel
+    name: Slotted arm screw
+    primitive: pin
+  - material: red vinyl
+    name: Left red grip
+    primitive: sleeve
+    stations:
+    - - 231.5
+      - 124.5
+      - 30
+    - - 227
+      - 116
+      - 32
+    - - 219
+      - 100
+      - 32
+    - - 210
+      - 78
+      - 31
+    - - 203
+      - 57
+      - 30
+    - - 200
+      - 39
+      - 30
+    - - 199
+      - 30.5
+      - 26
+    - - 198
+      - 25
+      - 18
+    - - 197.5
+      - 22.5
+      - 4
+    thickness_mm: 11
+  - material: red vinyl
+    name: Right red grip
+    primitive: sleeve
+    stations:
+    - - 334
+      - 134.5
+      - 31
+    - - 342
+      - 122
+      - 32
+    - - 353
+      - 107
+      - 32
+    - - 365
+      - 88
+      - 31
+    - - 374
+      - 69
+      - 31
+    - - 380
+      - 52
+      - 30
+    - - 382
+      - 45
+      - 25
+    - - 382.5
+      - 40.3
+      - 16
+    - - 382.5
+      - 38.7
+      - 3
+    thickness_mm: 11
+print_title: Red wire strippers, 120 mm
 sources:
 - supports: Upstream tool naming and clearance geometry used in the holder migration.
   title: OOBB v4 tool shapes

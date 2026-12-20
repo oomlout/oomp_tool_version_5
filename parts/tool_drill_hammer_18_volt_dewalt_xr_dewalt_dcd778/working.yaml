@@ -1,0 +1,65 @@
+battery_platforms:
+- 18_volt_dewalt_xr
+distributors:
+- name: Amazon UK
+  part_number: B07YSH4N1H
+  source: Archived OOMP record
+  url: https://www.amazon.co.uk/gp/product/B07YSH4N1H
+holder_profile: []
+holder_required: false
+holders: []
+key: dewalt_dcd778
+legacy_id: tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778
+model_kind: catalogue
+model_label: DCD778
+model_note: Overall dimensions and holder fit have yet to be measured.
+name: tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778
+name_proper: DeWalt DCD778 18 V XR combi drill
+name_space: tool drill hammer 18 volt dewalt xr dewalt dcd778
+name_upper: DEWALT DCD778 18 V XR COMBI DRILL
+note: Brushless hammer drill with a 13 mm keyless chuck and 65 Nm maximum torque.
+  This record covers the drill body only.
+oobb_details:
+  oobb_type: tool_reference
+  run_scad: false
+  run_solidcraft: false
+  segments: []
+  units: mm
+oobb_type: tool_reference
+oomp_id: tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778
+source_model: DCD778M2T-GB
+sources:
+- supports: Hammer mode, chuck and torque for the drill in this kit.
+  title: DeWalt UK DCD778M2T-GB
+  url: https://www.dewalt.co.uk/en-gb/product/dcd778m2t-gb/18v-xr-brushless-hammer-drill-driver-2-4ah-batteries
+- supports: Legacy taxonomy, identity and archived sourcing fields.
+  title: Archived OOMP part
+  url: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778
+specifications:
+  chuck_mm: 13
+  max_torque_nm: 65
+svg_details:
+  svg_name: tool_reference
+  units: mm
+taxonomy_1: tool
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: dewalt
+taxonomy_15: dcd778
+taxonomy_2: drill
+taxonomy_3: hammer
+taxonomy_4: 18_volt_dewalt_xr
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: DeWalt DCD778 18 V XR combi drill
+id: tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778
+directory: parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778
+md5: cf05c8868f6121f529e6d5d2a36ec899
+md5_6: cf05c8
+md5_6_alpha: 82sp4r
+md5_6_alpha_legacy: 82sp4

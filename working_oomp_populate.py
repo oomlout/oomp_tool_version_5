@@ -3,7 +3,9 @@ from contextlib import chdir
 from copy import deepcopy
 from pathlib import Path
 
+import working_cad
 from filelock import FileLock
+from helper._framework.discovery import registry
 from oomp_populate_helper import build_oomp_id, write_extras
 
 from tool_catalogue import ROOT, cli_options, matches, read_yaml, write_file
@@ -114,32 +116,46 @@ def make_record(**kwargs):
     tool["model_kind"] = tool.get("model_kind", "holder_envelope")
     tool.setdefault("model_note", "Geometry follows the holder clearance profile. Its dimensions describe the pocket used in the source design. Physical tool dimensions and fit have yet to be measured.")
     tool["holder_profile"] = single_profile(key=key, profiles=profiles) if holders else []
-    tool["oobb_type"] = "tool_reference"
+    if holders and tool["model_kind"] != "holder_envelope":
+        tool.setdefault("clearance_style", "holder_profile")
+    # Resolve overrides before publishing any part, including on a filtered build.
+    resolved = {category: helper for category, helper, _ in registry().explain(dict(tool, id=identifier))}
+    if tool["model_kind"] == "catalogue" and any(tool.get("drawing_outputs", {}).values()):
+        raise ValueError(f"{identifier} needs a model before enabling drawings")
+    if tool["model_kind"] != "catalogue" and not resolved.get("three_d") and "segments" not in tool.get("oobb_details", {}):
+        raise ValueError(f"No geometry helper for {identifier}")
+    overrides = tool.get("oobb_details", {})
+    working_cad.validate(overrides)
+    tool.setdefault("oobb_type", "tool_reference")
     tool["oobb_details"] = {
-        "oobb_type": "tool_reference",
-        "run_scad": True,
-        "run_solidcraft": False,
+        "oobb_type": tool["oobb_type"],
+        "run_scad": tool.get("run_scad", tool["model_kind"] != "catalogue"),
+        "run_solidcraft": tool.get("run_solidcraft", False),
         "units": "mm",
-        "segments": model_segments(**tool),
+        **overrides,
     }
+    details = tool["oobb_details"]
+    working_cad.validate(details)
+    if "printed_pieces" in tool:
+        details.setdefault("printed_pieces", tool["printed_pieces"])
+    if "segments" not in details:
+        details["segments"] = model_segments(**tool)
+    if details["run_scad"] and not details["segments"]:
+        raise ValueError(f"{identifier} needs geometry to run SCAD")
     tool["svg_details"] = {
         "svg_name": "tool_reference",
         "units": "mm",
+        **tool.get("svg_details", {}),
     }
     sources = tool.setdefault("sources", [])
-    if key in ("picquic_teeny_turner", "sharpie_style_13mm", "quarter_inch"):
-        sources.append({
-            "title": "OOBB vertical holder recipe",
-            "url": "https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical/blob/93a962a09e0c275c3cfa62187182ac3203bde1b2/scad.py",
-            "supports": "Original vertical holder tool selection and pocket dimensions.",
-        })
-    elif tool["model_kind"] == "box" and holders:
+    vertical = any(item.get("title") == "OOBB vertical holder recipe" for item in sources)
+    if tool["model_kind"] == "box" and holders and not vertical:
         sources.append({
             "title": "OOBB wall holder",
             "url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/" + holders[0]["id"],
             "supports": "Pocket dimensions for the upright tool, based on its overall bounding box.",
         })
-    elif holders:
+    elif holders and not vertical:
         sources.append({
             "title": "OOBB v4 tool shapes",
             "url": "https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_get_items_base_old.py",
@@ -191,6 +207,8 @@ def main(**kwargs):
         raise ValueError("Duplicate declaration key")
     for holder_id, layout in snapshot["layouts"].items():
         for key, quantity in holder_members(**layout).items():
+            if key not in memberships:
+                raise ValueError(f"Holder {holder_id} references undeclared tool key {key}")
             memberships[key].append({
                 "id": holder_id,
                 "layout": layout["layout"],

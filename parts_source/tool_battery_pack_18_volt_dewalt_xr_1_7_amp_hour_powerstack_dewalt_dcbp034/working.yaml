@@ -1,0 +1,52 @@
+battery_platforms:
+- 18_volt_dewalt_xr
+distributors: []
+holder_profile: []
+holder_required: false
+holders: []
+key: dewalt_dcbp034
+model_kind: catalogue
+model_label: DCBP034
+model_note: Overall dimensions and holder fit have yet to be measured.
+name: tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034
+name_proper: DeWalt DCBP034 XR POWERSTACK battery, 1.7 Ah at 18 V
+name_space: tool battery pack 18 volt dewalt xr 1 7 amp hour powerstack dewalt dcbp034
+name_upper: DEWALT DCBP034 XR POWERSTACK BATTERY, 1.7 AH AT 18 V
+oobb_details:
+  oobb_type: tool_reference
+  run_scad: false
+  run_solidcraft: false
+  segments: []
+  units: mm
+oobb_type: tool_reference
+oomp_id: tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034
+source_model: DCBP034-XJ
+sources:
+- supports: Product range and retail code.
+  title: DeWalt UK DCBP034-XJ
+  url: https://www.dewalt.co.uk/en-gb/product/dcbp034-xj/18v-xr-powerstack-compact-battery
+- supports: The DCBP034 row gives the compact pack's 1.7 Ah capacity.
+  title: DeWalt UK POWERSTACK battery table
+  url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCD776/20/Instruction_Manual/EN/NA165285_DCD771_DCD776_T10_GB_XE.pdf#page=6
+specifications:
+  capacity_18v_ah: 1.7
+  chemistry: lithium_ion
+svg_details:
+  svg_name: tool_reference
+  units: mm
+taxonomy_1: tool
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: dewalt
+taxonomy_15: dcbp034
+taxonomy_2: battery
+taxonomy_3: pack
+taxonomy_4: 18_volt_dewalt_xr
+taxonomy_5: 1_7_amp_hour
+taxonomy_6: ''
+taxonomy_7: powerstack
+taxonomy_8: ''
+taxonomy_9: ''
+title: DeWalt DCBP034 XR POWERSTACK battery, 1.7 Ah at 18 V

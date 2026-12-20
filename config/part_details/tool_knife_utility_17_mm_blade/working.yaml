@@ -1,0 +1,31 @@
+key: tool_knife_utility_17_mm_blade
+taxonomy_1: tool
+taxonomy_2: knife
+taxonomy_3: utility
+taxonomy_5: 17_mm_blade
+title: Utility knife, 17 mm blade
+legacy_id: tool_knife_utility_17_mm_blade
+model_kind: holder_envelope
+holder_required: true
+model_note: Geometry follows the holder clearance profile. Its dimensions describe the pocket used in the
+  source design. Physical tool dimensions and fit have yet to be measured.
+print_title: Utility knife, 17 mm blade
+helpers:
+  three_d: three_d/holder_envelope
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: false
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Knife
+  primary: Utility knife
+  details:
+  - 17 mm blade
+  - Holder profile

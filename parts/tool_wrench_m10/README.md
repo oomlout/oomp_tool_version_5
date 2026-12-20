@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # M10 spanner
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [wrench](../../navigation_oomp/tool/wrench/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_wrench_m10/working.yaml) / [tool](../../navigation_oomp/tool/) / [wrench](../../navigation_oomp/tool/wrench/)
 
 `tool_wrench_m10`
 
@@ -25,7 +25,7 @@
 
 ## Drawings and views
 
-[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of M10 spanner](working.svg)
 

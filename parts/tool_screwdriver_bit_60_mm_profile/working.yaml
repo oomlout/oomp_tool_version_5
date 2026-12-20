@@ -1,4 +1,16 @@
+clearance_style: holder_profile
 distributors: []
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: false
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/double_ended_bit
 holder_profile:
 - h: 60
   pos:
@@ -11,6 +23,7 @@ holder_profile:
   - 0
   - 0
   shape: cylinder
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_driver_bit_driver_bit_60mm_1_place_3x3x10
   layout: 1_place
@@ -29,6 +42,13 @@ holders:
   quantity: 8
   source_id: tool_screwdriver_driver_bit_x8
 key: tool_screwdriver_driver_bit
+label_details:
+  details:
+  - 60 mm profile
+  heading: TOOL
+  package: Screwdriver
+  primary: Driver bit
+  size: 3x2
 model_kind: double_ended_bit
 model_note: Representative 60 mm quarter-inch double-ended PH2/PZ2 bit. Length and
   drive size follow the HiKOKI product. The tapered hexagonal tips are simplified
@@ -95,6 +115,7 @@ parameters:
   length_mm: 60
   tip_diameter_mm: 3.2
   tip_length_mm: 8
+print_title: Driver bit, 60 mm profile
 sources:
 - supports: Overall length, quarter-inch drive and PH2/PZ2 ends.
   title: HiKOKI 60 mm double-ended PH/PZ bits
@@ -125,4 +146,5 @@ id: tool_screwdriver_bit_60_mm_profile
 directory: parts/tool_screwdriver_bit_60_mm_profile
 md5: b17ef092187a228a7b81fe1e043d8cf9
 md5_6: b17ef0
-md5_6_alpha: 6xblc
+md5_6_alpha: 6xblcv
+md5_6_alpha_legacy: 6xblc

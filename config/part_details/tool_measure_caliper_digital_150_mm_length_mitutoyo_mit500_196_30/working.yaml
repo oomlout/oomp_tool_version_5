@@ -1,0 +1,44 @@
+key: tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30
+taxonomy_1: tool
+taxonomy_2: measure
+taxonomy_3: caliper
+taxonomy_4: digital
+taxonomy_5: 150_mm_length
+taxonomy_14: mitutoyo
+taxonomy_15: mit500_196_30
+title: Mitutoyo 500-196-30 digital caliper, 150 mm
+legacy_id: tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30
+model_kind: caliper
+parameters:
+  overall_length_mm: 233
+  beam_width_mm: 16
+  outside_jaw_mm: 40
+model_note: Closed caliper. Overall length, beam width and outside jaw length follow the Mitutoyo dimensional
+  drawing. Slider, jaws and display are simplified for identification.
+sources:
+  - title: Mitutoyo AOS dimensional catalogue
+    url: https://www.mitutoyo.com/webfoo/wp-content/uploads/2129-AOS-Calipers.pdf
+    supports: Model identity, range and dimensional drawing.
+    file: mitutoyo_aos.pdf
+holder_required: true
+print_title: Mitutoyo caliper, 150 mm
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/caliper
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Measure
+  primary: Mitutoyo caliper
+  details:
+  - 150 mm
+  - MIT500-196-30

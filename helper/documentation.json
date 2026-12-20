@@ -1,0 +1,1528 @@
+[
+  {
+    "avoid": "no holder pocket has been resolved.",
+    "dependencies": [
+      "tool_model.py",
+      "working_photo_tools.py",
+      "helper/three_d/primitives.py",
+      "helper/dimension/projection.py",
+      "helper/dimension/tool_orthographic/sheet.py",
+      "helper/dimension/a4.py",
+      "helper/dimension/oomlout-LOGO-unshaded-vector.svg",
+      "oomp_labels.py",
+      "bip_39_wordlist.txt",
+      "helper/dimension/tool_orthographic/working.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "part": {
+        "description": "Resolved OOMP record with title, ID and millimetre segments.",
+        "type": "mapping"
+      }
+    },
+    "key": "clearance/holder_profile",
+    "match": {
+      "fields": {
+        "clearance_style": [
+          "holder_profile"
+        ]
+      }
+    },
+    "result": "Orthographic clearance SVG.",
+    "sources": [
+      "helper/clearance/holder_profile/working.py"
+    ],
+    "status": "Verified",
+    "title": "Holder pocket",
+    "use": "Draw the separate pocket for a tool with an external model.",
+    "used_by": [
+      "stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style",
+      "stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie",
+      "stationery_glue_stick_medium_prit_style",
+      "tool_hex_key_1_5_mm",
+      "tool_hex_key_2_5_mm",
+      "tool_hex_key_2_mm",
+      "tool_hex_key_3_mm",
+      "tool_hex_key_4_mm",
+      "tool_hex_key_5_mm",
+      "tool_knife_craft_17_mm_black_exacto_style",
+      "tool_knife_utility_blade_disposal_can_olfa_dc_3",
+      "tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30",
+      "tool_measure_tape_measure_5000_mm_length_stanley_1_30_696",
+      "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467",
+      "tool_pliers_needle_nose_130_mm_length_blue",
+      "tool_screw_driver_multi_driver_200_mm_quikpik",
+      "tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_mm_wera_2054_series_05118068001",
+      "tool_screwdriver_bit_60_mm_profile",
+      "tool_screwdriver_bit_quarter_inch_drive",
+      "tool_side_cutters_110_mm_length_red",
+      "tool_stapler_draper_8692",
+      "tool_timer_80_mm_diameter_30_mm_depth_black",
+      "tool_wire_strippers_120_mm_length_red",
+      "tool_wrench_m10",
+      "tool_wrench_m13",
+      "tool_wrench_m21",
+      "tool_wrench_m7",
+      "tool_wrench_m8"
+    ]
+  },
+  {
+    "avoid": "manufacturing tolerances are required.",
+    "dependencies": [
+      "tool_model.py",
+      "working_photo_tools.py",
+      "helper/three_d/primitives.py",
+      "helper/dimension/projection.py",
+      "helper/dimension/tool_orthographic/sheet.py",
+      "helper/dimension/a4.py",
+      "helper/dimension/oomlout-LOGO-unshaded-vector.svg",
+      "oomp_labels.py",
+      "bip_39_wordlist.txt"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      },
+      {
+        "input": "examples/02_a4/input.yaml",
+        "preview": "examples/02_a4/preview.svg"
+      }
+    ],
+    "inputs": {
+      "label": {
+        "default": "External tool reference",
+        "description": "Interpretation of the dimensions.",
+        "type": "string"
+      },
+      "paper": {
+        "choices": [
+          "standalone",
+          "a4"
+        ],
+        "default": "standalone",
+        "description": "Screen layout or landscape A4.",
+        "type": "string"
+      },
+      "part": {
+        "description": "Resolved OOMP record with title, ID and millimetre segments.",
+        "type": "mapping"
+      },
+      "segments": {
+        "description": "Optional alternative geometry in mm.",
+        "required": false,
+        "type": "array"
+      }
+    },
+    "key": "dimension/tool_orthographic",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "box",
+          "caliper",
+          "combination_spanner",
+          "double_ended_bit",
+          "hex_key",
+          "holder_envelope",
+          "long_driver_bit",
+          "marker",
+          "olfa_can",
+          "open_spanner",
+          "photo_reference",
+          "picquic_sixpac",
+          "pritt_stick",
+          "stepped_body",
+          "tape_measure",
+          "timer_disc",
+          "wera"
+        ]
+      }
+    },
+    "result": "Standalone or landscape A4 SVG.",
+    "sources": [
+      "helper/dimension/tool_orthographic/working.py",
+      "helper/dimension/tool_orthographic/sheet.py"
+    ],
+    "status": "Verified",
+    "title": "Tool orthographic views",
+    "use": "Show plan, side and end views of a resolved tool or clearance.",
+    "used_by": [
+      "stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style",
+      "stationery_felt_tip_pen_clear_lid_bic",
+      "stationery_felt_tip_pen_large_german_style",
+      "stationery_felt_tip_pen_mala_ikea",
+      "stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie",
+      "stationery_felt_tip_pen_thick_patterned",
+      "stationery_glue_stick_medium_prit_style",
+      "tool_drill_cleaner_m3_tdpb",
+      "tool_drill_cleaner_m6_tdpb",
+      "tool_hex_key_1_5_mm",
+      "tool_hex_key_2_5_mm",
+      "tool_hex_key_2_mm",
+      "tool_hex_key_3_mm",
+      "tool_hex_key_4_mm",
+      "tool_hex_key_5_mm",
+      "tool_knife_craft_17_mm_black_exacto_style",
+      "tool_knife_utility_17_mm_blade",
+      "tool_knife_utility_blade_disposal_can_olfa_dc_3",
+      "tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30",
+      "tool_measure_tape_measure_5000_mm_length_stanley_1_30_696",
+      "tool_nozzle_changer_tdpb",
+      "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467",
+      "tool_pliers_needle_nose_130_mm_length_blue",
+      "tool_screw_driver_multi_driver_200_mm_quikpik",
+      "tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_mm_wera_2054_series_05118068001",
+      "tool_screwdriver_bit_60_mm_profile",
+      "tool_screwdriver_bit_quarter_inch_drive",
+      "tool_side_cutters_110_mm_length_red",
+      "tool_stapler_draper_8692",
+      "tool_timer_80_mm_diameter_30_mm_depth_black",
+      "tool_wire_strippers_120_mm_length_red",
+      "tool_wrench_m10",
+      "tool_wrench_m13",
+      "tool_wrench_m21",
+      "tool_wrench_m7",
+      "tool_wrench_m8"
+    ]
+  },
+  {
+    "avoid": "more than three detail lines or a primary value that cannot be read at actual size.",
+    "dependencies": [
+      "oomp_labels.py",
+      "bip_39_wordlist.txt"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_small/input.yaml",
+        "preview": "examples/01_small/preview.svg"
+      },
+      {
+        "input": "examples/02_large/input.yaml",
+        "preview": "examples/02_large/preview.svg"
+      }
+    ],
+    "inputs": {
+      "details": {
+        "description": "Up to three short strings.",
+        "type": "array"
+      },
+      "heading": {
+        "description": "Upper left category.",
+        "type": "string"
+      },
+      "package": {
+        "description": "Upper right size or variant.",
+        "type": "string"
+      },
+      "part_id": {
+        "description": "Stable part ID used on the drawing.",
+        "type": "string"
+      },
+      "primary": {
+        "description": "Most prominent value.",
+        "type": "string"
+      },
+      "size": {
+        "choices": [
+          "1_5x1",
+          "3x2"
+        ],
+        "default": "1_5x1",
+        "description": "Physical format in inches.",
+        "type": "string"
+      },
+      "word_count": {
+        "choices": [
+          3,
+          4
+        ],
+        "default": 4,
+        "description": "Use four words in Project Base and three for the electronics examples.",
+        "type": "integer"
+      }
+    },
+    "key": "label/drawer",
+    "match": {
+      "fields": {
+        "label_style": [
+          "drawer"
+        ]
+      }
+    },
+    "result": "A standalone SVG sized in millimetres.",
+    "sources": [
+      "helper/label/drawer/working.py"
+    ],
+    "status": "Verified",
+    "title": "Drawer labels",
+    "use": "Print a drawer label at 38.1 × 25.4 mm or 76.2 × 50.8 mm with BIP39 and MD5-6.",
+    "used_by": [
+      "stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style",
+      "stationery_felt_tip_pen_clear_lid_bic",
+      "stationery_felt_tip_pen_large_german_style",
+      "stationery_felt_tip_pen_mala_ikea",
+      "stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie",
+      "stationery_felt_tip_pen_thick_patterned",
+      "stationery_glue_stick_medium_prit_style",
+      "tool_drill_cleaner_m3_tdpb",
+      "tool_drill_cleaner_m6_tdpb",
+      "tool_hex_key_1_5_mm",
+      "tool_hex_key_2_5_mm",
+      "tool_hex_key_2_mm",
+      "tool_hex_key_3_mm",
+      "tool_hex_key_4_mm",
+      "tool_hex_key_5_mm",
+      "tool_knife_craft_17_mm_black_exacto_style",
+      "tool_knife_utility_17_mm_blade",
+      "tool_knife_utility_blade_disposal_can_olfa_dc_3",
+      "tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30",
+      "tool_measure_tape_measure_5000_mm_length_stanley_1_30_696",
+      "tool_nozzle_changer_tdpb",
+      "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467",
+      "tool_pliers_needle_nose_130_mm_length_blue",
+      "tool_screw_driver_multi_driver_200_mm_quikpik",
+      "tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_mm_wera_2054_series_05118068001",
+      "tool_screwdriver_bit_60_mm_profile",
+      "tool_screwdriver_bit_quarter_inch_drive",
+      "tool_side_cutters_110_mm_length_red",
+      "tool_stapler_draper_8692",
+      "tool_timer_80_mm_diameter_30_mm_depth_black",
+      "tool_wire_strippers_120_mm_length_red",
+      "tool_wrench_m10",
+      "tool_wrench_m13",
+      "tool_wrench_m21",
+      "tool_wrench_m7",
+      "tool_wrench_m8"
+    ]
+  },
+  {
+    "avoid": "the text spans multiple lines.",
+    "dependencies": [
+      "oomp_labels.py",
+      "bip_39_wordlist.txt"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "part_id": {
+        "description": "Stable identity for the printed codes. Defaults to the title for a free-text label.",
+        "required": false,
+        "type": "string"
+      },
+      "text": {
+        "description": "Short identifier without line breaks.",
+        "type": "string"
+      }
+    },
+    "key": "label/generic",
+    "match": {
+      "default": true
+    },
+    "result": "A standalone SVG with an escaped title, BIP39 words and a six-character MD5 prefix.",
+    "sources": [
+      "helper/label/generic/working.py"
+    ],
+    "status": "Verified",
+    "title": "Simple label",
+    "use": "Create a one-line identification label.",
+    "used_by": [
+      "tool_battery_charger_dewalt_xr_4_amp_dewalt_dcb1104_gb",
+      "tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548",
+      "tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_6_amp_hour_dewalt_dcb546",
+      "tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_9_amp_hour_dewalt_dcb547",
+      "tool_battery_pack_18_volt_dewalt_xr_1_3_amp_hour_dewalt_dcb185",
+      "tool_battery_pack_18_volt_dewalt_xr_1_5_amp_hour_dewalt_dcb181",
+      "tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034",
+      "tool_battery_pack_18_volt_dewalt_xr_2_amp_hour_dewalt_dcb183",
+      "tool_battery_pack_18_volt_dewalt_xr_3_5_amp_hour_powerstack_dewalt_dcbp318",
+      "tool_battery_pack_18_volt_dewalt_xr_3_amp_hour_dewalt_dcb187",
+      "tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182",
+      "tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184",
+      "tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518",
+      "tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778",
+      "tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787",
+      "tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m",
+      "tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj"
+    ]
+  },
+  {
+    "avoid": "a verified cutting template is required.",
+    "dependencies": [
+      "tool_model.py",
+      "working_photo_tools.py",
+      "helper/three_d/primitives.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "part": {
+        "description": "Resolved OOMP record with title, ID and millimetre segments.",
+        "type": "mapping"
+      }
+    },
+    "key": "outline/tool_outline",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "box",
+          "caliper",
+          "combination_spanner",
+          "double_ended_bit",
+          "hex_key",
+          "holder_envelope",
+          "long_driver_bit",
+          "marker",
+          "olfa_can",
+          "open_spanner",
+          "photo_reference",
+          "picquic_sixpac",
+          "pritt_stick",
+          "stepped_body",
+          "tape_measure",
+          "timer_disc",
+          "wera"
+        ]
+      }
+    },
+    "result": "True-size SVG.",
+    "sources": [
+      "helper/outline/tool_outline/working.py"
+    ],
+    "status": "Verified",
+    "title": "Full size plan outline",
+    "use": "Plot the plan silhouette at 1:1 with a 2 mm margin.",
+    "used_by": [
+      "stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style",
+      "stationery_felt_tip_pen_clear_lid_bic",
+      "stationery_felt_tip_pen_large_german_style",
+      "stationery_felt_tip_pen_mala_ikea",
+      "stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie",
+      "stationery_felt_tip_pen_thick_patterned",
+      "stationery_glue_stick_medium_prit_style",
+      "tool_drill_cleaner_m3_tdpb",
+      "tool_drill_cleaner_m6_tdpb",
+      "tool_hex_key_1_5_mm",
+      "tool_hex_key_2_5_mm",
+      "tool_hex_key_2_mm",
+      "tool_hex_key_3_mm",
+      "tool_hex_key_4_mm",
+      "tool_hex_key_5_mm",
+      "tool_knife_craft_17_mm_black_exacto_style",
+      "tool_knife_utility_17_mm_blade",
+      "tool_knife_utility_blade_disposal_can_olfa_dc_3",
+      "tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30",
+      "tool_measure_tape_measure_5000_mm_length_stanley_1_30_696",
+      "tool_nozzle_changer_tdpb",
+      "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467",
+      "tool_pliers_needle_nose_130_mm_length_blue",
+      "tool_screw_driver_multi_driver_200_mm_quikpik",
+      "tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_mm_wera_2054_series_05118068001",
+      "tool_screwdriver_bit_60_mm_profile",
+      "tool_screwdriver_bit_quarter_inch_drive",
+      "tool_side_cutters_110_mm_length_red",
+      "tool_stapler_draper_8692",
+      "tool_timer_80_mm_diameter_30_mm_depth_black",
+      "tool_wire_strippers_120_mm_length_red",
+      "tool_wrench_m10",
+      "tool_wrench_m13",
+      "tool_wrench_m21",
+      "tool_wrench_m7",
+      "tool_wrench_m8"
+    ]
+  },
+  {
+    "avoid": "calibration landmarks are unavailable.",
+    "dependencies": [
+      "tool_model.py",
+      "working_photo_tools.py",
+      "helper/three_d/primitives.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": ""
+      }
+    ],
+    "inputs": {
+      "image_size": {
+        "description": "Original pixel width and height.",
+        "type": "array"
+      },
+      "part": {
+        "description": "Resolved OOMP record with title, ID and millimetre segments.",
+        "type": "mapping"
+      }
+    },
+    "key": "photo/measurement_overlay",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "photo_reference"
+        ]
+      }
+    },
+    "result": "SVG overlay and Markdown audit.",
+    "sources": [
+      "helper/photo/measurement_overlay/working.py"
+    ],
+    "status": "Verified",
+    "title": "Photo measurement audit",
+    "use": "Map a silhouette to the original image using the recorded landmarks.",
+    "used_by": [
+      "tool_knife_craft_17_mm_black_exacto_style",
+      "tool_pliers_needle_nose_130_mm_length_blue",
+      "tool_side_cutters_110_mm_length_red",
+      "tool_wire_strippers_120_mm_length_red"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "dimensions_mm": {
+        "description": "Dimensions.",
+        "type": "array",
+        "unit": "mm"
+      },
+      "material": {
+        "default": "yellow",
+        "description": "Material.",
+        "type": "string"
+      }
+    },
+    "key": "three_d/bounding_box",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "box"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/bounding_box/working.py"
+    ],
+    "status": "Verified",
+    "title": "Bounding box",
+    "use": "Build the bounding box from the supplied dimensions.",
+    "used_by": [
+      "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467",
+      "tool_stapler_draper_8692"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "beam_width_mm": {
+        "description": "Beam width.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "outside_jaw_mm": {
+        "description": "Outside jaw.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "overall_length_mm": {
+        "description": "Overall length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/caliper",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "caliper"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/caliper/working.py"
+    ],
+    "status": "Verified",
+    "title": "Caliper",
+    "use": "Build the caliper from the supplied dimensions.",
+    "used_by": [
+      "tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "depth_mm": {
+        "description": "Depth.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "diameter_mm": {
+        "description": "Diameter.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "kind": {
+        "description": "Kind.",
+        "type": "string"
+      },
+      "label_depth_mm": {
+        "description": "label depth mm",
+        "min": 0.001,
+        "required": false,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/coloured_disc",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "olfa_can",
+          "timer_disc"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/coloured_disc/working.py"
+    ],
+    "status": "Verified",
+    "title": "Disc with coloured face",
+    "use": "Build the disc with coloured face from the supplied dimensions.",
+    "used_by": [
+      "tool_knife_utility_blade_disposal_can_olfa_dc_3",
+      "tool_timer_80_mm_diameter_30_mm_depth_black"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "across_flats_mm": {
+        "description": "Across flats.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "jaw_thickness_mm": {
+        "description": "Jaw thickness.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "jaw_width_mm": {
+        "description": "Jaw width.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "length_mm": {
+        "description": "Length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "ring_thickness_mm": {
+        "description": "Ring thickness.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "ring_width_mm": {
+        "description": "Ring width.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "shank_width_mm": {
+        "description": "shank width mm",
+        "min": 0.001,
+        "required": false,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/combination_spanner",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "combination_spanner"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/combination_spanner/working.py"
+    ],
+    "status": "Verified",
+    "title": "Ring and open spanner",
+    "use": "Build the ring and open spanner from the supplied dimensions.",
+    "used_by": [
+      "tool_wrench_m10",
+      "tool_wrench_m13",
+      "tool_wrench_m21",
+      "tool_wrench_m8"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "depth_mm": {
+        "description": "Depth.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "diameter_mm": {
+        "description": "Diameter.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/disc",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "disc"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/disc/working.py"
+    ],
+    "status": "Verified",
+    "title": "Plain disc",
+    "use": "Build the plain disc from the supplied dimensions.",
+    "used_by": []
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "across_flats_mm": {
+        "description": "Across flats.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "length_mm": {
+        "description": "Length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "tip_diameter_mm": {
+        "description": "Tip diameter.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "tip_length_mm": {
+        "description": "Tip length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/double_ended_bit",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "double_ended_bit"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/double_ended_bit/working.py"
+    ],
+    "status": "Verified",
+    "title": "Double-ended bit",
+    "use": "Build the double-ended bit from the supplied dimensions.",
+    "used_by": [
+      "tool_screwdriver_bit_60_mm_profile"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "across_flats_mm": {
+        "description": "Across flats.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "long_arm_mm": {
+        "description": "Long arm.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "short_arm_mm": {
+        "description": "Short arm.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/hex_key",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "hex_key"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/hex_key/working.py"
+    ],
+    "status": "Verified",
+    "title": "L-shaped hex key",
+    "use": "Build the l-shaped hex key from the supplied dimensions.",
+    "used_by": [
+      "tool_hex_key_1_5_mm",
+      "tool_hex_key_2_5_mm",
+      "tool_hex_key_2_mm",
+      "tool_hex_key_3_mm",
+      "tool_hex_key_4_mm",
+      "tool_hex_key_5_mm"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "profile": {
+        "description": "Profile.",
+        "type": "array"
+      }
+    },
+    "key": "three_d/holder_envelope",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "holder_envelope"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/holder_envelope/working.py"
+    ],
+    "status": "Verified",
+    "title": "Holder envelope",
+    "use": "Use the source pocket as a clearance reference when the physical shape is unknown.",
+    "used_by": [
+      "stationery_felt_tip_pen_clear_lid_bic",
+      "stationery_felt_tip_pen_large_german_style",
+      "stationery_felt_tip_pen_mala_ikea",
+      "stationery_felt_tip_pen_thick_patterned",
+      "tool_drill_cleaner_m3_tdpb",
+      "tool_drill_cleaner_m6_tdpb",
+      "tool_knife_utility_17_mm_blade",
+      "tool_nozzle_changer_tdpb"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "across_flats_mm": {
+        "description": "Across flats.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "length_mm": {
+        "description": "Length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "tip_diameter_mm": {
+        "description": "Tip diameter.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "tip_length_mm": {
+        "description": "Tip length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/long_driver_bit",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "long_driver_bit"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/long_driver_bit/working.py"
+    ],
+    "status": "Verified",
+    "title": "Long driver bit",
+    "use": "Build the long driver bit from the supplied dimensions.",
+    "used_by": [
+      "tool_screwdriver_bit_quarter_inch_drive"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "diameter_mm": {
+        "description": "Diameter.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "length_mm": {
+        "description": "Length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/marker",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "marker"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/marker/working.py"
+    ],
+    "status": "Verified",
+    "title": "Marker pen",
+    "use": "Build the marker pen from the supplied dimensions.",
+    "used_by": [
+      "stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style",
+      "stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "across_flats_mm": {
+        "description": "Across flats.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "head_width_mm": {
+        "description": "Head width.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "length_mm": {
+        "description": "Length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "shank_width_mm": {
+        "description": "Shank width.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "thickness_mm": {
+        "description": "Thickness.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/open_spanner",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "open_spanner"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/open_spanner/working.py"
+    ],
+    "status": "Verified",
+    "title": "Open spanner",
+    "use": "Build the open spanner from the supplied dimensions.",
+    "used_by": [
+      "tool_wrench_m7"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "axis_px": {
+        "description": "Axis px.",
+        "type": "array"
+      },
+      "reference_length_mm": {
+        "description": "Reference length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "scale_path_px": {
+        "description": "Scale path px.",
+        "type": "array"
+      },
+      "traces": {
+        "description": "Traces.",
+        "type": "array"
+      }
+    },
+    "key": "three_d/photo_reference",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "photo_reference"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/photo_reference/working.py"
+    ],
+    "status": "Verified",
+    "title": "Calibrated photo traces",
+    "use": "Convert editable image landmarks into material-labelled solids using the reference length.",
+    "used_by": [
+      "tool_knife_craft_17_mm_black_exacto_style",
+      "tool_pliers_needle_nose_130_mm_length_blue",
+      "tool_side_cutters_110_mm_length_red",
+      "tool_wire_strippers_120_mm_length_red"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "bit_across_flats_mm": {
+        "description": "Bit across flats.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "bolster_across_flats_mm": {
+        "description": "Bolster across flats.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "bolster_length_mm": {
+        "description": "Bolster length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "exposed_bit_length_mm": {
+        "description": "Exposed bit length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "handle_diameter_mm": {
+        "description": "Handle diameter.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "overall_length_mm": {
+        "description": "Overall length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "shank_diameter_mm": {
+        "description": "Shank diameter.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "shank_length_mm": {
+        "description": "Shank length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/picquic_sixpac",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "picquic_sixpac"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/picquic_sixpac/working.py"
+    ],
+    "status": "Verified",
+    "title": "Picquic multi-driver",
+    "use": "Build the picquic multi-driver from the supplied dimensions.",
+    "used_by": [
+      "tool_screw_driver_multi_driver_200_mm_quikpik"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "base_length_mm": {
+        "description": "Base length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "cap_length_mm": {
+        "description": "Cap length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "diameter_mm": {
+        "description": "Diameter.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "length_mm": {
+        "description": "Length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/pritt_stick",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "pritt_stick"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/pritt_stick/working.py"
+    ],
+    "status": "Verified",
+    "title": "Glue stick",
+    "use": "Build the glue stick from the supplied dimensions.",
+    "used_by": [
+      "stationery_glue_stick_medium_prit_style"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "across_flats_mm": {
+        "description": "Across flats.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "handle_diameter_mm": {
+        "description": "Handle diameter.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "handle_length_mm": {
+        "description": "Handle length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "shaft_diameter_mm": {
+        "description": "Shaft diameter.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "shaft_length_mm": {
+        "description": "Shaft length.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "tip_length_mm": {
+        "description": "tip length mm",
+        "min": 0.001,
+        "required": false,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/screwdriver",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "wera"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/screwdriver/working.py"
+    ],
+    "status": "Verified",
+    "title": "Precision hex screwdriver",
+    "use": "Build the precision hex screwdriver from the supplied dimensions.",
+    "used_by": [
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001",
+      "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_mm_wera_2054_series_05118068001"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "diameters_mm": {
+        "description": "Diameters.",
+        "type": "array",
+        "unit": "mm"
+      },
+      "end_diameters_mm": {
+        "description": "Optional taper at the end of each section.",
+        "required": false,
+        "type": "array",
+        "unit": "mm"
+      },
+      "lengths_mm": {
+        "description": "Lengths.",
+        "type": "array",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/stepped_body",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "stepped_body"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/stepped_body/working.py"
+    ],
+    "status": "Verified",
+    "title": "Stepped cylindrical body",
+    "use": "Build the stepped cylindrical body from the supplied dimensions.",
+    "used_by": [
+      "tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic"
+    ]
+  },
+  {
+    "avoid": "the supplied dimensions or assumed clearances have not been checked for the intended use.",
+    "dependencies": [
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "corner_mm": {
+        "description": "Corner.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "depth_mm": {
+        "description": "Depth.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "face_depth_mm": {
+        "description": "Face depth.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "height_mm": {
+        "description": "Height.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      },
+      "width_mm": {
+        "description": "Width.",
+        "min": 0.001,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/tape_measure",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "tape_measure"
+        ]
+      }
+    },
+    "result": "Millimetre segments for SCAD, mesh export and projection.",
+    "sources": [
+      "helper/three_d/tape_measure/working.py"
+    ],
+    "status": "Verified",
+    "title": "Tape measure",
+    "use": "Build the tape measure from the supplied dimensions.",
+    "used_by": [
+      "tool_measure_tape_measure_5000_mm_length_stanley_1_30_696"
+    ]
+  }
+]

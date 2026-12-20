@@ -1,0 +1,52 @@
+key: tool_measure_tape_measure_5000_mm_length_stanley_1_30_696
+taxonomy_1: tool
+taxonomy_2: measure
+taxonomy_3: tape_measure
+taxonomy_5: 5000_mm_length
+taxonomy_14: stanley
+taxonomy_15: '1_30_696'
+title: Stanley 1-30-696 tape measure, 5 m
+model_kind: tape_measure
+parameters:
+  width_mm: 69
+  height_mm: 72
+  depth_mm: 40
+  corner_mm: 12
+  face_depth_mm: 0.6
+model_note: Retracted Stanley Tylon 1-30-696, modelled with a 69 × 72 × 40 mm case from a distributor listing.
+  The outline and coloured face follow the manufacturer photograph. The lock, hook and belt clip are simplified
+  or omitted; dimensions and physical fit require confirmation on the actual tool.
+sources:
+  - title: Stanley Tylon 1-30-696
+    url: https://www.stanleytools.co.uk/en-gb/product/1-30-696/tylon-16-ft5m-19mm-wide-tape-measure-12-pk
+    file: stanley_1-30-696.jpg
+    supports: Product identity, 5 m tape, 19 mm blade and case photograph.
+  - title: Arcmaster Tylon 1-30-696 dimensions
+    url: https://arcmaster.uk.com/product/stanley-tylon-pocket-tape-measure-5m-16ft/
+    supports: Distributor lists 69 mm width, 72 mm height and 40 mm depth.
+  - title: L&S 1-30-696 size
+    url: https://www.lsengineers.co.uk/pocket-tape-5m-16ft-width-19mm-loose-by-stanley-1-30-696.html
+    supports: Independent distributor lists approximately 70 × 41 × 71 mm.
+legacy_id: tool_measure_tape_measure_5000_mm_length_stanley_1_30_696
+holder_required: true
+print_title: Stanley tape measure, 5 m
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/tape_measure
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Measure
+  primary: Stanley tape measure
+  details:
+  - 5 m
+  - 1-30-696

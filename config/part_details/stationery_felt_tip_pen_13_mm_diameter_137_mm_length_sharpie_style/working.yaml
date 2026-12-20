@@ -1,0 +1,37 @@
+key: sharpie_style_13mm
+taxonomy_1: stationery
+taxonomy_2: felt_tip_pen
+taxonomy_5: 13_mm_diameter_137_mm_length
+taxonomy_7: sharpie_style
+title: Sharpie-style felt-tip pen, 13 × 137 mm
+model_kind: marker
+parameters:
+  diameter_mm: 13
+  length_mm: 137
+model_note: Nominal capped body from the vertical holder's tool identity. The 14 mm pocket includes clearance.
+  Cap and barrel split are illustrative.
+holder_required: true
+sources:
+  - supports: Original vertical holder tool selection and pocket dimensions.
+    title: OOBB vertical holder recipe
+    url: https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical/blob/93a962a09e0c275c3cfa62187182ac3203bde1b2/scad.py
+print_title: Sharpie-style pen, 13 × 137 mm
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/marker
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: STATIONERY
+  package: Felt Tip Pen
+  primary: Sharpie-style pen
+  details:
+  - 13 × 137 mm

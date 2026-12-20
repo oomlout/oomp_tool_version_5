@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<title>Quikpik multi-driver, 200 mm - 074A81 - also favorite knife unknown</title>
+<rect width="297" height="210" fill="white"/>
+<path class="detail" d="M205 6L205 170" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M6 105L291 105" fill="none" stroke="#000" stroke-width="0.23"/>
+<text x="12" y="15" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.45" font-weight="700" transform="rotate(0 12 15)">01   PLAN</text>
+<text x="12" y="114" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.45" font-weight="700" transform="rotate(0 12 114)">02   SIDE</text>
+<text x="211" y="15" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.45" font-weight="700" transform="rotate(0 211 15)">03   END</text>
+<text x="211" y="114" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.45" font-weight="700" transform="rotate(0 211 114)">PRINT CHECK</text>
+<path class="detail" d="M76.500,50.167 L48.000,50.167 L48.000,53.833 L76.500,53.833 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="detail" d="M91.500,49.500 L76.500,49.500 L76.500,54.500 L91.500,54.500 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="detail" d="M100.000,48.792 L91.500,48.792 L91.500,55.208 L100.000,55.208 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="detail" d="M148.000,44.000 L100.000,44.000 L100.000,60.000 L148.000,60.000 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="extension" d="M48 61.8L48 73.6" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="extension" d="M148 61.8L148 73.6" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="dimension" d="M48 72L148 72" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="arrow" d="M48 72l2.65 0.424l-0 -0.848Z" fill="#000" stroke="#000" stroke-width="0.08"/>
+<path class="arrow" d="M148 72l-2.65 -0.424l-0 0.848Z" fill="#000" stroke="#000" stroke-width="0.08"/>
+<text x="98" y="70.45" text-anchor="middle" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.85" font-weight="400" transform="rotate(0 98 70.45)">200</text>
+<path class="extension" d="M149.8 44L161.6 44" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="extension" d="M149.8 60L161.6 60" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="dimension" d="M160 44L160 60" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="arrow" d="M160 44l-0.424 2.65l0.848 0Z" fill="#000" stroke="#000" stroke-width="0.08"/>
+<path class="arrow" d="M160 60l0.424 -2.65l-0.848 0Z" fill="#000" stroke="#000" stroke-width="0.08"/>
+<text x="158.45" y="52" text-anchor="middle" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.85" font-weight="400" transform="rotate(-90 158.45 52)">32</text>
+<path class="detail" d="M76.500,138.413 L48.000,138.413 L48.000,141.587 L76.500,141.587 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="detail" d="M91.500,137.500 L76.500,137.500 L76.500,142.500 L91.500,142.500 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="detail" d="M100.000,137.222 L91.500,137.222 L91.500,142.778 L100.000,142.778 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="detail" d="M148.000,132.000 L100.000,132.000 L100.000,148.000 L148.000,148.000 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="extension" d="M149.8 132L161.6 132" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="extension" d="M149.8 148L161.6 148" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="dimension" d="M160 132L160 148" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="arrow" d="M160 132l-0.424 2.65l0.848 0Z" fill="#000" stroke="#000" stroke-width="0.08"/>
+<path class="arrow" d="M160 148l0.424 -2.65l-0.848 0Z" fill="#000" stroke="#000" stroke-width="0.08"/>
+<text x="158.45" y="140" text-anchor="middle" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.85" font-weight="400" transform="rotate(-90 158.45 140)">32</text>
+<path class="detail" d="M249.833,52.000 L248.917,50.413 L247.083,50.413 L246.167,52.000 L247.083,53.587 L248.917,53.587 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="detail" d="M248.245,54.488 L248.488,54.452 L248.726,54.392 L248.957,54.310 L249.178,54.205 L249.389,54.079 L249.586,53.933 L249.768,53.768 L249.933,53.586 L250.079,53.389 L250.205,53.178 L250.310,52.957 L250.392,52.726 L250.452,52.488 L250.488,52.245 L250.500,52.000 L250.488,51.755 L250.452,51.512 L250.392,51.274 L250.310,51.043 L250.205,50.822 L250.079,50.611 L249.933,50.414 L249.768,50.232 L249.586,50.067 L249.389,49.921 L249.178,49.795 L248.957,49.690 L248.726,49.608 L248.488,49.548 L248.245,49.512 L248.000,49.500 L247.755,49.512 L247.512,49.548 L247.274,49.608 L247.043,49.690 L246.822,49.795 L246.611,49.921 L246.414,50.067 L246.232,50.232 L246.067,50.414 L245.921,50.611 L245.795,50.822 L245.690,51.043 L245.608,51.274 L245.548,51.512 L245.512,51.755 L245.500,52.000 L245.512,52.245 L245.548,52.488 L245.608,52.726 L245.690,52.957 L245.795,53.178 L245.921,53.389 L246.067,53.586 L246.232,53.768 L246.414,53.933 L246.611,54.079 L246.822,54.205 L247.043,54.310 L247.274,54.392 L247.512,54.452 L247.755,54.488 L248.000,54.500 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="detail" d="M251.208,52.000 L249.604,49.222 L246.396,49.222 L244.792,52.000 L246.396,54.778 L249.604,54.778 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="detail" d="M248.784,59.961 L249.561,59.846 L250.322,59.656 L251.061,59.391 L251.771,59.055 L252.445,58.652 L253.075,58.184 L253.657,57.657 L254.184,57.075 L254.652,56.445 L255.055,55.771 L255.391,55.061 L255.656,54.322 L255.846,53.561 L255.961,52.784 L256.000,52.000 L255.961,51.216 L255.846,50.439 L255.656,49.678 L255.391,48.939 L255.055,48.229 L254.652,47.555 L254.184,46.925 L253.657,46.343 L253.075,45.816 L252.445,45.348 L251.771,44.945 L251.061,44.609 L250.322,44.344 L249.561,44.154 L248.784,44.039 L248.000,44.000 L247.216,44.039 L246.439,44.154 L245.678,44.344 L244.939,44.609 L244.229,44.945 L243.555,45.348 L242.925,45.816 L242.343,46.343 L241.816,46.925 L241.348,47.555 L240.945,48.229 L240.609,48.939 L240.344,49.678 L240.154,50.439 L240.039,51.216 L240.000,52.000 L240.039,52.784 L240.154,53.561 L240.344,54.322 L240.609,55.061 L240.945,55.771 L241.348,56.445 L241.816,57.075 L242.343,57.657 L242.925,58.184 L243.555,58.652 L244.229,59.055 L244.939,59.391 L245.678,59.656 L246.439,59.846 L247.216,59.961 L248.000,60.000 Z" fill="none" stroke="#000" stroke-width="0.35"/>
+<text x="211" y="125" text-anchor="start" fill="#000" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="3.6" font-weight="400" transform="rotate(0 211 125)">Landscape A4 at 100% size</text>
+<path class="detail" d="M223 143L273 143" fill="none" stroke="#000" stroke-width="0.35"/>
+<path class="detail" d="M223 143L223 138" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M224 143L224 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M225 143L225 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M226 143L226 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M227 143L227 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M228 143L228 140" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M229 143L229 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M230 143L230 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M231 143L231 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M232 143L232 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M233 143L233 138" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M234 143L234 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M235 143L235 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M236 143L236 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M237 143L237 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M238 143L238 140" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M239 143L239 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M240 143L240 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M241 143L241 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M242 143L242 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M243 143L243 138" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M244 143L244 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M245 143L245 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M246 143L246 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M247 143L247 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M248 143L248 140" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M249 143L249 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M250 143L250 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M251 143L251 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M252 143L252 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M253 143L253 138" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M254 143L254 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M255 143L255 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M256 143L256 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M257 143L257 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M258 143L258 140" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M259 143L259 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M260 143L260 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M261 143L261 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M262 143L262 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M263 143L263 138" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M264 143L264 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M265 143L265 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M266 143L266 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M267 143L267 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M268 143L268 140" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M269 143L269 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M270 143L270 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M271 143L271 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M272 143L272 141.5" fill="none" stroke="#000" stroke-width="0.23"/>
+<path class="detail" d="M273 143L273 138" fill="none" stroke="#000" stroke-width="0.23"/>
+<text x="248" y="152" text-anchor="middle" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.6" font-weight="400" transform="rotate(0 248 152)">50 mm ON PAPER</text>
+<path class="frame" d="M6 170L291 170" fill="none" stroke="#000" stroke-width="0.388056"/>
+<path class="frame" d="M117 170L117 204" fill="none" stroke="#000" stroke-width="0.388056"/>
+<path class="frame" d="M228 170L228 204" fill="none" stroke="#000" stroke-width="0.388056"/>
+<path class="frame" d="M117 190L291 190" fill="none" stroke="#000" stroke-width="0.388056"/>
+<path class="frame" d="M193 190L193 204" fill="none" stroke="#000" stroke-width="0.388056"/>
+<path class="frame" d="M258 170L258 204" fill="none" stroke="#000" stroke-width="0.388056"/>
+<text x="10" y="176.5" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.45" font-weight="700" transform="rotate(0 10 176.5)">DRAWING NOTES</text>
+<text x="10" y="182.7" text-anchor="start" fill="#000" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="3.05" font-weight="400" transform="rotate(0 10 182.7)">Dimensions refer to the model envelope.</text>
+<text x="10" y="188.1" text-anchor="start" fill="#000" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="3.05" font-weight="400" transform="rotate(0 10 188.1)">All views use the same scale.</text>
+<text x="10" y="193.5" text-anchor="start" fill="#000" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="3.05" font-weight="400" transform="rotate(0 10 193.5)">Confirm physical fit before making a holder.</text>
+<text x="121" y="175.6" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.2" font-weight="700" transform="rotate(0 121 175.6)">OOMP   /   WORKSHOP TOOLS</text>
+<path transform="translate(208 175.5) scale(0.9)" fill="#000" fill-rule="evenodd" d="M12.5 2.49845c1.38,0 2.5,1.11998 2.5,2.49998 0,1.38 -1.12,2.5 -2.5,2.5 -1.38,0 -2.5,-1.12 -2.5,-2.5 0,-1.38 1.12,-2.49998 2.5,-2.49998zm-7.5 0c1.38,0 2.5,1.11998 2.5,2.49998 0,1.38 -1.12,2.5 -2.5,2.5 -1.38,0 -2.5,-1.12 -2.5,-2.5 0,-1.38 1.12,-2.49998 2.5,-2.49998zm-2.5 -2.49845c-1.38,0 -2.5,1.12 -2.5,2.5l0 5c0,1.38 1.12,2.5 2.5,2.5l12.5 0c1.38,0 2.5,-1.12 2.5,-2.5l0 -5c0,-1.38 -1.12,-2.5 -2.5,-2.5l-12.5 0z"/>
+<text x="121" y="182.4" textLength="82" lengthAdjust="spacingAndGlyphs" text-anchor="start" fill="#000" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="5.75" font-weight="600" transform="rotate(0 121 182.4)">Quikpik multi-driver, 200 mm</text>
+<text x="121" y="187.7" text-anchor="start" fill="#000" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="3.25" font-weight="400" transform="rotate(0 121 187.7)">External tool reference     32.00 × 200.00 × 32.00 mm</text>
+<text x="121" y="195" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="2.85" font-weight="400" transform="rotate(0 121 195)">BIP39</text>
+<text x="121" y="201" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.55" font-weight="700" transform="rotate(0 121 201)">also favorite knife unknown</text>
+<text x="197" y="195" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="2.85" font-weight="400" transform="rotate(0 197 195)">MD5-6</text>
+<text x="197" y="201" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="4.55" font-weight="700" transform="rotate(0 197 201)">074A81</text>
+<text x="232" y="176" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="2.85" font-weight="400" transform="rotate(0 232 176)">SCALE</text>
+<text x="232" y="184" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="4.35" font-weight="700" transform="rotate(0 232 184)">1:2</text>
+<text x="262" y="176" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="2.85" font-weight="400" transform="rotate(0 262 176)">UNITS</text>
+<text x="262" y="184" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="4.35" font-weight="700" transform="rotate(0 262 184)">mm</text>
+<text x="232" y="195" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="2.85" font-weight="400" transform="rotate(0 232 195)">FORMAT</text>
+<text x="232" y="201" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.8" font-weight="700" transform="rotate(0 232 201)">A4</text>
+<text x="262" y="195" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="2.85" font-weight="400" transform="rotate(0 262 195)">SHEET</text>
+<text x="262" y="201" text-anchor="start" fill="#000" font-family="Consolas, Courier New, monospace" font-size="3.8" font-weight="700" transform="rotate(0 262 201)">1 OF 1</text>
+<rect x="6" y="6" width="285" height="198" rx="3" stroke="black" stroke-width="1.05833" fill="none"/>
+</svg>

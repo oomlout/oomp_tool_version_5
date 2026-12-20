@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # TDPB nozzle changer
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [nozzle changer](../../navigation_oomp/tool/nozzle_changer/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_nozzle_changer_tdpb/working.yaml) / [tool](../../navigation_oomp/tool/) / [nozzle changer](../../navigation_oomp/tool/nozzle_changer/)
 
 `tool_nozzle_changer_tdpb`
 
@@ -23,7 +23,7 @@
 
 ## Drawings and views
 
-[Dimension drawing](working.svg)
+[Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg)
 
 ![Orthographic drawing of TDPB nozzle changer](working.svg)
 

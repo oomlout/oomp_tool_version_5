@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Medium Prit glue stick
 
-[Tool catalogue](../../README.md) / [stationery](../../navigation_oomp/stationery/) / [glue stick](../../navigation_oomp/stationery/glue_stick/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/stationery_glue_stick_medium_prit_style/working.yaml) / [stationery](../../navigation_oomp/stationery/) / [glue stick](../../navigation_oomp/stationery/glue_stick/)
 
 `stationery_glue_stick_medium_prit_style`
 
@@ -26,7 +26,7 @@
 
 ## Drawings and views
 
-[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Medium Prit glue stick](working.svg)
 

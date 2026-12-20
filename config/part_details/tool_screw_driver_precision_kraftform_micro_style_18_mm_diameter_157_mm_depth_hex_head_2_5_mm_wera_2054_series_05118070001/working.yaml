@@ -1,0 +1,48 @@
+key: tool_screwdriver_hex_m2d5_wera_60_mm
+taxonomy_1: tool
+taxonomy_2: screw_driver
+taxonomy_3: precision
+taxonomy_4: kraftform_micro_style
+taxonomy_5: 18_mm_diameter_157_mm_depth
+taxonomy_7: hex_head_2_5_mm
+taxonomy_14: wera
+taxonomy_15: 2054_series_05118070001
+title: Tall precision hex screwdriver, 2.5 × 60 mm
+legacy_id: tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001
+model_kind: wera
+parameters:
+  shaft_diameter_mm: 4
+  shaft_length_mm: 60
+  handle_length_mm: 97
+  handle_diameter_mm: 18
+  across_flats_mm: 2.5
+model_note: Wera specifies the shaft diameter, shaft length and handle length. The archived OOMP record supplies
+  the 18 mm handle envelope. Grip taper, cap and tip transition are illustrative.
+sources:
+  - title: Wera 2054 Micro datasheet
+    url: https://hybris-media.wera.de/download/pdfgenerator-datasheets/en/05118070001.pdf
+    supports: Article number, hex size, blade diameter and lengths.
+    file: wera_05118070001.pdf
+    image: wera_05118070001.jpg
+holder_required: true
+print_title: Wera hex driver, 2.5 × 60 mm
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/screwdriver
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Screw Driver
+  primary: Wera hex driver
+  details:
+  - 2.5 × 60 mm
+  - Tall precision screwdriver

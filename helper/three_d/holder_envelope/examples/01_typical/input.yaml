@@ -1,0 +1,12 @@
+profile:
+- h: 100
+  pos:
+  - 0
+  - 0
+  - 0
+  r: 6
+  rot:
+  - -90
+  - 0
+  - 0
+  shape: cylinder

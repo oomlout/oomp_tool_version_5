@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Mitutoyo 500-196-30 digital caliper, 150 mm
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [measure](../../navigation_oomp/tool/measure/) / [caliper](../../navigation_oomp/tool/measure/caliper/) / [digital](../../navigation_oomp/tool/measure/caliper/digital/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30/working.yaml) / [tool](../../navigation_oomp/tool/) / [measure](../../navigation_oomp/tool/measure/) / [caliper](../../navigation_oomp/tool/measure/caliper/) / [digital](../../navigation_oomp/tool/measure/caliper/digital/)
 
 `tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30`
 
@@ -27,7 +27,7 @@
 
 ## Drawings and views
 
-[Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Mitutoyo 500-196-30 digital caliper, 150 mm](working.svg)
 

@@ -1,4 +1,16 @@
+clearance_style: holder_profile
 distributors: []
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: false
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/marker
 holder_profile:
 - h: 137
   pos:
@@ -11,6 +23,7 @@ holder_profile:
   - 0
   - 0
   shape: cylinder
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_marker_sharpie_style_13mm_1_place_3x1x17
   layout: 1_place
@@ -37,6 +50,13 @@ holders:
   quantity: 5
   source_id: oobb_part_tool_holder_vertical_8_width_5_height_17_mm_depth_stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style_tool_5_multiple_extra
 key: sharpie_style_13mm
+label_details:
+  details:
+  - 13 × 137 mm
+  heading: STATIONERY
+  package: Felt Tip Pen
+  primary: Sharpie-style pen
+  size: 3x2
 model_kind: marker
 model_note: Nominal capped body from the vertical holder's tool identity. The 14 mm
   pocket includes clearance. Cap and barrel split are illustrative.
@@ -107,6 +127,7 @@ oomp_id: stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style
 parameters:
   diameter_mm: 13
   length_mm: 137
+print_title: Sharpie-style pen, 13 × 137 mm
 sources:
 - supports: Original vertical holder tool selection and pocket dimensions.
   title: OOBB vertical holder recipe
@@ -134,4 +155,5 @@ id: stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style
 directory: parts/stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style
 md5: 425d1a14bdb46fb2708d122a26621601
 md5_6: 425d1a
-md5_6_alpha: 2l7ve
+md5_6_alpha: 2l7vel
+md5_6_alpha_legacy: 2l7ve

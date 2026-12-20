@@ -1,0 +1,30 @@
+title: Caliper
+use: Build the caliper from the supplied dimensions.
+avoid: the supplied dimensions or assumed clearances have not been checked for the intended use.
+result: Millimetre segments for SCAD, mesh export and projection.
+inputs:
+  overall_length_mm:
+    type: number
+    description: Overall length.
+    unit: mm
+    min: 0.001
+  beam_width_mm:
+    type: number
+    description: Beam width.
+    unit: mm
+    min: 0.001
+  outside_jaw_mm:
+    type: number
+    description: Outside jaw.
+    unit: mm
+    min: 0.001
+match:
+  fields:
+    model_kind:
+    - caliper
+dependencies:
+- helper/three_d/primitives.py
+- helper/three_d/preview.py
+- helper/dimension/projection.py
+- working_photo_tools.py
+- tool_model.py

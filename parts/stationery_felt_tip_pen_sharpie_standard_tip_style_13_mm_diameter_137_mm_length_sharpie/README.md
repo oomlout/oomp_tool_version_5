@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Sharpie standard-tip marker, 13 × 137 mm
 
-[Tool catalogue](../../README.md) / [stationery](../../navigation_oomp/stationery/) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/) / [sharpie standard tip style](../../navigation_oomp/stationery/felt_tip_pen/sharpie_standard_tip_style/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie/working.yaml) / [stationery](../../navigation_oomp/stationery/) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/) / [sharpie standard tip style](../../navigation_oomp/stationery/felt_tip_pen/sharpie_standard_tip_style/)
 
 `stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie`
 
@@ -25,7 +25,7 @@
 
 ## Drawings and views
 
-[Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Sharpie standard-tip marker, 13 × 137 mm](working.svg)
 

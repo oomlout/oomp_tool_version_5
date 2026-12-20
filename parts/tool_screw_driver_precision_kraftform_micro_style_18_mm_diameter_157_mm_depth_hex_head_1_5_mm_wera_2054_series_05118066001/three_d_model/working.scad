@@ -1,4 +1,4 @@
-// Wera 2054 Micro hex screwdriver, 1.5 × 60 mm
+// Tall precision hex screwdriver, 1.5 × 60 mm
 // Wera specifies the shaft diameter, shaft length and handle length. The archived OOMP record supplies the 18 mm handle envelope. Grip taper, cap and tip transition are illustrative.
 // Units: mm
 $fn = 64;

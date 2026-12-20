@@ -1,0 +1,18 @@
+title: Holder envelope
+use: Use the source pocket as a clearance reference when the physical shape is unknown.
+avoid: the supplied dimensions or assumed clearances have not been checked for the intended use.
+result: Millimetre segments for SCAD, mesh export and projection.
+inputs:
+  profile:
+    type: array
+    description: Profile.
+match:
+  fields:
+    model_kind:
+    - holder_envelope
+dependencies:
+- helper/three_d/primitives.py
+- helper/three_d/preview.py
+- helper/dimension/projection.py
+- working_photo_tools.py
+- tool_model.py

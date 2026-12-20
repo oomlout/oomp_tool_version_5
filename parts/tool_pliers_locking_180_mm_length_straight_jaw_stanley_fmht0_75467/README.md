@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [pliers](../../navigation_oomp/tool/pliers/) / [locking](../../navigation_oomp/tool/pliers/locking/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/working.yaml) / [tool](../../navigation_oomp/tool/) / [pliers](../../navigation_oomp/tool/pliers/) / [locking](../../navigation_oomp/tool/pliers/locking/)
 
 `tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467`
 
@@ -29,7 +29,7 @@
 
 ## Drawings and views
 
-[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](working.svg)
 

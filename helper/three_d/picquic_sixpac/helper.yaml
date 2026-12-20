@@ -1,0 +1,55 @@
+title: Picquic multi-driver
+use: Build the picquic multi-driver from the supplied dimensions.
+avoid: the supplied dimensions or assumed clearances have not been checked for the intended use.
+result: Millimetre segments for SCAD, mesh export and projection.
+inputs:
+  overall_length_mm:
+    type: number
+    description: Overall length.
+    unit: mm
+    min: 0.001
+  handle_diameter_mm:
+    type: number
+    description: Handle diameter.
+    unit: mm
+    min: 0.001
+  exposed_bit_length_mm:
+    type: number
+    description: Exposed bit length.
+    unit: mm
+    min: 0.001
+  bit_across_flats_mm:
+    type: number
+    description: Bit across flats.
+    unit: mm
+    min: 0.001
+  shank_diameter_mm:
+    type: number
+    description: Shank diameter.
+    unit: mm
+    min: 0.001
+  shank_length_mm:
+    type: number
+    description: Shank length.
+    unit: mm
+    min: 0.001
+  bolster_across_flats_mm:
+    type: number
+    description: Bolster across flats.
+    unit: mm
+    min: 0.001
+  bolster_length_mm:
+    type: number
+    description: Bolster length.
+    unit: mm
+    min: 0.001
+match:
+  fields:
+    model_kind:
+    - picquic_sixpac
+dependencies:
+- helper/three_d/primitives.py
+- helper/three_d/preview.py
+- helper/dimension/projection.py
+- working_photo_tools.py
+- tool_model.py

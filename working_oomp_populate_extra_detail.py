@@ -1,12 +1,5 @@
-"""Optional project-specific additions, applied after resolving tool identities."""
+"""Optional derived fields only. Keep tool facts in config/part_details."""
 
 
 def main(**kwargs):
-    extras = kwargs.get("extras", [])
-    for part in extras:
-        if part["key"] == "quarter_inch":
-            part["note"] = (
-                "The drive size is 6.35 mm. The holder uses a round 8 × 100 mm "
-                "clearance profile for bits with unspecified length and head."
-            )
-
+    """Optional hook after holder and model resolution."""

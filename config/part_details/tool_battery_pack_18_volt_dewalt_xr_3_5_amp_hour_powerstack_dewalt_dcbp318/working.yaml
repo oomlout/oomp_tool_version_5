@@ -1,0 +1,24 @@
+key: dewalt_dcbp318
+taxonomy_1: tool
+taxonomy_2: battery
+taxonomy_3: pack
+taxonomy_4: 18_volt_dewalt_xr
+taxonomy_5: 3_5_amp_hour
+taxonomy_7: powerstack
+taxonomy_14: dewalt
+taxonomy_15: dcbp318
+title: DeWalt DCBP318 XR POWERSTACK battery, 3.5 Ah at 18 V
+model_label: DCBP318
+source_model: DCBP318-XJ
+battery_platforms:
+  - 18_volt_dewalt_xr
+specifications:
+  chemistry: lithium_ion
+  capacity_18v_ah: 3.5
+sources:
+  - title: DeWalt UK DCBP318-XJ
+    url: https://www.dewalt.co.uk/en-gb/product/dcbp318-xj/18v-xr-powerstack-35ah-battery
+    supports: Product range and retail code.
+holder_required: false
+model_kind: catalogue
+model_note: Overall dimensions and holder fit have yet to be measured.

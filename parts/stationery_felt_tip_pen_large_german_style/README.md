@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Large German marker
 
-[Tool catalogue](../../README.md) / [stationery](../../navigation_oomp/stationery/) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/stationery_felt_tip_pen_large_german_style/working.yaml) / [stationery](../../navigation_oomp/stationery/) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/)
 
 `stationery_felt_tip_pen_large_german_style`
 
@@ -24,7 +24,7 @@
 
 ## Drawings and views
 
-[Dimension drawing](working.svg)
+[Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg)
 
 ![Orthographic drawing of Large German marker](working.svg)
 

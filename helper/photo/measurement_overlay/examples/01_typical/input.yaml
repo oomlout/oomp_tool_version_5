@@ -1,0 +1,36 @@
+part:
+  oomp_id: example_tool
+  title: Reference block
+  oobb_details:
+    segments:
+    - shape: cube
+      size:
+      - 45
+      - 120
+      - 20
+      pos:
+      - 0
+      - 0
+      - 0
+      rot:
+      - 0
+      - 0
+      - 0
+  parameters:
+    photo: example.jpg
+    recipe: knife
+    trace_divisor: 8
+    axis_px:
+    - 0
+    - 1
+    scale_path_px:
+    - - 10
+      - 10
+    - - 10
+      - 130
+    reference_length_mm: 120
+    features: []
+    checks: Check length.
+image_size:
+- 1800
+- 2400

@@ -26,6 +26,7 @@ def run(**kwargs):
     kwargs_2 = copy.deepcopy(kwargs)
     #pop run and generate variables from kwargs
     pop_values = ["run_oomp_populate", "run_oomp", "run_scad", "run_action", "generate_stl", "run_svg", "run_solidcraft", "solidcraft_context"]
+    pop_values.append("run_contact_sheets")
     for key in pop_values:
         kwargs_2.pop(key, None)
 
@@ -48,6 +49,9 @@ def run(**kwargs):
             kwargs2["typ"] = "all"
         import working_scad
         working_scad.main(**kwargs2)
+        if kwargs2["generate_stl"]:
+            import working_printed_pieces
+            working_printed_pieces.main(**kwargs_2)
 
     #add run_svg
     if kwargs.get("run_svg", False):        

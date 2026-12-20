@@ -5,11 +5,18 @@ import subprocess
 import sys
 
 
+def renderable(**kwargs):
+    part = kwargs["part"]
+    details = part["oobb_details"]
+    sections = details["segments"]
+    coloured = bool(sections) and all("material" in section for section in sections)
+    return details["run_scad"] and coloured and part.get("run_blender", True)
+
+
 def main(**kwargs):
     from tool_catalogue import records
     blender = kwargs.get("blender", "blender")
-    folders = [folder / "three_d_model" for folder, part in records(**kwargs)
-               if part["model_kind"] in ("box", "photo_reference", "combination_spanner", "double_ended_bit", "long_driver_bit", "olfa_can", "timer_disc", "tape_measure", "open_spanner", "pritt_stick", "picquic_sixpac")]
+    folders = [folder / "three_d_model" for folder, part in records(**kwargs) if renderable(part=part)]
     if folders:
         binary = shutil.which(blender)
         if not binary:

@@ -1,0 +1,35 @@
+title: Glue stick
+use: Build the glue stick from the supplied dimensions.
+avoid: the supplied dimensions or assumed clearances have not been checked for the intended use.
+result: Millimetre segments for SCAD, mesh export and projection.
+inputs:
+  diameter_mm:
+    type: number
+    description: Diameter.
+    unit: mm
+    min: 0.001
+  length_mm:
+    type: number
+    description: Length.
+    unit: mm
+    min: 0.001
+  base_length_mm:
+    type: number
+    description: Base length.
+    unit: mm
+    min: 0.001
+  cap_length_mm:
+    type: number
+    description: Cap length.
+    unit: mm
+    min: 0.001
+match:
+  fields:
+    model_kind:
+    - pritt_stick
+dependencies:
+- helper/three_d/primitives.py
+- helper/three_d/preview.py
+- helper/dimension/projection.py
+- working_photo_tools.py
+- tool_model.py

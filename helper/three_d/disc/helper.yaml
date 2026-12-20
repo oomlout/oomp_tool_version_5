@@ -1,0 +1,25 @@
+title: Plain disc
+use: Build the plain disc from the supplied dimensions.
+avoid: the supplied dimensions or assumed clearances have not been checked for the intended use.
+result: Millimetre segments for SCAD, mesh export and projection.
+inputs:
+  diameter_mm:
+    type: number
+    description: Diameter.
+    unit: mm
+    min: 0.001
+  depth_mm:
+    type: number
+    description: Depth.
+    unit: mm
+    min: 0.001
+match:
+  fields:
+    model_kind:
+    - disc
+dependencies:
+- helper/three_d/primitives.py
+- helper/three_d/preview.py
+- helper/dimension/projection.py
+- working_photo_tools.py
+- tool_model.py

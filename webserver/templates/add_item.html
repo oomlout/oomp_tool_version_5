@@ -1,13 +1,12 @@
 {% extends "base.html" %}
 
 {% block title %}Add Item | {{ app_title }}{% endblock %}
-{% block page_title %}Add Item{% endblock %}
 
 {% block content %}
   <section class="hero-panel hero-panel--simple">
     <div class="panel__header">
       <div>
-        <h1 class="page-title">Record Manual Entry</h1>
+        <h1 class="page-title">Add a part definition</h1>
       </div>
     </div>
 
@@ -21,7 +20,7 @@
         </select>
       </label>
       <div class="toolbar">
-        <button class="button" type="submit">Load Form</button>
+        <button class="button" type="submit">Load form</button>
       </div>
     </form>
   </section>
@@ -35,6 +34,7 @@
     </div>
 
     <form method="post" action="{{ url_for('manual.add_item') }}" class="form-grid">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
       <input type="hidden" name="family" value="{{ family_slug }}">
       {% for field in family_config.fields %}
         <label class="field">
@@ -64,8 +64,36 @@
           {% endif %}
         </label>
       {% endfor %}
+      {% if model_choices %}
+        <label class="field">
+          <span class="field__label">3D model</span>
+          <select class="input" name="model_kind" id="model-kind">
+            <option value="catalogue">Catalogue only</option>
+            {% for kind, helper in model_choices.items() %}
+              <option value="{{ kind }}" {% if request.form.get('model_kind') == kind %}selected{% endif %}>{{ helper.data.title }} · {{ kind }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <fieldset class="field" id="tool-model" style="grid-column:1/-1">
+          <legend>Measurements and drawings</legend>
+          {% for kind, helper in model_choices.items() %}
+          <small data-inputs="{{ kind }}">{{ helper.key }} · {% for key, spec in helper.data.inputs.items() %}{{ key }} ({{ spec.type }}){% if not loop.last %}, {% endif %}{% endfor %}</small>
+          {% endfor %}
+          <label class="field">
+            <span class="field__label">Model parameters in YAML</span>
+            <textarea class="input" rows="5" name="parameters" placeholder="dimensions_mm: [155, 100, 24]&#10;material: yellow">{{ request.form.get('parameters','') }}</textarea>
+          </label>
+          <label class="field">
+            <span class="field__label">Measurement source and assumptions</span>
+            <input class="input" name="model_note" value="{{ request.form.get('model_note','') }}">
+          </label>
+          {% set outputs = {'standalone': true} %}
+          {% set label = '' %}
+          {% include 'components/tool_outputs.html' %}
+        </fieldset>
+      {% endif %}
       <div class="toolbar">
-        <button class="button button--accent" type="submit">Record Entry</button>
+        <button class="button button--accent" type="submit">Create part definition</button>
       </div>
     </form>
   </section>

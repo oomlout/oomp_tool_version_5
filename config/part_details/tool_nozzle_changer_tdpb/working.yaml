@@ -1,0 +1,28 @@
+key: tool_tdpb_nozzle_changer
+taxonomy_1: tool
+taxonomy_2: nozzle_changer
+taxonomy_7: tdpb
+title: TDPB nozzle changer
+model_kind: holder_envelope
+holder_required: true
+model_note: Geometry follows the holder clearance profile. Its dimensions describe the pocket used in the
+  source design. Physical tool dimensions and fit have yet to be measured.
+print_title: TDPB nozzle changer
+helpers:
+  three_d: three_d/holder_envelope
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: false
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Nozzle Changer
+  primary: TDPB nozzle changer
+  details:
+  - Holder profile

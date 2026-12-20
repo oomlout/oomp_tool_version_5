@@ -1,0 +1,39 @@
+key: tool_screwdriver_driver_bit
+taxonomy_1: tool
+taxonomy_2: screwdriver
+taxonomy_3: bit
+taxonomy_5: 60_mm_profile
+title: Driver bit, 60 mm profile
+model_kind: double_ended_bit
+parameters:
+  length_mm: 60
+  across_flats_mm: 6.35
+  tip_length_mm: 8
+  tip_diameter_mm: 3.2
+model_note: Representative 60 mm quarter-inch double-ended PH2/PZ2 bit. Length and drive size follow the HiKOKI
+  product. The tapered hexagonal tips are simplified and their length and end diameter are estimates.
+sources:
+  - title: HiKOKI 60 mm double-ended PH/PZ bits
+    url: https://hikoki-powertools.eu/uk/en/machines-accessories/3-bits-1-4-double-ended-phillips-pozidrive-ph1-pz1-ph2-pz2-ph3-pz3-60mm/
+    supports: Overall length, quarter-inch drive and PH2/PZ2 ends.
+holder_required: true
+print_title: Driver bit, 60 mm profile
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/double_ended_bit
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Screwdriver
+  primary: Driver bit
+  details:
+  - 60 mm profile

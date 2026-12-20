@@ -1,0 +1,29 @@
+key: dewalt_dcb547
+taxonomy_1: tool
+taxonomy_2: battery
+taxonomy_3: pack
+taxonomy_4: 18_54_volt_dewalt_xr_flexvolt
+taxonomy_5: 9_amp_hour
+taxonomy_7: ''
+taxonomy_14: dewalt
+taxonomy_15: dcb547
+title: DeWalt DCB547 XR FLEXVOLT battery, 9 Ah at 18 V / 3 Ah at 54 V
+model_label: DCB547
+source_model: DCB547-XJ
+battery_platforms:
+  - 18_volt_dewalt_xr
+  - 18_54_volt_dewalt_xr_flexvolt
+specifications:
+  chemistry: lithium_ion
+  capacity_18v_ah: 9
+  capacity_54v_ah: 3
+sources:
+  - title: DeWalt UK DCB547-XJ
+    url: https://www.dewalt.co.uk/en-gb/product/dcb547-xj/54v-xr-flexvolt-9ah-battery
+    supports: Product range and retail code.
+  - title: DeWalt UK battery table
+    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
+    supports: Voltage and capacity in the DCB547 row.
+holder_required: false
+model_kind: catalogue
+model_note: Overall dimensions and holder fit have yet to be measured.

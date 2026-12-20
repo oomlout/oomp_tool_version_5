@@ -1,0 +1,22 @@
+key: dewalt_dcf787
+legacy_id: tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787
+taxonomy_1: tool
+taxonomy_2: impact_driver
+taxonomy_4: 18_volt_dewalt_xr
+taxonomy_14: dewalt
+taxonomy_15: dcf787
+title: DeWalt DCF787 18 V XR impact driver
+model_label: DCF787
+battery_platforms:
+  - 18_volt_dewalt_xr
+specifications:
+  hex_drive_mm: 6.35
+  max_torque_nm: 170
+note: Driver body with a 6.35 mm hex drive and 170 Nm maximum torque.
+sources:
+  - title: DeWalt UK DCF787 manual
+    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF787/1/Instruction_Manual/EN/NA648332_DCF787_T1_GB_XE.pdf#page=3
+    supports: Rated voltage, hex drive and maximum torque.
+holder_required: false
+model_kind: catalogue
+model_note: Overall dimensions and holder fit have yet to be measured.

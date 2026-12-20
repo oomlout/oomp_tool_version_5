@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Blue needle-nose pliers, 130 mm
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [pliers](../../navigation_oomp/tool/pliers/) / [needle nose](../../navigation_oomp/tool/pliers/needle_nose/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_pliers_needle_nose_130_mm_length_blue/working.yaml) / [tool](../../navigation_oomp/tool/) / [pliers](../../navigation_oomp/tool/pliers/) / [needle nose](../../navigation_oomp/tool/pliers/needle_nose/)
 
 `tool_pliers_needle_nose_130_mm_length_blue`
 
@@ -31,7 +31,7 @@
 
 ## Drawings and views
 
-[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Blue needle-nose pliers, 130 mm](working.svg)
 

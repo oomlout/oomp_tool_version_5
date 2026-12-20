@@ -1,0 +1,32 @@
+title: Full size plan outline
+use: Plot the plan silhouette at 1:1 with a 2 mm margin.
+avoid: a verified cutting template is required.
+result: True-size SVG.
+inputs:
+  part:
+    type: mapping
+    description: Resolved OOMP record with title, ID and millimetre segments.
+match:
+  fields:
+    model_kind:
+    - box
+    - caliper
+    - combination_spanner
+    - double_ended_bit
+    - hex_key
+    - holder_envelope
+    - long_driver_bit
+    - marker
+    - olfa_can
+    - open_spanner
+    - photo_reference
+    - picquic_sixpac
+    - pritt_stick
+    - stepped_body
+    - tape_measure
+    - timer_disc
+    - wera
+dependencies:
+- tool_model.py
+- working_photo_tools.py
+- helper/three_d/primitives.py

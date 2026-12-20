@@ -1,4 +1,16 @@
+clearance_style: holder_profile
 distributors: []
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: true
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/photo_reference
 holder_profile:
 - h: 11
   points:
@@ -27,6 +39,7 @@ holder_profile:
   - 0
   - 0
   shape: polygon
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66
   layout: bench
@@ -37,6 +50,14 @@ holders:
   quantity: 1
   source_id: tool_side_cutters_generic_110_mm_red
 key: tool_side_cutters_generic_110_mm_red
+label_details:
+  details:
+  - 110 mm
+  - Photo reference
+  heading: TOOL
+  package: Side Cutters
+  primary: Red side cutters
+  size: 3x2
 model_kind: photo_reference
 model_note: Open-pose photo trace with a provisional 110 mm closed-length reference
   (Rapid SA-706 RED). Grip thickness is estimated.
@@ -388,6 +409,29 @@ parameters:
   axis_px:
   - -0.03
   - -1
+  checks: Measure the closed overall length and the thickness across a red grip. The
+    photo shows the folded wire guard and the loop spring on different levels.
+  features:
+  - - Jaw tip to pivot centre
+    - - 280.9
+      - 256.8
+    - - 287
+      - 215
+  - - Distance between the two jaw tips
+    - - 280.9
+      - 256.8
+    - - 297.8
+      - 255.5
+  - - Pivot head diameter
+    - - 278.8
+      - 215
+    - - 295.4
+      - 215
+  - - Left grip width near its heel
+    - - 193.5
+      - 62
+    - - 217.2
+      - 59
   photo: PXL_20261119_134714181.jpg
   recipe: cutters
   reference_length_mm: 110
@@ -399,6 +443,274 @@ parameters:
   - - 352.2
     - 34.6
   trace_divisor: 8
+  traces:
+  - bottom_mm: 3
+    depth_mm: 2.7
+    material: ground steel
+    name: Left jaw and right tang
+    points:
+    - - 280.9
+      - 256.8
+    - - 273
+      - 235
+    - - 274
+      - 222
+    - - 272
+      - 206
+    - - 278
+      - 191
+    - - 302
+      - 160
+    - - 315
+      - 168
+    - - 307
+      - 185
+    - - 300
+      - 204
+    - - 296
+      - 226
+    - - 286
+      - 230
+    - - 282
+      - 236
+    primitive: sheet
+  - bottom_mm: 5.4
+    depth_mm: 2.6
+    material: bright steel
+    name: Right jaw and left tang
+    points:
+    - - 297.8
+      - 255.5
+    - - 292
+      - 232
+    - - 288
+      - 228
+    - - 279
+      - 228
+    - - 275
+      - 224
+    - - 269
+      - 202
+    - - 261
+      - 189
+    - - 253
+      - 183
+    - - 261
+      - 164
+    - - 273
+      - 173
+    - - 284
+      - 184
+    - - 293
+      - 198
+    - - 298
+      - 211
+    - - 302
+      - 231
+    - - 301
+      - 243
+    primitive: sheet
+  - bottom_mm: 7.8
+    centre:
+    - 287
+    - 215
+    diameter_mm: 7
+    material: ground steel
+    name: Pivot
+    primitive: pin
+  - bottom_mm: 7.8
+    depth_mm: 0.9
+    material: ground steel
+    name: Wire guard plate
+    points:
+    - - 261
+      - 188
+    - - 275
+      - 181
+    - - 284
+      - 196
+    - - 269
+      - 203
+    primitive: sheet
+  - bottom_mm: 5.2
+    material: bright steel
+    name: Folded wire guard
+    path:
+    - - 267
+      - 190
+    - - 280
+      - 214
+    - - 292
+      - 230
+    - - 307
+      - 251
+    primitive: stroke
+    width_mm: 0.8
+  - bottom_mm: 5.5
+    material: bright steel
+    name: Loop spring and legs
+    path:
+    - - 266
+      - 180
+    - - 278.5
+      - 155.4
+    - - 278.7
+      - 155.4
+    - - 278.7768588783871
+      - 154.6196387119355
+    - - 279.0044818699548
+      - 153.86926627053964
+    - - 279.3741215507898
+      - 153.1777190679216
+    - - 279.8715728752538
+      - 152.57157287525382
+    - - 280.47771906792156
+      - 152.0741215507898
+    - - 281.16926627053965
+      - 151.70448186995486
+    - - 281.9196387119355
+      - 151.47685887838708
+    - - 282.7
+      - 151.4
+    - - 283.4803612880645
+      - 151.47685887838708
+    - - 284.2307337294603
+      - 151.70448186995486
+    - - 284.9222809320784
+      - 152.0741215507898
+    - - 285.5284271247462
+      - 152.57157287525382
+    - - 286.02587844921015
+      - 153.1777190679216
+    - - 286.39551813004516
+      - 153.86926627053964
+    - - 286.6231411216129
+      - 154.6196387119355
+    - - 286.7
+      - 155.4
+    - - 286.6231411216129
+      - 156.18036128806452
+    - - 286.39551813004516
+      - 156.93073372946037
+    - - 286.02587844921015
+      - 157.6222809320784
+    - - 285.5284271247462
+      - 158.2284271247462
+    - - 284.9222809320784
+      - 158.7258784492102
+    - - 284.2307337294603
+      - 159.09551813004515
+    - - 283.4803612880645
+      - 159.32314112161293
+    - - 282.7
+      - 159.4
+    - - 281.9196387119355
+      - 159.32314112161293
+    - - 281.16926627053965
+      - 159.09551813004515
+    - - 280.47771906792156
+      - 158.7258784492102
+    - - 279.8715728752538
+      - 158.2284271247462
+    - - 279.3741215507898
+      - 157.6222809320784
+    - - 279.0044818699548
+      - 156.93073372946037
+    - - 278.7768588783871
+      - 156.18036128806452
+    - - 278.7
+      - 155.4
+    - - 283
+      - 151.5
+    - - 286.5
+      - 153.8
+    - - 301.5
+      - 175
+    primitive: stroke
+    width_mm: 0.75
+  - material: red vinyl
+    name: Left red grip
+    primitive: sleeve
+    stations:
+    - - 253.5
+      - 187.5
+      - 2
+    - - 253.5
+      - 184
+      - 11
+    - - 252
+      - 175
+      - 25
+    - - 250
+      - 164
+      - 31
+    - - 242
+      - 152
+      - 30
+    - - 231
+      - 135
+      - 27
+    - - 221
+      - 114
+      - 26
+    - - 213
+      - 91
+      - 25
+    - - 207.5
+      - 66
+      - 24
+    - - 205
+      - 55
+      - 22
+    - - 204
+      - 50
+      - 15
+    - - 203.5
+      - 47.3
+      - 3
+    thickness_mm: 10
+  - material: red vinyl
+    name: Right red grip
+    primitive: sleeve
+    stations:
+    - - 319
+      - 181.7
+      - 2
+    - - 318
+      - 178
+      - 12
+    - - 317
+      - 170
+      - 26
+    - - 317.5
+      - 157
+      - 31
+    - - 324
+      - 140
+      - 30
+    - - 331
+      - 123
+      - 29
+    - - 338
+      - 102
+      - 28
+    - - 344
+      - 79
+      - 27
+    - - 349
+      - 51
+      - 26
+    - - 350
+      - 41
+      - 22
+    - - 351
+      - 36.5
+      - 13
+    - - 352
+      - 34.7
+      - 3
+    thickness_mm: 10
+print_title: Red side cutters, 110 mm
 sources:
 - supports: Upstream tool naming and clearance geometry used in the holder migration.
   title: OOBB v4 tool shapes

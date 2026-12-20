@@ -1,109 +1,106 @@
-"""Draw orthographic views from the same millimetre recipe as the 3D files."""
-from html import escape
+"""Select independent drawing, label and photo helpers for each resolved part."""
+from hashlib import sha256
+import json
 
-import numpy as np
-
+from helper._framework.discovery import registry
 from tool_catalogue import cli_options, records, write_file
-from tool_model import solids
 
 
-def project(pieces, **kwargs):
-    rotation = kwargs.get("rotation", [0, 0, -90])
-    contours = []
-    for piece in pieces:
-        contours.append(piece.rotate(rotation).project().to_polygons())
-    points = np.concatenate([ring for group in contours for ring in group])
-    return contours, points.min(axis=0), points.max(axis=0)
-
-
-def view_panel(view, **kwargs):
-    label = kwargs.get("label", "Plan")
-    box = kwargs.get("box", (28, 124, 610, 158))
-    x, y, width, height = box
-    contours, low, high = view
-    extent = high - low
-    centre = (low + high) / 2
-    scale = kwargs.get("scale") or min((width-76) / extent[0], (height-86) / extent[1])
-    origin = np.array([x+width/2, y+height/2])
-    paths = [
-        f'<text x="{x+14}" y="{y+23}" class="label">{label}</text>',
-        f'<rect x="{x}" y="{y}" width="{width}" height="{height}" rx="4" class="panel"/>',
-    ]
-    for rings in contours:
-        outlines = []
-        for contour in rings:
-            display = (contour-centre) * [scale, -scale] + origin
-            outlines.append(" ".join(f"{px:.3f},{py:.3f}" for px, py in display))
-        if len(outlines) == 1:
-            paths.append(f'<polygon points="{outlines[0]}" class="object"/>')
-        elif outlines:
-            path = " ".join(f"M {outline} Z" for outline in outlines)
-            paths.append(f'<path d="{path}" fill-rule="evenodd" class="object"/>')
-    left = origin[0] - extent[0] * scale / 2
-    right = origin[0] + extent[0] * scale / 2
-    baseline = y + height - 16
-    paths.extend([
-        f'<path d="M{left:g} {baseline-4}v8 m0 -4 H{right:g} m0 -4 v8" class="dim"/>',
-        f'<text x="{origin[0]:g}" y="{baseline-5}" class="measure">{extent[0]:g} mm</text>',
-    ])
-    return "\n".join(paths)
-
-
-def drawing(**kwargs):
+def drawing_outputs(**kwargs):
     part = kwargs["part"]
-    segments = kwargs.get("segments", part["oobb_details"]["segments"])
-    kind = kwargs.get("label", "External tool reference")
-    pieces = solids(segments=segments)
-    plan = project(pieces, rotation=[0, 0, -90])  # Y across the page, X vertical.
-    side = project([p.rotate([0, 0, -90]) for p in pieces], rotation=[90, 0, 0])
-    end = project(pieces, rotation=[90, 0, 0])
-    plan_width, plan_height = plan[2] - plan[1]
-    side_height = side[2][1] - side[1][1]
-    scale = min(524 / plan_width, 112 / plan_height, 90 / side_height)
-    plan_panel = view_panel(plan, label="Plan  ·  Y × X", box=(26, 98, 610, 190), scale=scale)
-    side_panel = view_panel(side, label="Side  ·  Y × Z", box=(26, 300, 610, 170), scale=scale)
-    end_panel = view_panel(end, label="End  ·  X × Z", box=(648, 98, 286, 190))
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="494" viewBox="0 0 960 494" role="img">
-<title>{escape(part["title"])} — {kind}</title>
-<desc>Orthographic drawing in millimetres. Plan and side share a scale. The end view is enlarged independently.</desc>
-<style>
-text {{font-family:Arial,sans-serif;fill:#173735}}
-.title {{font-size:25px;font-weight:600}}
-.label {{font-size:14px;font-weight:600}}
-.detail {{font-size:17px}}
-.panel {{stroke:#ccdad6;fill:none}}
-.object {{stroke:#164f50;stroke-width:1.35;fill:#a7d4c8;fill-opacity:.84;stroke-linejoin:round}}
-.dim {{fill:none;stroke:#587674;stroke-width:1}}
-.measure {{font-size:12px;text-anchor:middle;paint-order:stroke;stroke:white;stroke-width:4}}
-</style>
-<rect width="960" height="494" fill="white"/>
-<text x="26" y="39" class="title">{escape(part["title"])}</text>
-<text x="27" y="69" class="detail">{kind} · millimetres</text>
-{plan_panel}
-{side_panel}
-{end_panel}
-<text x="664" y="337" class="label">Overall model dimensions</text>
-<text x="664" y="373" class="detail">X   {plan_height:g} mm</text>
-<text x="664" y="404" class="detail">Y   {plan_width:g} mm</text>
-<text x="664" y="435" class="detail">Z   {side_height:g} mm</text>
-</svg>
-'''
+    kind = part["model_kind"]
+    if kind == "catalogue":
+        return {}
+    outputs = {
+        "standalone": True,
+        "a4": False,
+        "outline": False,
+        "holder_profile": bool(part.get("holder_profile")) and kind != "holder_envelope",
+        "label": False,
+        "photo": kind == "photo_reference",
+    }
+    for key, enabled in part.get("drawing_outputs", {}).items():
+        if key not in outputs or type(enabled) is not bool:
+            raise ValueError(f"Invalid drawing output {key} for {part['oomp_id']}")
+        outputs[key] = enabled
+    return outputs
+
+
+def select(category, part):
+    helper, _ = registry().select(category, part)
+    if helper is None:
+        raise ValueError(f"No {category} helper for {part['oomp_id']}")
+    return helper
+
+
+def label_drawing(**kwargs):
+    part = kwargs["part"]
+    label = select("label", {"label_style": "generic", **part})
+    title = part.get("print_title", part["title"])
+    if label.key == "label/generic":
+        svg = label.run(part_id=part["oomp_id"], text=title)
+        return "label.svg", svg
+    else:
+        values = {
+            "heading": part["taxonomy_1"].upper(),
+            "package": part["taxonomy_2"].replace("_", " ").title(),
+            "primary": title,
+            "size": "3x2",
+            "details": [],
+            **part.get("label_details", {}),
+        }
+        svg = label.run(part_id=part["oomp_id"], **values)
+        return "label_drawer.svg", svg
+
+
+def publish_drawings(**kwargs):
+    """Retire only unchanged outputs from a previous run of this generator."""
+    folder = kwargs["folder"]
+    drawings = kwargs["drawings"]
+    state = folder.parents[1] / "build" / "drawings" / folder.name
+    receipt = state / "published.json"
+    previous = json.loads(receipt.read_text()) if receipt.is_file() else {}
+    current = {}
+    for name, text in drawings.items():
+        write_file(folder / name, text)
+        current[name] = sha256(text.encode("utf-8")).hexdigest()
+    for name in previous.keys() - current.keys():
+        if name not in ("working.svg", "working_a4.svg", "outline.svg", "holder_profile.svg",
+                        "label.svg", "label_drawer.svg", "photo_overlay.svg", "measurements.md"):
+            continue
+        path = folder / name
+        if path.is_file() and not path.is_symlink() and sha256(path.read_bytes()).hexdigest() == previous[name]:
+            archive = state / "disabled" / name
+            archive.parent.mkdir(exist_ok=True, parents=True)
+            path.replace(archive)
+    if current or previous:
+        write_file(receipt, json.dumps(current, sort_keys=True))
 
 
 def main(**kwargs):
     for folder, part in records(**kwargs):
-        if part["model_kind"] == "holder_envelope":
-            write_file(folder / "working.svg", drawing(part=part, label="Holder clearance profile"))
-        else:
-            write_file(folder / "working.svg", drawing(part=part))
-            if part["holder_profile"]:
-                pocket = drawing(part=part, segments=part["holder_profile"], label="Holder clearance profile")
-                write_file(folder / "holder_profile.svg", pocket)
-            if part["model_kind"] == "photo_reference":
-                from working_photo_measurements import publish
-                publish(folder=folder, part=part)
+        outputs = drawing_outputs(part=part)
+        drawings = {}
+        if not outputs:
+            publish_drawings(folder=folder, drawings=drawings)
+            continue
+        label = "Holder clearance profile" if part["model_kind"] == "holder_envelope" else "External tool reference"
+        for paper, filename in (("standalone", "working.svg"), ("a4", "working_a4.svg")):
+            if outputs[paper]:
+                svg = select("dimension", part).run(part=part, label=label, paper=paper)
+                drawings[filename] = svg
+        if outputs["outline"]:
+            drawings["outline.svg"] = select("outline", part).run(part=part)
+        if outputs["holder_profile"]:
+            drawings["holder_profile.svg"] = select("clearance", part).run(part=part)
+        if outputs["label"]:
+            name, svg = label_drawing(part=part)
+            drawings[name] = svg
+        if outputs["photo"]:
+            from working_photo_measurements import photo_drawings
+            drawings.update(photo_drawings(folder=folder, part=part))
+        publish_drawings(folder=folder, drawings=drawings)
 
 
 if __name__ == "__main__":
     main(**cli_options())
-

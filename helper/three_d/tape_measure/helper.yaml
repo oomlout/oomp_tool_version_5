@@ -1,0 +1,40 @@
+title: Tape measure
+use: Build the tape measure from the supplied dimensions.
+avoid: the supplied dimensions or assumed clearances have not been checked for the intended use.
+result: Millimetre segments for SCAD, mesh export and projection.
+inputs:
+  width_mm:
+    type: number
+    description: Width.
+    unit: mm
+    min: 0.001
+  height_mm:
+    type: number
+    description: Height.
+    unit: mm
+    min: 0.001
+  depth_mm:
+    type: number
+    description: Depth.
+    unit: mm
+    min: 0.001
+  corner_mm:
+    type: number
+    description: Corner.
+    unit: mm
+    min: 0.001
+  face_depth_mm:
+    type: number
+    description: Face depth.
+    unit: mm
+    min: 0.001
+match:
+  fields:
+    model_kind:
+    - tape_measure
+dependencies:
+- helper/three_d/primitives.py
+- helper/three_d/preview.py
+- helper/dimension/projection.py
+- working_photo_tools.py
+- tool_model.py

@@ -1,4 +1,16 @@
+clearance_style: holder_profile
 distributors: []
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: false
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/hex_key
 holder_profile:
 - h: 100
   pos:
@@ -11,6 +23,7 @@ holder_profile:
   - 0
   - 0
   shape: cylinder
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8
   layout: 6_forward
@@ -25,6 +38,12 @@ holders:
   quantity: 1
   source_id: tool_holder_basic
 key: hex_key_1_5
+label_details:
+  details: []
+  heading: TOOL
+  package: Hex Key
+  primary: 1.5 mm metric hex key
+  size: 3x2
 model_kind: hex_key
 model_note: The holder specifies the hex size. Arm lengths follow the Wiha 350 short
   series as a representative example. The holder source leaves the key manufacturer
@@ -71,6 +90,7 @@ parameters:
   across_flats_mm: 1.5
   long_arm_mm: 46
   short_arm_mm: 15
+print_title: 1.5 mm metric hex key
 sources:
 - supports: Representative arm lengths by nominal hex size.
   title: Wiha 350 short hex key dimensions

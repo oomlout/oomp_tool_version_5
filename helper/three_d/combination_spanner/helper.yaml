@@ -1,0 +1,51 @@
+title: Ring and open spanner
+use: Build the ring and open spanner from the supplied dimensions.
+avoid: the supplied dimensions or assumed clearances have not been checked for the intended use.
+result: Millimetre segments for SCAD, mesh export and projection.
+inputs:
+  across_flats_mm:
+    type: number
+    description: Across flats.
+    unit: mm
+    min: 0.001
+  length_mm:
+    type: number
+    description: Length.
+    unit: mm
+    min: 0.001
+  ring_width_mm:
+    type: number
+    description: Ring width.
+    unit: mm
+    min: 0.001
+  jaw_width_mm:
+    type: number
+    description: Jaw width.
+    unit: mm
+    min: 0.001
+  ring_thickness_mm:
+    type: number
+    description: Ring thickness.
+    unit: mm
+    min: 0.001
+  jaw_thickness_mm:
+    type: number
+    description: Jaw thickness.
+    unit: mm
+    min: 0.001
+  shank_width_mm:
+    type: number
+    description: shank width mm
+    unit: mm
+    min: 0.001
+    required: false
+match:
+  fields:
+    model_kind:
+    - combination_spanner
+dependencies:
+- helper/three_d/primitives.py
+- helper/three_d/preview.py
+- helper/dimension/projection.py
+- working_photo_tools.py
+- tool_model.py

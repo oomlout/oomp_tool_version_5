@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Red wire strippers, 120 mm
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [wire strippers](../../navigation_oomp/tool/wire_strippers/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_wire_strippers_120_mm_length_red/working.yaml) / [tool](../../navigation_oomp/tool/) / [wire strippers](../../navigation_oomp/tool/wire_strippers/)
 
 `tool_wire_strippers_120_mm_length_red`
 
@@ -30,7 +30,7 @@
 
 ## Drawings and views
 
-[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Red wire strippers, 120 mm](working.svg)
 

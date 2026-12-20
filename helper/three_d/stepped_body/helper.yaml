@@ -1,0 +1,28 @@
+title: Stepped cylindrical body
+use: Build the stepped cylindrical body from the supplied dimensions.
+avoid: the supplied dimensions or assumed clearances have not been checked for the intended use.
+result: Millimetre segments for SCAD, mesh export and projection.
+inputs:
+  diameters_mm:
+    type: array
+    description: Diameters.
+    unit: mm
+  lengths_mm:
+    type: array
+    description: Lengths.
+    unit: mm
+  end_diameters_mm:
+    type: array
+    description: Optional taper at the end of each section.
+    unit: mm
+    required: false
+match:
+  fields:
+    model_kind:
+    - stepped_body
+dependencies:
+- helper/three_d/primitives.py
+- helper/three_d/preview.py
+- helper/dimension/projection.py
+- working_photo_tools.py
+- tool_model.py

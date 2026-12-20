@@ -1,0 +1,24 @@
+key: dewalt_dcbp518
+taxonomy_1: tool
+taxonomy_2: battery
+taxonomy_3: pack
+taxonomy_4: 18_volt_dewalt_xr
+taxonomy_5: 5_amp_hour
+taxonomy_7: powerstack
+taxonomy_14: dewalt
+taxonomy_15: dcbp518
+title: DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V
+model_label: DCBP518
+source_model: DCBP518-XJ
+battery_platforms:
+  - 18_volt_dewalt_xr
+specifications:
+  chemistry: lithium_ion
+  capacity_18v_ah: 5
+sources:
+  - title: DeWalt UK DCBP518-XJ
+    url: https://www.dewalt.co.uk/en-gb/product/dcbp518-xj/18v-powerstack-5ah-battery
+    supports: Product range and retail code.
+holder_required: false
+model_kind: catalogue
+model_note: Overall dimensions and holder fit have yet to be measured.

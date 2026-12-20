@@ -1,0 +1,45 @@
+key: quarter_inch
+taxonomy_1: tool
+taxonomy_2: screwdriver
+taxonomy_3: bit
+taxonomy_5: quarter_inch_drive
+title: Quarter-inch drive bit
+model_kind: long_driver_bit
+parameters:
+  length_mm: 89
+  across_flats_mm: 6.35
+  tip_length_mm: 8
+  tip_diameter_mm: 3.2
+model_note: Representative Wera 851/4 Z PH2 bit, 89 mm long with a quarter-inch drive. The tapered tip is
+  simplified and its length and end diameter are estimated.
+sources:
+  - file: wera_05059775001.pdf
+    part_file: datasheet.pdf
+    supports: 89 mm length, PH2 tip and quarter-inch drive.
+    title: Wera 851/4 Z PH2 datasheet
+    url: https://hybris-media.wera.de/download/pdfgenerator-datasheets/en/05059775001.pdf
+  - supports: Original vertical holder tool selection and pocket dimensions.
+    title: OOBB vertical holder recipe
+    url: https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical/blob/93a962a09e0c275c3cfa62187182ac3203bde1b2/scad.py
+note: The drive size is 6.35 mm. The holder uses a round 8 × 100 mm clearance profile for bits with unspecified
+  length and head.
+holder_required: true
+print_title: Quarter-inch drive bit
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/long_driver_bit
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Screwdriver
+  primary: Quarter-inch drive bit
+  details: []

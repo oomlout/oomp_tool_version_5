@@ -1,8 +1,20 @@
+clearance_style: holder_profile
 distributors:
 - name: Amazon UK
   part_number: B000Y8W54C
   source: Archived OOMP record
   url: https://www.amazon.co.uk/gp/product/B000Y8W54C
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: false
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/tape_measure
 holder_profile:
 - h: 42
   points:
@@ -23,12 +35,21 @@ holder_profile:
   - 0
   - 0
   shape: polygon
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44
   layout: 1_place
   quantity: 1
   source_id: tool_measure_tape_measure_5000_mm_length_stanley_1_30_696
 key: tool_measure_tape_measure_5000_mm_length_stanley_1_30_696
+label_details:
+  details:
+  - 5 m
+  - 1-30-696
+  heading: TOOL
+  package: Measure
+  primary: Stanley tape measure
+  size: 3x2
 legacy_id: tool_measure_tape_measure_5000_mm_length_stanley_1_30_696
 model_kind: tape_measure
 model_note: Retracted Stanley Tylon 1-30-696, modelled with a 69 × 72 × 40 mm case
@@ -111,6 +132,7 @@ parameters:
   face_depth_mm: 0.6
   height_mm: 72
   width_mm: 69
+print_title: Stanley tape measure, 5 m
 sources:
 - file: stanley_1-30-696.jpg
   part_file: image.jpg

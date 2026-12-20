@@ -1,0 +1,29 @@
+key: dewalt_dcb546
+taxonomy_1: tool
+taxonomy_2: battery
+taxonomy_3: pack
+taxonomy_4: 18_54_volt_dewalt_xr_flexvolt
+taxonomy_5: 6_amp_hour
+taxonomy_7: ''
+taxonomy_14: dewalt
+taxonomy_15: dcb546
+title: DeWalt DCB546 XR FLEXVOLT battery, 6 Ah at 18 V / 2 Ah at 54 V
+model_label: DCB546
+source_model: DCB546-XJ
+battery_platforms:
+  - 18_volt_dewalt_xr
+  - 18_54_volt_dewalt_xr_flexvolt
+specifications:
+  chemistry: lithium_ion
+  capacity_18v_ah: 6
+  capacity_54v_ah: 2
+sources:
+  - title: DeWalt UK DCB546-XJ
+    url: https://www.dewalt.co.uk/en-gb/product/dcb546-xj/54v-xr-flexvolt-6ah-battery
+    supports: Product range and retail code.
+  - title: DeWalt UK battery table
+    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
+    supports: Voltage and capacity in the DCB546 row.
+holder_required: false
+model_kind: catalogue
+model_note: Overall dimensions and holder fit have yet to be measured.

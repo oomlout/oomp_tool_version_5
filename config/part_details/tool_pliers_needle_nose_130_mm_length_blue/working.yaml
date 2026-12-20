@@ -1,0 +1,221 @@
+key: tool_pliers_needlenose_generic_130_mm_blue
+taxonomy_1: tool
+taxonomy_2: pliers
+taxonomy_3: needle_nose
+taxonomy_5: 130_mm_length
+taxonomy_6: blue
+model_kind: photo_reference
+model_note: Open-pose photo trace with a provisional 130 mm closed-length reference (Rapid PC-022). Jaw and
+  grip depths are estimated.
+parameters:
+  recipe: pliers
+  photo: PXL_20261119_134632442.jpg
+  trace_divisor: 8
+  reference_length_mm: 130
+  scale_path_px:
+    - [174, 78]
+    - [147.7, 166.8]
+    - [54.5, 349.5]
+  axis_px: [0.02, 1]
+  traces:
+    - primitive: sheet
+      name: Right long jaw and left tang
+      material: ground steel
+      bottom_mm: 2.3
+      depth_mm: 3.9
+      points:
+        - [172.7, 78]
+        - [175.8, 79]
+        - [174, 107]
+        - [171, 139]
+        - [167, 159]
+        - [165, 164]
+        - [161, 170]
+        - [142, 181]
+        - [135, 204]
+        - [122, 207]
+        - [118, 200]
+        - [126, 186]
+        - [129, 169]
+        - [136, 156]
+        - [153, 150]
+        - [159, 147]
+        - [162, 142]
+        - [162, 137]
+        - [157, 134]
+    - primitive: sheet
+      name: Left long jaw and right tang
+      material: bright steel
+      bottom_mm: 5.8
+      depth_mm: 3.3
+      points:
+        - [115, 81.4]
+        - [117.2, 81.2]
+        - [135.8, 134.4]
+        - [132.8, 138]
+        - [132.4, 142.3]
+        - [134.5, 147]
+        - [139, 150]
+        - [147, 151.5]
+        - [156, 154]
+        - [162, 161]
+        - [163, 167]
+        - [168, 172]
+        - [171, 187]
+        - [179, 201]
+        - [163, 205]
+        - [154, 180]
+        - [148, 181]
+        - [140, 179]
+        - [134, 175]
+        - [132, 165]
+        - [128.5, 164]
+        - [125, 155]
+        - [121, 128]
+    - primitive: pin
+      name: Pivot face
+      material: ground steel
+      centre: [147.7, 166.8]
+      diameter_mm: 7.8
+      bottom_mm: 8.9
+      depth_mm: 0.6
+    - primitive: stroke
+      name: Coil return spring
+      material: black oxide
+      bottom_mm: 5.8
+      width_mm: 0.85
+      depth_mm: 1.6
+      path:
+        - [132, 191]
+        - [135.0, 190.8]
+        - [135.4, 192.56573738561553]
+        - [135.8, 193.19180278321602]
+        - [136.2, 192.27411051045522]
+        - [136.6, 190.40497298332625]
+        - [137.0, 188.79080045216995]
+        - [137.4, 188.47343936174562]
+        - [137.8, 189.65772625671104]
+        - [138.2, 191.57927872609125]
+        - [138.6, 192.99785598397216]
+        - [139.0, 192.99785598397216]
+        - [139.4, 191.57927872609125]
+        - [139.8, 189.65772625671104]
+        - [140.2, 188.47343936174562]
+        - [140.6, 188.79080045216995]
+        - [141.0, 190.40497298332625]
+        - [141.4, 192.27411051045522]
+        - [141.8, 193.19180278321602]
+        - [142.2, 192.56573738561553]
+        - [142.6, 190.8]
+        - [143.0, 189.0342626143845]
+        - [143.4, 188.408197216784]
+        - [143.8, 189.3258894895448]
+        - [144.2, 191.19502701667378]
+        - [144.6, 192.80919954783008]
+        - [145.0, 193.1265606382544]
+        - [145.4, 191.94227374328898]
+        - [145.8, 190.02072127390878]
+        - [146.2, 188.60214401602786]
+        - [146.6, 188.60214401602786]
+        - [147.0, 190.02072127390878]
+        - [147.4, 191.94227374328898]
+        - [147.8, 193.1265606382544]
+        - [148.2, 192.80919954783008]
+        - [148.6, 191.19502701667378]
+        - [149.0, 189.3258894895448]
+        - [149.4, 188.408197216784]
+        - [149.8, 189.0342626143845]
+        - [150.2, 190.8]
+        - [150.6, 192.56573738561553]
+        - [151.0, 193.19180278321602]
+        - [151.4, 192.27411051045522]
+        - [151.8, 190.40497298332625]
+        - [152.2, 188.79080045216995]
+        - [152.6, 188.47343936174562]
+        - [153.0, 189.65772625671104]
+        - [153.4, 191.57927872609125]
+        - [153.8, 192.99785598397216]
+        - [154.2, 192.99785598397216]
+        - [154.6, 191.57927872609125]
+        - [155.0, 189.65772625671102]
+        - [155.4, 188.47343936174562]
+        - [155.8, 188.79080045216995]
+        - [156.2, 190.40497298332625]
+        - [156.6, 192.27411051045522]
+        - [157.0, 193.19180278321602]
+        - [157.4, 192.56573738561553]
+        - [157.8, 190.8]
+        - [158.2, 189.0342626143845]
+        - [158.6, 188.408197216784]
+        - [159.0, 189.3258894895448]
+        - [162, 191]
+    - primitive: sleeve
+      name: Left blue grip
+      material: blue vinyl
+      thickness_mm: 9.5
+      stations:
+        - [125, 201.5, 17]
+        - [122, 206.5, 23]
+        - [106, 225, 22]
+        - [87, 248, 22]
+        - [73, 267, 21]
+        - [63.5, 288, 21]
+        - [58, 310, 20]
+        - [56, 330, 20]
+        - [56, 341, 20]
+        - [55, 346, 14]
+        - [54, 349.5, 3]
+    - primitive: sleeve
+      name: Right blue grip
+      material: blue vinyl
+      thickness_mm: 9.5
+      stations:
+        - [171, 201, 17]
+        - [174, 205, 23]
+        - [191, 224, 22]
+        - [210, 245, 22]
+        - [225, 265, 22]
+        - [236, 287, 21]
+        - [242, 308, 21]
+        - [244.5, 329, 21]
+        - [245, 339, 20]
+        - [246, 345, 14]
+        - [247, 348, 3]
+  features:
+    - - Right jaw tip to pivot centre
+      - [174, 78]
+      - [147.7, 166.8]
+    - - Distance between the two jaw tips
+      - [116.5, 81.2]
+      - [174, 78]
+    - - Pivot face diameter
+      - [138.5, 166.8]
+      - [156.7, 166.8]
+    - - Lower left grip width
+      - [46.2, 325]
+      - [66.4, 325]
+  checks: Measure the closed overall length, pivot stack thickness and grip thickness. The close-up shows
+    a coil return spring below the pivot.
+title: Blue needle-nose pliers, 130 mm
+holder_required: true
+print_title: Blue needle-nose pliers, 130 mm
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/photo_reference
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: true
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Pliers
+  primary: Blue needle-nose pliers
+  details:
+  - 130 mm
+  - Photo reference

@@ -1,4 +1,16 @@
+clearance_style: holder_profile
 distributors: []
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: false
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/open_spanner
 holder_profile:
 - h: 4.5
   points:
@@ -19,6 +31,7 @@ holder_profile:
   - 0
   - 0
   shape: polygon
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66
   layout: bench
@@ -33,6 +46,12 @@ holders:
   quantity: 1
   source_id: oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5
 key: tool_wrench_m7
+label_details:
+  details: []
+  heading: TOOL
+  package: Wrench
+  primary: M7 spanner
+  size: 3x2
 model_kind: open_spanner
 model_note: Generic 7 mm open-end spanner using the FACOM 34.7 as a dimensional reference.
   Length, maximum head width and thickness follow the catalogue. The square-on jaws
@@ -108,6 +127,7 @@ parameters:
   length_mm: 80
   shank_width_mm: 6
   thickness_mm: 2.7
+print_title: M7 spanner
 sources:
 - supports: 34.7 nominal jaw size, overall length, head width and thickness.
   title: FACOM 34 metric open-end spanners

@@ -1,0 +1,77 @@
+default_family: tool
+families:
+  tool:
+    label: Workshop tool
+    description: Record the tool body. Add a model only when the measurements are known.
+    defaults:
+      taxonomy_1: tool
+    fields:
+      - name: title
+        label: Tool name
+        required: true
+      - name: taxonomy_2
+        label: Family
+        placeholder: impact_driver
+        required: true
+      - name: taxonomy_3
+        label: Subtype
+      - name: taxonomy_4
+        label: Platform or variant
+      - name: taxonomy_5
+        label: Rating or size token
+      - name: taxonomy_14
+        label: Brand
+      - name: taxonomy_15
+        label: Model
+      - name: note
+        label: Identification and sources
+  battery:
+    label: DeWalt XR battery
+    description: Enter the 18 V rating. Add the second rating for a FLEXVOLT pack.
+    defaults:
+      taxonomy_1: tool
+      taxonomy_2: battery
+      taxonomy_3: pack
+      taxonomy_14: dewalt
+    fields:
+      - name: model_label
+        label: Battery model
+        required: true
+      - name: capacity_18v_ah
+        label: Capacity at 18 V (Ah)
+        input_type: number
+        required: true
+      - name: capacity_54v_ah
+        label: Capacity at 54 V (Ah)
+        input_type: number
+      - name: taxonomy_7
+        label: Series
+        placeholder: powerstack
+      - name: note
+        label: Identification and sources
+  charger:
+    label: Battery charger
+    description: Give each mains variant its own model code.
+    defaults:
+      taxonomy_1: tool
+      taxonomy_2: battery
+      taxonomy_3: charger
+    fields:
+      - name: title
+        label: Charger name
+        required: true
+      - name: taxonomy_4
+        label: Platform
+        required: true
+      - name: charge_current_a
+        label: Charging current (A)
+        input_type: number
+        required: true
+      - name: taxonomy_14
+        label: Brand
+        required: true
+      - name: taxonomy_15
+        label: Model including region
+        required: true
+      - name: note
+        label: Identification and sources

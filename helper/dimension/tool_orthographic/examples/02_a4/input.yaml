@@ -1,0 +1,19 @@
+part:
+  oomp_id: example_tool
+  title: Reference block
+  oobb_details:
+    segments:
+    - shape: cube
+      size:
+      - 45
+      - 120
+      - 20
+      pos:
+      - 0
+      - 0
+      - 0
+      rot:
+      - 0
+      - 0
+      - 0
+paper: a4

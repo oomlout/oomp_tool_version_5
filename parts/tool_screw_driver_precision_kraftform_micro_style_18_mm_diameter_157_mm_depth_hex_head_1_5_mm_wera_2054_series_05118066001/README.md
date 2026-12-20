@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Tall precision hex screwdriver, 1.5 × 60 mm
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [screw driver](../../navigation_oomp/tool/screw_driver/) / [precision](../../navigation_oomp/tool/screw_driver/precision/) / [kraftform micro style](../../navigation_oomp/tool/screw_driver/precision/kraftform_micro_style/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001/working.yaml) / [tool](../../navigation_oomp/tool/) / [screw driver](../../navigation_oomp/tool/screw_driver/) / [precision](../../navigation_oomp/tool/screw_driver/precision/) / [kraftform micro style](../../navigation_oomp/tool/screw_driver/precision/kraftform_micro_style/)
 
 `tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001`
 
@@ -28,7 +28,7 @@
 
 ## Drawings and views
 
-[Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Tall precision hex screwdriver, 1.5 × 60 mm](working.svg)
 

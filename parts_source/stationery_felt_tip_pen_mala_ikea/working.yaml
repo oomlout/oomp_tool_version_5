@@ -1,4 +1,15 @@
 distributors: []
+drawing_outputs:
+  a4: true
+  holder_profile: false
+  label: true
+  outline: true
+  photo: false
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/holder_envelope
 holder_profile:
 - h: 136.5
   pos:
@@ -11,6 +22,7 @@ holder_profile:
   - 0
   - 0
   shape: cylinder
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_marker_ikea_mala_1_place_3x5x16
   layout: 1_place
@@ -21,6 +33,13 @@ holders:
   quantity: 5
   source_id: tool_marker_ikea_mala_x5
 key: tool_marker_ikea_mala
+label_details:
+  details:
+  - Holder profile
+  heading: STATIONERY
+  package: Felt Tip Pen
+  primary: IKEA MÅLA marker
+  size: 3x2
 model_kind: holder_envelope
 model_note: Geometry follows the holder clearance profile. Its dimensions describe
   the pocket used in the source design. Physical tool dimensions and fit have yet
@@ -48,6 +67,7 @@ oobb_details:
   units: mm
 oobb_type: tool_reference
 oomp_id: stationery_felt_tip_pen_mala_ikea
+print_title: IKEA MÅLA marker
 sources:
 - supports: Product-family reference. The holder record leaves the pack and colour
     unspecified.

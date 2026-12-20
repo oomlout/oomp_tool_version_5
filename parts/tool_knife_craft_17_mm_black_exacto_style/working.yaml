@@ -1,4 +1,16 @@
+clearance_style: holder_profile
 distributors: []
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: true
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/photo_reference
 holder_profile:
 - h: 27.5
   points:
@@ -19,6 +31,7 @@ holder_profile:
   - 0
   - 0
   shape: polygon
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30
   layout: with_knife
@@ -37,6 +50,14 @@ holders:
   quantity: 1
   source_id: tool_screwdriver_multi_quikpik_200_mm_knife
 key: tool_knife_exacto_17mm_black
+label_details:
+  details:
+  - 17 mm
+  - Photo reference
+  heading: TOOL
+  package: Knife
+  primary: Closed utility knife
+  size: 3x2
 model_kind: photo_reference
 model_note: Closed exterior based on the photo and a provisional 165 mm STANLEY 0-10-151
   reference. The 17 mm OOMP label is retained. Size variant awaits measurement.
@@ -914,6 +935,25 @@ parameters:
   axis_px:
   - 0.045
   - 1
+  checks: STANLEY is legible on the fresh photo. The exact variant still needs a model
+    code, closed length or refill marking. The candidate exterior is 165 × 30 × 15
+    mm. The slot, thumb slide and heel ribs are represented as fixed exterior details.
+  features:
+  - - Charcoal body width near the nose
+    - - 98
+      - 105
+    - - 148
+      - 103
+  - - Yellow heel width at thumb slide
+    - - 100.3
+      - 340
+    - - 163
+      - 337.2
+  - - Visible thumb slide length
+    - - 130
+      - 291
+    - - 133
+      - 358
   photo: PXL_20261119_134702730.jpg
   recipe: knife
   reference_length_mm: 165
@@ -923,6 +963,574 @@ parameters:
   - - 142.7
     - 409.7
   trace_divisor: 8
+  traces:
+  - bevel_mm: 1.6
+    bottom_mm: 0.4
+    depth_mm: 10.8
+    material: charcoal
+    name: Closed charcoal housing
+    points:
+    - - 97.5
+      - 72
+    - - 99
+      - 68.5
+    - - 107
+      - 62
+    - - 112
+      - 60
+    - - 115
+      - 60.3
+    - - 128
+      - 67
+    - - 146.8
+      - 80.5
+    - - 159.4
+      - 291
+    - - 155
+      - 292
+    - - 104
+      - 266
+    - - 97.5
+      - 261.6
+    - - 100
+      - 234
+    - - 99
+      - 171
+    primitive: sheet
+  - bevel_mm: 1.5
+    bottom_mm: 0
+    depth_mm: 11.6
+    material: yellow
+    name: Yellow rear housing
+    points:
+    - - 97.5
+      - 260.5
+    - - 113
+      - 265
+    - - 117
+      - 267
+    - - 146
+      - 281
+    - - 159.5
+      - 291
+    - - 163.5
+      - 354
+    - - 163
+      - 367
+    - - 161
+      - 380
+    - - 157
+      - 392
+    - - 151
+      - 404.5
+    - - 147
+      - 408
+    - - 143
+      - 409.5
+    - - 138
+      - 409
+    - - 129
+      - 405
+    - - 116
+      - 397
+    - - 108
+      - 389
+    - - 102.5
+      - 381
+    - - 100.5
+      - 373
+    primitive: sheet
+  - bottom_mm: 11.05
+    depth_mm: 0.95
+    material: dark inset
+    name: Dark slider bed
+    points:
+    - - 117
+      - 120
+    - - 118
+      - 116
+    - - 121.5
+      - 113.5
+    - - 126
+      - 114
+    - - 130.5
+      - 117.5
+    - - 136
+      - 218
+    - - 142.5
+      - 280
+    - - 147.5
+      - 342
+    - - 147
+      - 348
+    - - 144
+      - 353
+    - - 139
+      - 357
+    - - 130
+      - 359
+    - - 122
+      - 356
+    - - 117
+      - 350
+    - - 114.5
+      - 343
+    - - 113.7
+      - 261
+    primitive: sheet
+  - bottom_mm: 11.85
+    depth_mm: 0.3
+    material: ground steel
+    name: Grey face inset
+    points:
+    - - 118
+      - 120
+    - - 122
+      - 117.8
+    - - 127.6
+      - 119
+    - - 135
+      - 263
+    - - 119
+      - 262
+    primitive: sheet
+  - bottom_mm: 11
+    depth_mm: 0.32
+    material: dark inset
+    name: Moulded nameplate
+    points:
+    - - 118.8
+      - 75
+    - - 126.6
+      - 74.6
+    - - 128.3
+      - 109.6
+    - - 120.5
+      - 110
+    primitive: sheet
+  - bottom_mm: 11.28
+    depth_mm: 0.21
+    material: charcoal
+    name: Mark S
+    paths:
+    - - - 125.5
+        - 80.0
+      - - 125.5
+        - 77.0
+      - - 123.25
+        - 77.0
+      - - 123.25
+        - 80.0
+      - - 121.0
+        - 80.0
+      - - 121.0
+        - 77.0
+    primitive: stroke
+    width_mm: 0.32
+  - bottom_mm: 11.28
+    depth_mm: 0.21
+    material: charcoal
+    name: Mark T
+    paths:
+    - - - 125.72
+        - 81.45
+      - - 125.72
+        - 84.45
+    - - - 125.72
+        - 82.95
+      - - 121.22
+        - 82.95
+    primitive: stroke
+    width_mm: 0.32
+  - bottom_mm: 11.28
+    depth_mm: 0.21
+    material: charcoal
+    name: Mark A
+    paths:
+    - - - 121.44
+        - 85.9
+      - - 125.94
+        - 87.25
+      - - 125.94
+        - 87.55000000000001
+      - - 121.44
+        - 88.9
+    - - - 123.33
+        - 86.56
+      - - 123.33
+        - 88.24000000000001
+    primitive: stroke
+    width_mm: 0.32
+  - bottom_mm: 11.28
+    depth_mm: 0.21
+    material: charcoal
+    name: Mark N
+    paths:
+    - - - 121.66
+        - 90.35
+      - - 126.16
+        - 90.35
+      - - 121.66
+        - 93.35
+      - - 126.16
+        - 93.35
+    primitive: stroke
+    width_mm: 0.32
+  - bottom_mm: 11.28
+    depth_mm: 0.21
+    material: charcoal
+    name: Mark L
+    paths:
+    - - - 126.38
+        - 94.8
+      - - 121.88
+        - 94.8
+      - - 121.88
+        - 97.8
+    primitive: stroke
+    width_mm: 0.32
+  - bottom_mm: 11.28
+    depth_mm: 0.21
+    material: charcoal
+    name: Mark E
+    paths:
+    - - - 126.6
+        - 102.25
+      - - 126.6
+        - 99.25
+      - - 122.1
+        - 99.25
+      - - 122.1
+        - 102.25
+    - - - 124.44
+        - 99.25
+      - - 124.44
+        - 101.74
+    primitive: stroke
+    width_mm: 0.32
+  - bottom_mm: 11.28
+    depth_mm: 0.21
+    material: charcoal
+    name: Mark Y
+    paths:
+    - - - 126.82
+        - 103.7
+      - - 124.57
+        - 105.2
+      - - 126.82
+        - 106.7
+    - - - 124.57
+        - 105.2
+      - - 122.32
+        - 105.2
+    primitive: stroke
+    width_mm: 0.32
+  - bottom_mm: 10.7
+    centre:
+    - 116.4
+    - 160.0
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 1-1
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 133.4
+    - 161.1
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 1-2
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 116.87
+    - 170.5
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 2-1
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 133.87
+    - 171.6
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 2-2
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 117.34
+    - 181.0
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 3-1
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 134.34
+    - 182.1
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 3-2
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 117.81
+    - 191.5
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 4-1
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 134.81
+    - 192.6
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 4-2
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 118.28
+    - 202.0
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 5-1
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 135.28
+    - 203.1
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 5-2
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 118.75
+    - 212.5
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 6-1
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 135.75
+    - 213.6
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 6-2
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 119.22
+    - 223.0
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 7-1
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 136.22
+    - 224.1
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 7-2
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 119.69000000000001
+    - 233.5
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 8-1
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 136.69
+    - 234.6
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 8-2
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 120.16000000000001
+    - 244.0
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 9-1
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 137.16000000000003
+    - 245.1
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 9-2
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 120.63000000000001
+    - 254.5
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 10-1
+    primitive: pin
+  - bottom_mm: 10.7
+    centre:
+    - 137.63
+    - 255.6
+    depth_mm: 0.64
+    diameter_mm: 2.4
+    material: dark inset
+    name: Side scallop 10-2
+    primitive: pin
+  - bottom_mm: 11.8
+    depth_mm: 2.5
+    material: yellow
+    name: Yellow thumb slide
+    points:
+    - - 124
+      - 297
+    - - 125
+      - 293
+    - - 129
+      - 291
+    - - 133
+      - 292
+    - - 136
+      - 295
+    - - 139
+      - 354
+    - - 137.5
+      - 357.5
+    - - 130
+      - 358.4
+    - - 126
+      - 357
+    - - 125
+      - 350
+    primitive: sheet
+  - bottom_mm: 14.0
+    depth_mm: 1.0
+    material: yellow
+    name: Thumb slide rib 1
+    path:
+    - - 125.0
+      - 302.0
+    - - 135.8
+      - 301.55
+    primitive: stroke
+    width_mm: 1.0
+  - bottom_mm: 14.0
+    depth_mm: 1.0
+    material: yellow
+    name: Thumb slide rib 2
+    path:
+    - - 125.4
+      - 311.3
+    - - 136.20000000000002
+      - 310.85
+    primitive: stroke
+    width_mm: 1.0
+  - bottom_mm: 14.0
+    depth_mm: 1.0
+    material: yellow
+    name: Thumb slide rib 3
+    path:
+    - - 125.8
+      - 320.6
+    - - 136.6
+      - 320.15000000000003
+    primitive: stroke
+    width_mm: 1.0
+  - bottom_mm: 14.0
+    depth_mm: 1.0
+    material: yellow
+    name: Thumb slide rib 4
+    path:
+    - - 126.2
+      - 329.9
+    - - 137.0
+      - 329.45
+    primitive: stroke
+    width_mm: 1.0
+  - bottom_mm: 14.0
+    depth_mm: 1.0
+    material: yellow
+    name: Thumb slide rib 5
+    path:
+    - - 126.6
+      - 339.2
+    - - 137.4
+      - 338.75
+    primitive: stroke
+    width_mm: 1.0
+  - bottom_mm: 14.0
+    depth_mm: 1.0
+    material: yellow
+    name: Thumb slide rib 6
+    path:
+    - - 127.0
+      - 348.5
+    - - 137.8
+      - 348.05
+    primitive: stroke
+    width_mm: 1.0
+  - bottom_mm: 11.4
+    depth_mm: 1.2
+    material: yellow
+    name: Rear cap rib 1
+    path:
+    - - 125
+      - 368
+    - - 142
+      - 374.5
+    primitive: stroke
+    width_mm: 1.3
+  - bottom_mm: 11.4
+    depth_mm: 1.2
+    material: yellow
+    name: Rear cap rib 2
+    path:
+    - - 125
+      - 375
+    - - 142
+      - 381.5
+    primitive: stroke
+    width_mm: 1.3
+  - bottom_mm: 11.4
+    depth_mm: 1.2
+    material: yellow
+    name: Rear cap rib 3
+    path:
+    - - 125
+      - 382
+    - - 142
+      - 388.5
+    primitive: stroke
+    width_mm: 1.3
+print_title: Closed utility knife, 17 mm
 sources:
 - supports: Upstream tool naming and clearance geometry used in the holder migration.
   title: OOBB v4 tool shapes
@@ -950,4 +1558,5 @@ id: tool_knife_craft_17_mm_black_exacto_style
 directory: parts/tool_knife_craft_17_mm_black_exacto_style
 md5: 3ed7d22b2fe767aa640e0ad35fbcb6b1
 md5_6: 3ed7d2
-md5_6_alpha: 2g9ua
+md5_6_alpha: 2g9uad
+md5_6_alpha_legacy: 2g9ua

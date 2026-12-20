@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Sharpie-style felt-tip pen, 13 × 137 mm
 
-[Tool catalogue](../../README.md) / [stationery](../../navigation_oomp/stationery/) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style/working.yaml) / [stationery](../../navigation_oomp/stationery/) / [felt tip pen](../../navigation_oomp/stationery/felt_tip_pen/)
 
 `stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style`
 
@@ -24,7 +24,7 @@
 
 ## Drawings and views
 
-[Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Sharpie-style felt-tip pen, 13 × 137 mm](working.svg)
 

@@ -1,9 +1,15 @@
 <!-- oomp-tools:start -->
 # OOMP tool catalogue
 
-Workshop tools and stationery with dimension drawings, editable OpenSCAD and exchange models. Part pages link to matching OOBB part holder v5 layouts where available.
+Workshop tools, batteries, chargers and stationery. Part pages include sourcing, drawings, models and matching OOBB part holder v5 layouts where available.
 
-[Build and edit the catalogue](BUILD.md) · [Source files](source_file/tool_references/)
+[Build guide](BUILD.md) · [Tool definitions](config/part_details/) · [Helper gallery](helper/documentation.md) · [Source files](source_file/tool_references/)
+
+[Drawing and render contact sheets (PDF)](output/pdf/tool_contact_sheets.pdf) · [Overview images](output/pdf/)
+
+Example outputs for the Draper stapler · [A4 sheet](parts/tool_stapler_draper_8692/working_a4.svg) · [1:1 outline](parts/tool_stapler_draper_8692/outline.svg) · [Drawer label](parts/tool_stapler_draper_8692/label_drawer.svg)
+
+[Cordless tools, battery sizes and charger](parts/CORDLESS_TOOL_TAXONOMY.md)
 
 ## Blender renders
 
@@ -105,7 +111,7 @@ The illustrated booklets show the printed holders and how the tools fit into the
 
 ## Catalogue
 
-39 tool records cover 72 holder layouts. Browse by [OOMP taxonomy](navigation_oomp/README.md) or [holder layout](HOLDERS.md).
+56 tool records cover 72 holder layouts. Browse by [OOMP taxonomy](navigation_oomp/README.md) or [holder layout](HOLDERS.md).
 
 | Tool | Geometry |
 | --- | --- |
@@ -116,6 +122,20 @@ The illustrated booklets show the printed holders and how the tools fit into the
 | [Thick patterned marker](parts/stationery_felt_tip_pen_thick_patterned/README.md) | Holder clearance profile |
 | [Sharpie standard-tip marker, 13 × 137 mm](parts/stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie/README.md) | External tool reference |
 | [Medium Prit glue stick](parts/stationery_glue_stick_medium_prit_style/README.md) | External tool reference |
+| [DeWalt DCB1104-GB XR 4 A UK charger](parts/tool_battery_charger_dewalt_xr_4_amp_dewalt_dcb1104_gb/README.md) | Catalogue record |
+| [DeWalt DCB546 XR FLEXVOLT battery, 6 Ah at 18 V / 2 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_6_amp_hour_dewalt_dcb546/README.md) | Catalogue record |
+| [DeWalt DCB547 XR FLEXVOLT battery, 9 Ah at 18 V / 3 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_9_amp_hour_dewalt_dcb547/README.md) | Catalogue record |
+| [DeWalt DCB548 XR FLEXVOLT battery, 12 Ah at 18 V / 4 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/README.md) | Catalogue record |
+| [DeWalt DCB185 XR battery, 1.3 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_3_amp_hour_dewalt_dcb185/README.md) | Catalogue record |
+| [DeWalt DCB181 XR battery, 1.5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_5_amp_hour_dewalt_dcb181/README.md) | Catalogue record |
+| [DeWalt DCBP034 XR POWERSTACK battery, 1.7 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034/README.md) | Catalogue record |
+| [DeWalt DCB183 XR battery, 2 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_2_amp_hour_dewalt_dcb183/README.md) | Catalogue record |
+| [DeWalt DCB187 XR battery, 3 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_3_amp_hour_dewalt_dcb187/README.md) | Catalogue record |
+| [DeWalt DCBP318 XR POWERSTACK battery, 3.5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_3_5_amp_hour_powerstack_dewalt_dcbp318/README.md) | Catalogue record |
+| [DeWalt DCB182 XR battery, 4 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/README.md) | Catalogue record |
+| [DeWalt DCB184 XR battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/README.md) | Catalogue record |
+| [DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/README.md) | Catalogue record |
+| [DeWalt DCD778 18 V XR combi drill](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) | Catalogue record |
 | [TDPB M3 drill cleaner](parts/tool_drill_cleaner_m3_tdpb/README.md) | Holder clearance profile |
 | [TDPB M6 drill cleaner](parts/tool_drill_cleaner_m6_tdpb/README.md) | Holder clearance profile |
 | [1.5 mm metric hex key](parts/tool_hex_key_1_5_mm/README.md) | External tool reference |
@@ -124,6 +144,8 @@ The illustrated booklets show the printed holders and how the tools fit into the
 | [3 mm metric hex key](parts/tool_hex_key_3_mm/README.md) | External tool reference |
 | [4 mm metric hex key](parts/tool_hex_key_4_mm/README.md) | External tool reference |
 | [5 mm metric hex key](parts/tool_hex_key_5_mm/README.md) | External tool reference |
+| [DeWalt DCF787 18 V XR impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/README.md) | Catalogue record |
+| [DeWalt DCF85M 18 V XR McLaren impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/README.md) | Catalogue record |
 | [Closed utility knife, 17 mm](parts/tool_knife_craft_17_mm_black_exacto_style/README.md) | Photo-based tool model |
 | [Utility knife, 17 mm blade](parts/tool_knife_utility_17_mm_blade/README.md) | Holder clearance profile |
 | [OLFA DC-3 blade disposal can](parts/tool_knife_utility_blade_disposal_can_olfa_dc_3/README.md) | External tool reference |
@@ -132,6 +154,7 @@ The illustrated booklets show the printed holders and how the tools fit into the
 | [TDPB nozzle changer](parts/tool_nozzle_changer_tdpb/README.md) | Holder clearance profile |
 | [Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/README.md) | Bounding box, 75 × 180 × 22 mm |
 | [Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | Photo-based tool model |
+| [Geebood FK-XBJ cordless trim router (provisional)](parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/README.md) | Catalogue record |
 | [Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) | External tool reference |
 | [Picquic Teeny Turner precision multi-driver](parts/tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic/README.md) | External tool reference |
 | [Tall precision hex screwdriver, 1.5 × 60 mm](parts/tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001/README.md) | External tool reference |

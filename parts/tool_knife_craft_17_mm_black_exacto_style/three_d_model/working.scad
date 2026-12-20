@@ -1,4 +1,4 @@
-// Black Exacto-style craft knife, 17 mm
+// Closed utility knife, 17 mm
 // Closed exterior based on the photo and a provisional 165 mm STANLEY 0-10-151 reference. The 17 mm OOMP label is retained. Size variant awaits measurement.
 // Units: mm
 $fn = 64;

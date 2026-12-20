@@ -1,0 +1,22 @@
+title: Holder pocket
+use: Draw the separate pocket for a tool with an external model.
+avoid: no holder pocket has been resolved.
+result: Orthographic clearance SVG.
+inputs:
+  part:
+    type: mapping
+    description: Resolved OOMP record with title, ID and millimetre segments.
+match:
+  fields:
+    clearance_style: [holder_profile]
+dependencies:
+- tool_model.py
+- working_photo_tools.py
+- helper/three_d/primitives.py
+- helper/dimension/projection.py
+- helper/dimension/tool_orthographic/sheet.py
+- helper/dimension/a4.py
+- helper/dimension/oomlout-LOGO-unshaded-vector.svg
+- oomp_labels.py
+- bip_39_wordlist.txt
+- helper/dimension/tool_orthographic/working.py

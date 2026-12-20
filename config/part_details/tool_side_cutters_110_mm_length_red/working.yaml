@@ -1,0 +1,200 @@
+key: tool_side_cutters_generic_110_mm_red
+taxonomy_1: tool
+taxonomy_2: side_cutters
+taxonomy_5: 110_mm_length
+taxonomy_6: red
+model_kind: photo_reference
+model_note: Open-pose photo trace with a provisional 110 mm closed-length reference (Rapid SA-706 RED). Grip
+  thickness is estimated.
+parameters:
+  recipe: cutters
+  photo: PXL_20261119_134714181.jpg
+  trace_divisor: 8
+  reference_length_mm: 110
+  scale_path_px:
+    - [280.9, 256.8]
+    - [287, 215]
+    - [352.2, 34.6]
+  axis_px: [-0.03, -1]
+  traces:
+    - primitive: sheet
+      name: Left jaw and right tang
+      material: ground steel
+      bottom_mm: 3
+      depth_mm: 2.7
+      points:
+        - [280.9, 256.8]
+        - [273, 235]
+        - [274, 222]
+        - [272, 206]
+        - [278, 191]
+        - [302, 160]
+        - [315, 168]
+        - [307, 185]
+        - [300, 204]
+        - [296, 226]
+        - [286, 230]
+        - [282, 236]
+    - primitive: sheet
+      name: Right jaw and left tang
+      material: bright steel
+      bottom_mm: 5.4
+      depth_mm: 2.6
+      points:
+        - [297.8, 255.5]
+        - [292, 232]
+        - [288, 228]
+        - [279, 228]
+        - [275, 224]
+        - [269, 202]
+        - [261, 189]
+        - [253, 183]
+        - [261, 164]
+        - [273, 173]
+        - [284, 184]
+        - [293, 198]
+        - [298, 211]
+        - [302, 231]
+        - [301, 243]
+    - primitive: pin
+      name: Pivot
+      material: ground steel
+      centre: [287, 215]
+      diameter_mm: 7
+      bottom_mm: 7.8
+    - primitive: sheet
+      name: Wire guard plate
+      material: ground steel
+      bottom_mm: 7.8
+      depth_mm: 0.9
+      points:
+        - [261, 188]
+        - [275, 181]
+        - [284, 196]
+        - [269, 203]
+    - primitive: stroke
+      name: Folded wire guard
+      material: bright steel
+      bottom_mm: 5.2
+      width_mm: 0.8
+      path:
+        - [267, 190]
+        - [280, 214]
+        - [292, 230]
+        - [307, 251]
+    - primitive: stroke
+      name: Loop spring and legs
+      material: bright steel
+      bottom_mm: 5.5
+      width_mm: 0.75
+      path:
+        - [266, 180]
+        - [278.5, 155.4]
+        - [278.7, 155.4]
+        - [278.7768588783871, 154.6196387119355]
+        - [279.0044818699548, 153.86926627053964]
+        - [279.3741215507898, 153.1777190679216]
+        - [279.8715728752538, 152.57157287525382]
+        - [280.47771906792156, 152.0741215507898]
+        - [281.16926627053965, 151.70448186995486]
+        - [281.9196387119355, 151.47685887838708]
+        - [282.7, 151.4]
+        - [283.4803612880645, 151.47685887838708]
+        - [284.2307337294603, 151.70448186995486]
+        - [284.9222809320784, 152.0741215507898]
+        - [285.5284271247462, 152.57157287525382]
+        - [286.02587844921015, 153.1777190679216]
+        - [286.39551813004516, 153.86926627053964]
+        - [286.6231411216129, 154.6196387119355]
+        - [286.7, 155.4]
+        - [286.6231411216129, 156.18036128806452]
+        - [286.39551813004516, 156.93073372946037]
+        - [286.02587844921015, 157.6222809320784]
+        - [285.5284271247462, 158.2284271247462]
+        - [284.9222809320784, 158.7258784492102]
+        - [284.2307337294603, 159.09551813004515]
+        - [283.4803612880645, 159.32314112161293]
+        - [282.7, 159.4]
+        - [281.9196387119355, 159.32314112161293]
+        - [281.16926627053965, 159.09551813004515]
+        - [280.47771906792156, 158.7258784492102]
+        - [279.8715728752538, 158.2284271247462]
+        - [279.3741215507898, 157.6222809320784]
+        - [279.0044818699548, 156.93073372946037]
+        - [278.7768588783871, 156.18036128806452]
+        - [278.7, 155.4]
+        - [283, 151.5]
+        - [286.5, 153.8]
+        - [301.5, 175]
+    - primitive: sleeve
+      name: Left red grip
+      material: red vinyl
+      thickness_mm: 10
+      stations:
+        - [253.5, 187.5, 2]
+        - [253.5, 184, 11]
+        - [252, 175, 25]
+        - [250, 164, 31]
+        - [242, 152, 30]
+        - [231, 135, 27]
+        - [221, 114, 26]
+        - [213, 91, 25]
+        - [207.5, 66, 24]
+        - [205, 55, 22]
+        - [204, 50, 15]
+        - [203.5, 47.3, 3]
+    - primitive: sleeve
+      name: Right red grip
+      material: red vinyl
+      thickness_mm: 10
+      stations:
+        - [319, 181.7, 2]
+        - [318, 178, 12]
+        - [317, 170, 26]
+        - [317.5, 157, 31]
+        - [324, 140, 30]
+        - [331, 123, 29]
+        - [338, 102, 28]
+        - [344, 79, 27]
+        - [349, 51, 26]
+        - [350, 41, 22]
+        - [351, 36.5, 13]
+        - [352, 34.7, 3]
+  features:
+    - - Jaw tip to pivot centre
+      - [280.9, 256.8]
+      - [287, 215]
+    - - Distance between the two jaw tips
+      - [280.9, 256.8]
+      - [297.8, 255.5]
+    - - Pivot head diameter
+      - [278.8, 215]
+      - [295.4, 215]
+    - - Left grip width near its heel
+      - [193.5, 62]
+      - [217.2, 59]
+  checks: Measure the closed overall length and the thickness across a red grip. The photo shows the folded
+    wire guard and the loop spring on different levels.
+title: Red side cutters, 110 mm
+holder_required: true
+print_title: Red side cutters, 110 mm
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/photo_reference
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: true
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Side Cutters
+  primary: Red side cutters
+  details:
+  - 110 mm
+  - Photo reference

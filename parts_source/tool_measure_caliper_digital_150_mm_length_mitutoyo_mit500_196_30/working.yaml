@@ -1,8 +1,20 @@
+clearance_style: holder_profile
 distributors:
 - name: Amazon UK
   part_number: B00IG46NL2
   source: Archived OOMP record
   url: https://www.amazon.co.uk/gp/product/B00IG46NL2
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: false
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/caliper
 holder_profile:
 - h: 16
   points:
@@ -23,12 +35,21 @@ holder_profile:
   - 0
   - 0
   shape: polygon
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_caliper_mitutoyo_500_196_30_1_place_7x6x18
   layout: 1_place
   quantity: 1
   source_id: tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30
 key: tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30
+label_details:
+  details:
+  - 150 mm
+  - MIT500-196-30
+  heading: TOOL
+  package: Measure
+  primary: Mitutoyo caliper
+  size: 3x2
 legacy_id: tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30
 model_kind: caliper
 model_note: Closed caliper. Overall length, beam width and outside jaw length follow
@@ -154,6 +175,7 @@ parameters:
   beam_width_mm: 16
   outside_jaw_mm: 40
   overall_length_mm: 233
+print_title: Mitutoyo caliper, 150 mm
 sources:
 - file: mitutoyo_aos.pdf
   part_file: datasheet.pdf

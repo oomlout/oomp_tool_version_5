@@ -1,0 +1,35 @@
+key: tool_marker_sharpie
+taxonomy_1: stationery
+taxonomy_2: felt_tip_pen
+taxonomy_3: sharpie_standard_tip_style
+taxonomy_5: 13_mm_diameter_137_mm_length
+taxonomy_14: sharpie
+title: Sharpie standard-tip marker, 13 × 137 mm
+legacy_id: stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie
+model_kind: marker
+parameters:
+  diameter_mm: 13
+  length_mm: 137
+model_note: The standard-tip OOMP record matches the branded v4 profile in diameter and length. Cap and barrel
+  split are illustrative.
+holder_required: true
+print_title: Sharpie marker, 13 × 137 mm
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/marker
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: STATIONERY
+  package: Felt Tip Pen
+  primary: Sharpie marker
+  details:
+  - 13 × 137 mm

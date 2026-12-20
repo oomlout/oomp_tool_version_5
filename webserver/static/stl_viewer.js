@@ -1,15 +1,23 @@
-import * as THREE from "three";
-import { STLLoader } from "three/addons/loaders/STLLoader.js";
-import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+// Ordinary listing and image requests need no third-party scripts.
+async function loadModules() {
+  const [THREE, { STLLoader }, { OrbitControls }] = await Promise.all([
+    import("three"),
+    import("three/addons/loaders/STLLoader.js"),
+    import("three/addons/controls/OrbitControls.js"),
+  ]);
+  return { THREE, STLLoader, OrbitControls };
+}
 
-function createViewer(canvas) {
+function createViewer(canvas, { THREE, STLLoader, OrbitControls }) {
   const width = canvas.clientWidth || 480;
   const height = canvas.clientHeight || 360;
 
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
   renderer.setPixelRatio(window.devicePixelRatio);
   renderer.setSize(width, height, false);
-  renderer.setClearColor(0xffffff);
+  const theme = getComputedStyle(canvas);
+  const color = (token) => theme.getPropertyValue(token).trim();
+  renderer.setClearColor(color("--surface-panel"));
 
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(45, width / height, 0.01, 10000);
@@ -54,14 +62,14 @@ function createViewer(canvas) {
         controls.update();
 
         const material = new THREE.MeshLambertMaterial({
-          color: 0xb2d44e,
+          color: color("--accent-primary"),
         });
         scene.add(new THREE.Mesh(geometry, material));
 
         // Edge highlight overlay
         const edges = new THREE.EdgesGeometry(geometry, 20);
         const lineMat = new THREE.LineBasicMaterial({
-          color: 0x7aaa18,
+          color: color("--accent-deep"),
           transparent: true,
           opacity: 0.45,
         });
@@ -119,37 +127,37 @@ function createViewer(canvas) {
 }
 
 // ── Inline page viewers (canvas[data-stl-url]) ───────────────────────────────
+async function showInline(canvas) {
+  const viewer = createViewer(canvas, await loadModules());
+  viewer.loadSTL(canvas.dataset.stlUrl);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("canvas[data-stl-url]").forEach((canvas) => {
     // Popover canvases are inside display:none parents — init lazily on first visibility
     const isPopover = canvas.classList.contains("stl-viewer--popover");
     if (isPopover) {
-      let viewer = null;
       const trigger = canvas.closest(".file-list__link--stl");
       if (trigger) {
-        trigger.addEventListener("mouseenter", () => {
-          if (viewer) return;
-          viewer = createViewer(canvas);
-          viewer.loadSTL(canvas.dataset.stlUrl);
-        }, { once: true });
+        trigger.addEventListener("mouseenter", () => showInline(canvas), { once: true });
       }
     } else {
-      const viewer = createViewer(canvas);
-      viewer.loadSTL(canvas.dataset.stlUrl);
+      showInline(canvas);
     }
   });
 });
 
 // ── Modal viewer API ──────────────────────────────────────────────────────────
 let _modalViewer = null;
+let mountId = 0;
 
 window.STLViewerModal = {
-  mount(canvas, url) {
-    if (_modalViewer) {
-      _modalViewer.dispose();
-      _modalViewer = null;
-    }
-    _modalViewer = createViewer(canvas);
+  async mount(canvas, url) {
+    this.unmount();
+    const id = mountId;
+    const modules = await loadModules();
+    if (id !== mountId) return;
+    _modalViewer = createViewer(canvas, modules);
     _modalViewer.loadSTL(url);
     // Force a resize after the browser has painted the now-visible canvas
     requestAnimationFrame(() => {
@@ -163,6 +171,7 @@ window.STLViewerModal = {
     });
   },
   unmount() {
+    mountId += 1;
     if (_modalViewer) {
       _modalViewer.dispose();
       _modalViewer = null;

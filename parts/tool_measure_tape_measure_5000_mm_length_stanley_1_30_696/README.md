@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Stanley 1-30-696 tape measure, 5 m
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [measure](../../navigation_oomp/tool/measure/) / [tape measure](../../navigation_oomp/tool/measure/tape_measure/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/working.yaml) / [tool](../../navigation_oomp/tool/) / [measure](../../navigation_oomp/tool/measure/) / [tape measure](../../navigation_oomp/tool/measure/tape_measure/)
 
 `tool_measure_tape_measure_5000_mm_length_stanley_1_30_696`
 
@@ -28,7 +28,7 @@
 
 ## Drawings and views
 
-[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Stanley 1-30-696 tape measure, 5 m](working.svg)
 

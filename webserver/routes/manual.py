@@ -4,6 +4,10 @@ from pathlib import Path
 
 from flask import Blueprint, current_app, flash, redirect, render_template, request, url_for
 
+import yaml
+import part_details
+from webserver.services import tool_definitions
+from webserver.services.request_security import valid_csrf
 from webserver.presentation import build_form_values, select_family
 from webserver.services import config_form, source_writer
 
@@ -25,12 +29,14 @@ def add_item():
     if request.method == "POST":
         submitted = request.form.to_dict()
         try:
-            result = source_writer.write_manual_entry(
-                Path(current_app.config["MANUAL_QUEUE_PATH"]),
-                submitted,
-                family_config,
-            )
-        except source_writer.ValidationError as exc:
+            values = source_writer.build_form_response(submitted, family_config)
+            root = Path(current_app.config["REPO_ROOT"])
+            if selected_slug in ("tool", "battery", "charger"):
+                if not valid_csrf():
+                    raise source_writer.ValidationError("Reload the form before saving.")
+                values = tool_definitions.prepare(selected_slug, values, submitted)
+            target = part_details.create_definition(root, values)
+        except (ValueError, TypeError, ArithmeticError, yaml.YAMLError) as exc:
             flash(str(exc), "error")
             form_values = build_form_values(family_config, submitted)
             return render_template(
@@ -38,12 +44,13 @@ def add_item():
                 family_slug=selected_slug,
                 family_config=family_config,
                 families=families,
+                model_choices=tool_definitions.model_choices() if selected_slug == "tool" else {},
                 form_values=form_values,
                 image_viewer_enabled=False,
             )
 
         flash(
-            f"Recorded manual entry #{result['entry_count']} in {result['target_file']}.",
+            f"Created {target.relative_to(root).as_posix()}. Run generation to build the part.",
             "success",
         )
         return redirect(url_for("manual.add_item", family=selected_slug))
@@ -54,6 +61,7 @@ def add_item():
         family_slug=selected_slug,
         family_config=family_config,
         families=families,
+        model_choices=tool_definitions.model_choices() if selected_slug == "tool" else {},
         form_values=form_values,
         image_viewer_enabled=False,
     )

@@ -1,4 +1,16 @@
+clearance_style: holder_profile
 distributors: []
+drawing_outputs:
+  a4: true
+  holder_profile: true
+  label: true
+  outline: true
+  photo: false
+  standalone: true
+helpers:
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+  three_d: three_d/long_driver_bit
 holder_profile:
 - h: 100
   pos:
@@ -11,6 +23,7 @@ holder_profile:
   - 0
   - 0
   shape: cylinder
+holder_required: true
 holders:
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x2x12
   layout: 7_place
@@ -73,6 +86,12 @@ holders:
   quantity: 53
   source_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48
 key: quarter_inch
+label_details:
+  details: []
+  heading: TOOL
+  package: Screwdriver
+  primary: Quarter-inch drive bit
+  size: 3x2
 model_kind: long_driver_bit
 model_note: Representative Wera 851/4 Z PH2 bit, 89 mm long with a quarter-inch drive.
   The tapered tip is simplified and its length and end diameter are estimated.
@@ -125,6 +144,7 @@ parameters:
   length_mm: 89
   tip_diameter_mm: 3.2
   tip_length_mm: 8
+print_title: Quarter-inch drive bit
 sources:
 - file: wera_05059775001.pdf
   part_file: datasheet.pdf

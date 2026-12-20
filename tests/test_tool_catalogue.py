@@ -33,6 +33,57 @@ def test_numbered_taxonomy_and_catalogue_ids():
         assert found == set(declared)
 
 
+def test_cordless_populate_and_publication(tmp_path):
+    options = {
+        "root": tmp_path,
+        "reference_root": ROOT / "source_file/tool_references",
+        "filter": "dewalt",
+    }
+    working.main(**options)
+    parts = {}
+    guide = (tmp_path / "parts/CORDLESS_TOOL_TAXONOMY.md").read_text(encoding="utf-8")
+    for folder, part in records(**options):
+        assert part["id"] == part["oomp_id"] == folder.name
+        assert (tmp_path / "parts_source" / folder.name / "working.yaml").is_file()
+        assert f"({folder.name}/README.md)" in guide
+        assert (folder / "README.md").is_file()
+        assert not part["holders"]
+        assert not part["oobb_details"]["run_scad"]
+        assert not (folder / "working.svg").exists()
+        assert {path.name for path in folder.iterdir()} == {"README.md", "working.yaml"}
+        assert "![" not in (folder / "README.md").read_text(encoding="utf-8")
+        parts[part["taxonomy_15"]] = part
+
+    expected = {
+        "dcb185": 1.3,
+        "dcb181": 1.5,
+        "dcbp034": 1.7,
+        "dcb183": 2,
+        "dcb187": 3,
+        "dcbp318": 3.5,
+        "dcb182": 4,
+        "dcb184": 5,
+        "dcbp518": 5,
+        "dcb546": 6,
+        "dcb547": 9,
+        "dcb548": 12,
+    }
+    assert set(parts) == set(expected) | {"dcd778", "dcf787", "dcf85m", "fk_xbj", "dcb1104_gb"}
+    for model, capacity in expected.items():
+        pack = parts[model]
+        assert pack["taxonomy_3"] == "pack"
+        assert pack["taxonomy_7"] == ("powerstack" if model.startswith("dcbp") else "")
+        assert pack["specifications"]["capacity_18v_ah"] == capacity
+        if capacity >= 6:
+            assert pack["specifications"]["capacity_54v_ah"] * 3 == capacity
+        assert set(pack["battery_platforms"]) <= set(parts["dcb1104_gb"]["battery_platforms"])
+    assert parts["dcb1104_gb"]["taxonomy_5"] == "4_amp"
+    assert parts["fk_xbj"]["taxonomy_14"] == "geebood"
+    assert "battery_platforms" not in parts["fk_xbj"]
+    for model in ("dcd778", "dcf787"):
+        assert parts[model]["legacy_id"] == parts[model]["id"]
+
+
 def test_pliers_branches_and_stanley_dimensions():
     pliers = {p["taxonomy_3"]: (folder, p) for folder, p in records(filter="tool_pliers_")}
     for subtype in ("needle_nose", "locking"):

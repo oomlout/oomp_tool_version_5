@@ -3,8 +3,11 @@ from copy import deepcopy
 from pathlib import Path
 
 import oomp
+from oomp_labels import alpha_codes
 
 from working_tool_geometry import model_segments
+from working_tool_declarations import definition_root
+from helper._framework.validation import local
 from tool_catalogue import ROOT, cli_options, read_yaml, records, write_file, write_yaml
 
 
@@ -22,6 +25,7 @@ def merge(**kwargs):
 def main(**kwargs):
     root = Path(kwargs.get("root", ROOT))
     reference_root = Path(kwargs.get("reference_root", root / "source_file" / "tool_references"))
+    definitions = definition_root(**kwargs) / "config/part_details"
     options = {
         **kwargs,
         "stage": "parts_source",
@@ -37,6 +41,8 @@ def main(**kwargs):
                          "manufacturer", "part_number") or field.startswith("taxonomy_"):
                 raise ValueError(f"Edit identity field {field} in populate: {source_path.name}")
         part = merge(original=source, updates=manual)
+        if "model_kind" in manual and "run_scad" not in manual.get("oobb_details", {}):
+            part["oobb_details"]["run_scad"] = part["model_kind"] != "catalogue"
         model_fields = {"model_kind", "parameters", "holder_profile"}
         if model_fields.intersection(manual) and "segments" not in manual.get("oobb_details", {}):
             part["oobb_details"]["segments"] = model_segments(**part)
@@ -45,6 +51,7 @@ def main(**kwargs):
             raise ValueError(f"OOMP ID differs from source directory {source_path.name}")
         for field in ("id", "directory", "md5", "md5_6", "md5_6_alpha"):
             part[field] = result[field]
+        part["md5_6_alpha_legacy"], part["md5_6_alpha"] = alpha_codes(part["md5"])
         documents = {}
         for evidence in part["sources"]:
             for field in ("file", "image"):
@@ -54,7 +61,12 @@ def main(**kwargs):
                     if documents.setdefault(destination, filename) != filename:
                         raise ValueError(f"Two sources claim {destination} for {source_path.name}")
         for destination, filename in documents.items():
-            write_file(folder / destination, (reference_root / filename).read_bytes())
+            write_file(local(folder, destination), local(reference_root, filename).read_bytes())
+        for asset in (definitions / source_path.name).glob("*"):
+            if asset.is_file() and asset.suffix.lower() in (".jpg", ".png", ".pdf", ".webp", ".md"):
+                if asset.name in documents or asset.name.lower() == "readme.md" or asset.is_symlink():
+                    raise ValueError(f"Conflicting source asset {asset}")
+                write_file(folder / asset.name, asset.read_bytes())
         write_yaml(folder / "working.yaml", part)
         count += 1
     return count

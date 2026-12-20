@@ -1,0 +1,29 @@
+key: tool_marker_patterned_thicker
+taxonomy_1: stationery
+taxonomy_2: felt_tip_pen
+taxonomy_5: thick
+taxonomy_7: patterned
+title: Thick patterned marker
+model_kind: holder_envelope
+holder_required: true
+model_note: Geometry follows the holder clearance profile. Its dimensions describe the pocket used in the
+  source design. Physical tool dimensions and fit have yet to be measured.
+print_title: Thick patterned marker
+helpers:
+  three_d: three_d/holder_envelope
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: false
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: STATIONERY
+  package: Felt Tip Pen
+  primary: Thick patterned marker
+  details:
+  - Holder profile

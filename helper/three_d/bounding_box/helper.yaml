@@ -1,0 +1,23 @@
+title: Bounding box
+use: Build the bounding box from the supplied dimensions.
+avoid: the supplied dimensions or assumed clearances have not been checked for the intended use.
+result: Millimetre segments for SCAD, mesh export and projection.
+inputs:
+  dimensions_mm:
+    type: array
+    description: Dimensions.
+    unit: mm
+  material:
+    type: string
+    description: Material.
+    default: yellow
+match:
+  fields:
+    model_kind:
+    - box
+dependencies:
+- helper/three_d/primitives.py
+- helper/three_d/preview.py
+- helper/dimension/projection.py
+- working_photo_tools.py
+- tool_model.py

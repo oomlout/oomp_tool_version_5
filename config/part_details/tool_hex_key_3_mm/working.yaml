@@ -1,0 +1,36 @@
+key: hex_key_3
+taxonomy_1: tool
+taxonomy_2: hex_key
+taxonomy_5: 3_mm
+title: 3 mm metric hex key
+model_kind: hex_key
+parameters:
+  across_flats_mm: 3
+  long_arm_mm: 64
+  short_arm_mm: 23
+model_note: The holder specifies the hex size. Arm lengths follow the Wiha 350 short series as a representative
+  example. The holder source leaves the key manufacturer unspecified. The elbow is simplified.
+sources:
+  - title: Wiha 350 short hex key dimensions
+    url: https://digicat.wiha.com/int/en/tools/l-keys/wiha-individual-key/hexagon-socket/l-keys/01126
+    supports: Representative arm lengths by nominal hex size.
+holder_required: true
+print_title: 3 mm metric hex key
+clearance_style: holder_profile
+helpers:
+  three_d: three_d/hex_key
+  dimension: dimension/tool_orthographic
+  label: label/drawer
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  holder_profile: true
+  label: true
+  photo: false
+label_details:
+  size: 3x2
+  heading: TOOL
+  package: Hex Key
+  primary: 3 mm metric hex key
+  details: []

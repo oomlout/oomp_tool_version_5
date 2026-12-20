@@ -1,0 +1,53 @@
+title: Tool orthographic views
+use: Show plan, side and end views of a resolved tool or clearance.
+avoid: manufacturing tolerances are required.
+result: Standalone or landscape A4 SVG.
+inputs:
+  part:
+    type: mapping
+    description: Resolved OOMP record with title, ID and millimetre segments.
+  segments:
+    type: array
+    description: Optional alternative geometry in mm.
+    required: false
+  label:
+    type: string
+    description: Interpretation of the dimensions.
+    default: External tool reference
+  paper:
+    type: string
+    description: Screen layout or landscape A4.
+    choices:
+    - standalone
+    - a4
+    default: standalone
+match:
+  fields:
+    model_kind:
+    - box
+    - caliper
+    - combination_spanner
+    - double_ended_bit
+    - hex_key
+    - holder_envelope
+    - long_driver_bit
+    - marker
+    - olfa_can
+    - open_spanner
+    - photo_reference
+    - picquic_sixpac
+    - pritt_stick
+    - stepped_body
+    - tape_measure
+    - timer_disc
+    - wera
+dependencies:
+- tool_model.py
+- working_photo_tools.py
+- helper/three_d/primitives.py
+- helper/dimension/projection.py
+- helper/dimension/tool_orthographic/sheet.py
+- helper/dimension/a4.py
+- helper/dimension/oomlout-LOGO-unshaded-vector.svg
+- oomp_labels.py
+- bip_39_wordlist.txt

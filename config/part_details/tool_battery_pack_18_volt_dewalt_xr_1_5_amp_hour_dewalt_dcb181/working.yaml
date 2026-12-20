@@ -1,0 +1,24 @@
+key: dewalt_dcb181
+taxonomy_1: tool
+taxonomy_2: battery
+taxonomy_3: pack
+taxonomy_4: 18_volt_dewalt_xr
+taxonomy_5: 1_5_amp_hour
+taxonomy_7: ''
+taxonomy_14: dewalt
+taxonomy_15: dcb181
+title: DeWalt DCB181 XR battery, 1.5 Ah at 18 V
+model_label: DCB181
+source_model: DCB181
+battery_platforms:
+  - 18_volt_dewalt_xr
+specifications:
+  chemistry: lithium_ion
+  capacity_18v_ah: 1.5
+sources:
+  - title: DeWalt UK battery table
+    url: https://service.dewalt.co.uk/i/DEWALT/GLOBALBOM/GB/DCF887/10/Instruction_Manual/EN/DCF887_T1_10_T20_GB__XE_09_2023.pdf#page=4
+    supports: Voltage and capacity in the DCB181 row.
+holder_required: false
+model_kind: catalogue
+model_note: Overall dimensions and holder fit have yet to be measured.

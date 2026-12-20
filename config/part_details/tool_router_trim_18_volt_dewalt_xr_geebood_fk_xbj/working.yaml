@@ -1,0 +1,17 @@
+key: geebood_fk_xbj
+taxonomy_1: tool
+taxonomy_2: router
+taxonomy_3: trim
+taxonomy_4: 18_volt_dewalt_xr
+taxonomy_14: geebood
+taxonomy_15: fk_xbj
+title: Geebood FK-XBJ cordless trim router (provisional)
+model_label: FK-XBJ
+reported_battery_platforms:
+  - 18_volt_dewalt_xr
+identification_status: owner_reported
+note: The owner reports a Geebood FK-XBJ router for DeWalt 18 V XR batteries. Confirm the nameplate, trim-router
+  subtype and battery shoe before relying on the fit.
+holder_required: false
+model_kind: catalogue
+model_note: Overall dimensions and holder fit have yet to be measured.

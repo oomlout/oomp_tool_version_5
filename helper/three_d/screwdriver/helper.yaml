@@ -1,0 +1,46 @@
+title: Precision hex screwdriver
+use: Build the precision hex screwdriver from the supplied dimensions.
+avoid: the supplied dimensions or assumed clearances have not been checked for the intended use.
+result: Millimetre segments for SCAD, mesh export and projection.
+inputs:
+  shaft_diameter_mm:
+    type: number
+    description: Shaft diameter.
+    unit: mm
+    min: 0.001
+  shaft_length_mm:
+    type: number
+    description: Shaft length.
+    unit: mm
+    min: 0.001
+  handle_length_mm:
+    type: number
+    description: Handle length.
+    unit: mm
+    min: 0.001
+  handle_diameter_mm:
+    type: number
+    description: Handle diameter.
+    unit: mm
+    min: 0.001
+  across_flats_mm:
+    type: number
+    description: Across flats.
+    unit: mm
+    min: 0.001
+  tip_length_mm:
+    type: number
+    description: tip length mm
+    unit: mm
+    min: 0.001
+    required: false
+match:
+  fields:
+    model_kind:
+    - wera
+dependencies:
+- helper/three_d/primitives.py
+- helper/three_d/preview.py
+- helper/dimension/projection.py
+- working_photo_tools.py
+- tool_model.py

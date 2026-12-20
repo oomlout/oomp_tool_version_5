@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # Driver bit, 60 mm profile
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [screwdriver](../../navigation_oomp/tool/screwdriver/) / [bit](../../navigation_oomp/tool/screwdriver/bit/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_screwdriver_bit_60_mm_profile/working.yaml) / [tool](../../navigation_oomp/tool/) / [screwdriver](../../navigation_oomp/tool/screwdriver/) / [bit](../../navigation_oomp/tool/screwdriver/bit/)
 
 `tool_screwdriver_bit_60_mm_profile`
 
@@ -26,7 +26,7 @@
 
 ## Drawings and views
 
-[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Holder clearance drawing](holder_profile.svg)
+[Studio render](three_d_model/render.png) · [Top render](three_d_model/render_top.png) · [Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg) · [Holder clearance drawing](holder_profile.svg)
 
 ![Orthographic drawing of Driver bit, 60 mm profile](working.svg)
 

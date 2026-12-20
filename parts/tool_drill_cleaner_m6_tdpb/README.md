@@ -1,7 +1,7 @@
 <!-- oomp-tools:start -->
 # TDPB M6 drill cleaner
 
-[Tool catalogue](../../README.md) / [tool](../../navigation_oomp/tool/) / [drill cleaner](../../navigation_oomp/tool/drill_cleaner/)
+[Tool catalogue](../../README.md) / [Edit source](../../config/part_details/tool_drill_cleaner_m6_tdpb/working.yaml) / [tool](../../navigation_oomp/tool/) / [drill cleaner](../../navigation_oomp/tool/drill_cleaner/)
 
 `tool_drill_cleaner_m6_tdpb`
 
@@ -24,7 +24,7 @@
 
 ## Drawings and views
 
-[Dimension drawing](working.svg)
+[Dimension drawing](working.svg) · [Engineering sheet · A4](working_a4.svg) · [Plan outline · 1:1](outline.svg) · [Drawer label](label_drawer.svg)
 
 ![Orthographic drawing of TDPB M6 drill cleaner](working.svg)
 
