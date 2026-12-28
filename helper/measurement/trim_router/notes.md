@@ -1,1 +1,1 @@
-The diagram intentionally has no scale. Read the six prompts against the physical tool before creating geometry.
+The diagram has no scale. Only owner-measured values are filled in. A blank field needs a physical check, including the metal diameter beneath the pad. The example tests the blank worksheet and the catalogue tests cover publication with the model.

@@ -5,9 +5,9 @@ result: A list of coloured millimetre segments, laid flat for the side silhouett
 inputs:
   housing_profile:
     type: string
-    choices: [standard, compact, single_light]
+    choices: [standard, compact, single_light, one_plus]
     default: standard
-    description: Choose the standard shell, four-screw compact body or round vented housing with a lower light.
+    description: Choose the standard shell, four-screw compact body round vented housing or ONE+ percussion drill.
   plate_code:
     type: string
     description: Optional short model identifier on the single-light identification plate.
@@ -58,7 +58,7 @@ inputs:
     unit: mm
     description: Simplified battery foot length.
     min: 85
-    max: 120
+    max: 135
   grip_shift_mm:
     type: number
     unit: mm
@@ -101,10 +101,87 @@ inputs:
       - [93, 13, 56, 38]
       - [100, 14, 63, 38]
       - [107, 14, 60, 37]
+  heel_mm:
+    type: number
+    unit: mm
+    min: -24
+    max: 35
+    description: Heel offset from the housing rear.
+    required: false
+  socket_offset_mm:
+    type: number
+    unit: mm
+    min: 30
+    max: 42
+    description: Centre of socket from heel.
+    required: false
+  socket_width_mm:
+    type: number
+    unit: mm
+    min: 24
+    max: 34
+    description: Estimated transverse aperture.
+    required: false
+  socket_length_mm:
+    type: number
+    unit: mm
+    min: 30
+    max: 40
+    description: Estimated fore and aft aperture.
+    required: false
+  grip_screws:
+    type: array
+    description: Screw centres as Y, height and outside half width in mm.
+    required: false
+  axis_mm:
+    type: number
+    unit: mm
+    min: 140
+    max: 180
+    description: Drive height.
+    required: false
+  selector_mm:
+    type: number
+    unit: mm
+    min: 65
+    max: 85
+    description: Speed switch centre from rear.
+    required: false
+  clutch_mm:
+    type: number
+    unit: mm
+    min: 112
+    max: 148
+    description: Torque band start.
+    required: false
+  chuck_start_mm:
+    type: number
+    unit: mm
+    min: 140
+    max: 172
+    description: Lime chuck ring start.
+    required: false
+  chuck_diameter_mm:
+    type: number
+    unit: mm
+    min: 39
+    max: 48
+    description: Outer black sleeve.
+    required: false
+  mouth_mm:
+    type: number
+    unit: mm
+    min: 10
+    max: 19
+    description: Visible jaw recess.
+    required: false
 match:
   fields:
     model_kind: [cordless_driver]
 dependencies:
+  - helper/three_d/one_plus.py
+  - helper/three_d/battery_pack/markings.py
+  - helper/three_d/cordless_driver/percussion.py
   - helper/three_d/cordless_driver/lettering.py
   - helper/three_d/cordless_driver/single_light.py
   - helper/three_d/cordless_driver/compact.py

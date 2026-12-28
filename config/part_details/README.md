@@ -12,10 +12,12 @@ The [drill and driver guide](../../DRILL_DRIVER_GUIDE.md) covers reference photo
 - [DCBP034 POWERSTACK](tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034/working.yaml) for a compact pack with a fractional rating
 - [DCB548 FLEXVOLT](tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/working.yaml) for dual-voltage ratings and the [workbench scene](../../BLENDER.md#workbench-scene)
 - [Charger catalogue entry](tool_battery_charger_dewalt_xr_4_amp_dewalt_dcb1104_gb/working.yaml) for identification and sourcing before measurements are available
-- [Trim router](tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/working.yaml) for an unscaled measurement worksheet
+- [Trim router](tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/working.yaml) for measured surfaces, a translucent sole, six photo pairs and a partially filled worksheet
 - [Impact driver](tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/working.yaml) for a hex drive, five Blender views and a review sheet
 - [DCF787 Type 1](tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/working.yaml) for the single lamp, layered side drawing, caliper readings and workshop comparison
 - [Combi drill](tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/working.yaml) for the same body helper with a chuck and torque collar
+- [Ryobi R18PD3](tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3/working.yaml) and [R18GLU](tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu/working.yaml) for a shared socket, separate foot dimensions and optional front and top detail layers
+- [RB18L13](tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13/working.yaml) and [RB18L50](tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50/working.yaml) for a shared post across two case heights
 - [Bounding box](tool_stapler_draper_8692/working.yaml) for a measured X, Y and Z envelope
 - [Photo trace](tool_side_cutters_110_mm_length_red/working.yaml) for measured landmarks, materials and a scale audit
 - [Hex key](tool_hex_key_2_mm/working.yaml) for a parametric model

@@ -21,12 +21,12 @@ header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{
 </style>
 <main><nav><a class="brand" href="../../documentation.html">OOMP tools / Helpers</a>
 <a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
-<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>measurement</small><h1>Trim router measurement worksheet</h1><p>Record an unknown bare trim router before assigning dimensions.</p><p>Avoid when a scaled model or hole pattern is needed.</p>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>measurement</small><h1>Trim router measurement worksheet</h1><p>Record missing measurements on a bare trim router.</p><p>Avoid when a scaled model or hole pattern is needed.</p>
 <strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/measurement/trim_router/working.py</code></a></header>
 <nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
 <a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># measurement/trim_router
 
-Record an unknown bare trim router before assigning dimensions.
+Record missing measurements on a bare trim router.
 
 Avoid when a scaled model or hole pattern is needed.
 
@@ -51,7 +51,7 @@ part:
 
 ## Expected result
 
-A schematic SVG with empty measurement fields.
+A schematic SVG with owner measurements and blanks for unverified dimensions.
 
 ## Parameters
 
@@ -67,16 +67,16 @@ A schematic SVG with empty measurement fields.
 
 Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
-The diagram intentionally has no scale. Read the six prompts against the physical tool before creating geometry.
+The diagram has no scale. Only owner-measured values are filled in. A blank field needs a physical check, including the metal diameter beneath the pad. The example tests the blank worksheet and the catalogue tests cover publication with the model.
 
 ## Local dependencies
 
 No extra local files.
 </pre></nav>
-<section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="Trim router measurement worksheet" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a></div><p>A schematic SVG with empty measurement fields.</p>
+<section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="Trim router measurement worksheet" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a></div><p>A schematic SVG with owner measurements and blanks for unverified dimensions.</p>
 <pre>python action_helper.py example measurement/trim_router
 python action_helper.py test measurement/trim_router</pre></section>
-<section><h2>Parameters</h2><ul><li>part (mapping, required) Catalogue record with a display title.</li></ul><h2>Verification</h2><p>The diagram intentionally has no scale. Read the six prompts against the physical tool before creating geometry.</p></section>
+<section><h2>Parameters</h2><ul><li>part (mapping, required) Catalogue record with a display title.</li></ul><h2>Verification</h2><p>The diagram has no scale. Only owner-measured values are filled in. A blank field needs a physical check, including the metal diameter beneath the pad. The example tests the blank worksheet and the catalogue tests cover publication with the model.</p></section>
 <section id="usage"><h2>Used by</h2><details><summary>1 matches</summary><ul><li><a href="../../../parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/">tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj</a></li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
 const buttons = document.querySelectorAll('[data-mode]');
 let mode = "Helpers";

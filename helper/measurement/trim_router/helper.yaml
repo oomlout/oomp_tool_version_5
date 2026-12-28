@@ -1,7 +1,7 @@
 title: Trim router measurement worksheet
-use: Record an unknown bare trim router before assigning dimensions.
+use: Record missing measurements on a bare trim router.
 avoid: a scaled model or hole pattern is needed.
-result: A schematic SVG with empty measurement fields.
+result: A schematic SVG with owner measurements and blanks for unverified dimensions.
 inputs:
   part:
     type: mapping

@@ -1,0 +1,29 @@
+housing: one plus lime
+accent: charcoal
+plate_code: R18GLU
+body_length_mm: 197
+height_mm: 168
+slope_deg: 7
+head_diameter_mm: 47
+nozzle_diameter_mm: 20
+nozzle_opening_mm: 3
+feed_diameter_mm: 11
+heel_mm: -12
+width_mm: 72
+shoe_length_mm: 131
+socket_offset_mm: 36
+socket_width_mm: 29
+socket_length_mm: 35
+grip_profile:
+  - [21, 3, 48, 39]
+  - [31, 3, 42, 37]
+  - [54, 5, 44, 36]
+  - [67, 7, 45, 36]
+  - [74, 8, 57, 37]
+  - [88, 10, 59, 36]
+  - [110, 13, 62, 36]
+  - [124, 12, 65, 38]
+  - [133, 3, 75, 41]
+grip_screws:
+  - [23, 92, 18.2]
+  - [40, 69, 18.7]

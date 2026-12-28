@@ -1,12 +1,12 @@
-# XR battery elevations
+# Battery elevations
 
-![XR battery elevations](examples/01_typical/preview.svg)
+![Battery elevations](examples/01_typical/preview.svg)
 
 [Interactive guide](documentation.html) · [All helpers](../../README.md)
 
 # dimension/battery_pack
 
-Draw the side, slide and end details of a horizontally mounted pack.
+Draw the side, post or slide and end details of a cordless pack.
 
 Avoid when the tool is a bare driver or the interface needs a fit drawing.
 
@@ -108,6 +108,8 @@ The example checks both SVG formats, visible strokes, four paper views, envelope
 
 ## Local dependencies
 
+- [`helper/three_d/one_plus.py`](../../../helper/three_d/one_plus.py)
+- [`helper/three_d/one_plus_battery/working.py`](../../../helper/three_d/one_plus_battery/working.py)
 - [`helper/dimension/cordless_driver/working.py`](../../../helper/dimension/cordless_driver/working.py)
 - [`helper/dimension/tool_orthographic/sheet.py`](../../../helper/dimension/tool_orthographic/sheet.py)
 - [`helper/dimension/tool_orthographic/working.py`](../../../helper/dimension/tool_orthographic/working.py)

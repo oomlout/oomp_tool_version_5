@@ -89,7 +89,10 @@ def scad_source(**kwargs):
         if "material" in section:
             rgb = finish(section["material"])["rgb"]
             lines.append(f'    // {section["name"]}')
-            lines.append(f'    color({[round(channel / 255, 4) for channel in rgb]})')
+            colour = [round(channel / 255, 4) for channel in rgb]
+            if "opacity" in section:
+                colour.append(section["opacity"])
+            lines.append(f'    color({colour})')
         lines.append(f"    translate({position}) rotate({rotation})")
         if section["shape"] == "cube":
             lines.append(f'        cube({json.dumps(section["size"])});')
@@ -125,9 +128,11 @@ def coloured_scene(**kwargs):
         material = section["material"]
         surface = finish(material)
         linear = np.asarray(surface["linear"])
+        opacity = section.get("opacity", 1)
         mesh.visual = trimesh.visual.TextureVisuals(material=trimesh.visual.material.PBRMaterial(
             name=material,
-            baseColorFactor=[*np.rint(linear * 255).astype(int), 255],
+            baseColorFactor=[*np.rint(linear * 255).astype(int), round(255 * opacity)],
+            alphaMode="BLEND" if opacity < 1 else None,
             metallicFactor=surface["metallic"],
             roughnessFactor=surface["roughness"],
         ))

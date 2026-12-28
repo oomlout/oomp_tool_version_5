@@ -6,7 +6,7 @@
 
 # measurement/trim_router
 
-Record an unknown bare trim router before assigning dimensions.
+Record missing measurements on a bare trim router.
 
 Avoid when a scaled model or hole pattern is needed.
 
@@ -31,7 +31,7 @@ part:
 
 ## Expected result
 
-A schematic SVG with empty measurement fields.
+A schematic SVG with owner measurements and blanks for unverified dimensions.
 
 ## Parameters
 
@@ -47,7 +47,7 @@ A schematic SVG with empty measurement fields.
 
 Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
-The diagram intentionally has no scale. Read the six prompts against the physical tool before creating geometry.
+The diagram has no scale. Only owner-measured values are filled in. A blank field needs a physical check, including the metal diameter beneath the pad. The example tests the blank worksheet and the catalogue tests cover publication with the model.
 
 ## Local dependencies
 

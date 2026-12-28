@@ -1,0 +1,115 @@
+title: ONE+ cordless glue gun
+use: Draw a fixed glue gun with a top feed window and post socket.
+avoid: the design needs a functional heater, internal feed or plug dimensions.
+result: External housing in millimetres, on its side.
+inputs:
+  slope_deg:
+    type: number
+    unit: degrees
+    min: 4
+    max: 10
+    description: Downward inclination along the feed axis.
+  heel_mm:
+    type: number
+    unit: mm
+    min: -24
+    max: 35
+    description: Heel offset from the housing rear.
+  socket_offset_mm:
+    type: number
+    unit: mm
+    min: 30
+    max: 42
+    description: Centre of socket from heel.
+  socket_width_mm:
+    type: number
+    unit: mm
+    min: 24
+    max: 34
+    description: Estimated transverse aperture.
+  socket_length_mm:
+    type: number
+    unit: mm
+    min: 30
+    max: 40
+    description: Estimated fore and aft aperture.
+  grip_screws:
+    type: array
+    description: Screw centres as Y, height and outside half width in mm.
+  housing:
+    type: string
+    description: Shell finish.
+  accent:
+    type: string
+    description: Control finish.
+  plate_code:
+    type: string
+    description: Short model marking.
+  body_length_mm:
+    type: number
+    unit: mm
+    min: 170
+    max: 205
+    description: Rear to nozzle tip along the base.
+  height_mm:
+    type: number
+    unit: mm
+    min: 155
+    max: 180
+    description: Standing height.
+  head_diameter_mm:
+    type: number
+    unit: mm
+    min: 43
+    max: 52
+    description: Maximum rear housing width.
+  nozzle_diameter_mm:
+    type: number
+    unit: mm
+    min: 17
+    max: 24
+    description: Widest nozzle section.
+  nozzle_opening_mm:
+    type: number
+    unit: mm
+    min: 2
+    max: 4
+    description: Nozzle hole diameter.
+  feed_diameter_mm:
+    type: number
+    unit: mm
+    min: 10
+    max: 12
+    description: Nominal stick diameter.
+  width_mm:
+    type: number
+    unit: mm
+    min: 68
+    max: 78
+    description: Empty foot width.
+  shoe_length_mm:
+    type: number
+    unit: mm
+    min: 120
+    max: 138
+    description: Empty foot length.
+  grip_profile:
+    type: array
+    description: Grip stations in mm as height, rear, front and width.
+match:
+  fields:
+    model_kind: [glue_gun]
+dependencies:
+  - helper/three_d/one_plus.py
+  - helper/three_d/battery_pack/markings.py
+  - helper/three_d/cordless_driver/lettering.py
+  - helper/three_d/cordless_driver/working.py
+  - helper/three_d/cordless_driver/single_light.py
+  - helper/three_d/primitives.py
+  - helper/three_d/preview.py
+  - helper/dimension/projection.py
+  - working_photo_tools.py
+  - tool_model.py
+  - helper/material/tool_palette.yaml
+  - helper/material/settings.py
+  - helper/blender/pipeline.py

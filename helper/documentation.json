@@ -207,7 +207,11 @@
       "tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182",
       "tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184",
       "tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518",
+      "tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13",
+      "tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50",
       "tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778",
+      "tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3",
+      "tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu",
       "tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787",
       "tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m",
       "tool_knife_craft_17_mm_black_exacto_style",
@@ -215,6 +219,7 @@
       "tool_measure_tape_measure_5000_mm_length_stanley_1_30_696",
       "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467",
       "tool_pliers_needle_nose_130_mm_length_blue",
+      "tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj",
       "tool_screw_driver_multi_driver_200_mm_quikpik",
       "tool_screwdriver_bit_60_mm_profile",
       "tool_screwdriver_bit_quarter_inch_drive",
@@ -370,6 +375,8 @@
   {
     "avoid": "the tool is a bare driver or the interface needs a fit drawing.",
     "dependencies": [
+      "helper/three_d/one_plus.py",
+      "helper/three_d/one_plus_battery/working.py",
       "helper/dimension/cordless_driver/working.py",
       "helper/dimension/tool_orthographic/sheet.py",
       "helper/dimension/tool_orthographic/working.py",
@@ -439,8 +446,8 @@
       "helper/dimension/battery_pack/working.py"
     ],
     "status": "Verified",
-    "title": "XR battery elevations",
-    "use": "Draw the side, slide and end details of a horizontally mounted pack.",
+    "title": "Battery elevations",
+    "use": "Draw the side, post or slide and end details of a cordless pack.",
     "used_by": [
       "tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548",
       "tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_6_amp_hour_dewalt_dcb546",
@@ -453,12 +460,18 @@
       "tool_battery_pack_18_volt_dewalt_xr_3_amp_hour_dewalt_dcb187",
       "tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182",
       "tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184",
-      "tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518"
+      "tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518",
+      "tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13",
+      "tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50"
     ]
   },
   {
     "avoid": "the source model uses a different orientation.",
     "dependencies": [
+      "helper/three_d/one_plus.py",
+      "helper/three_d/cordless_driver/percussion.py",
+      "helper/three_d/glue_gun/working.py",
+      "helper/three_d/battery_pack/markings.py",
       "helper/three_d/cordless_driver/lettering.py",
       "tool_model.py",
       "working_photo_tools.py",
@@ -514,15 +527,17 @@
         ]
       }
     },
-    "result": "Side elevation, front and top silhouettes on screen or A4.",
+    "result": "Side, front and top views with optional visible details on screen or A4.",
     "sources": [
       "helper/dimension/cordless_driver/working.py"
     ],
     "status": "Verified",
     "title": "Cordless driver profiles",
-    "use": "Separate nominal head length and overall model span on a drill or impact driver.",
+    "use": "Separate axial length and overall span on a drill, impact driver or glue gun.",
     "used_by": [
       "tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778",
+      "tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3",
+      "tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu",
       "tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787",
       "tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m"
     ]
@@ -650,6 +665,76 @@
     ]
   },
   {
+    "avoid": "a hole drilling template or a moving tool envelope is required.",
+    "dependencies": [
+      "helper/dimension/cordless_driver/working.py",
+      "helper/dimension/tool_orthographic/sheet.py",
+      "helper/dimension/tool_orthographic/working.py",
+      "helper/dimension/a4.py",
+      "helper/dimension/oomlout-LOGO-unshaded-vector.svg",
+      "oomp_labels.py",
+      "bip_39_wordlist.txt",
+      "helper/three_d/trim_router/helper.yaml",
+      "helper/three_d/trim_router/working.py",
+      "helper/three_d/battery_pack/working.py",
+      "helper/three_d/battery_pack/markings.py",
+      "helper/three_d/cordless_driver/lettering.py",
+      "helper/three_d/cordless_driver/single_light.py",
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py",
+      "helper/material/tool_palette.yaml",
+      "helper/material/settings.py",
+      "helper/blender/pipeline.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "label": {
+        "default": "External tool reference",
+        "description": "Reference drawing label.",
+        "type": "string"
+      },
+      "paper": {
+        "choices": [
+          "standalone",
+          "a4"
+        ],
+        "default": "standalone",
+        "description": "Output format.",
+        "type": "string"
+      },
+      "part": {
+        "description": "Resolved trim router with outline dimensions.",
+        "type": "mapping"
+      }
+    },
+    "key": "dimension/trim_router",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "trim_router"
+        ]
+      }
+    },
+    "result": "SVG front, side and underside views with measured datums.",
+    "sources": [
+      "helper/dimension/trim_router/working.py"
+    ],
+    "status": "Verified",
+    "title": "Trim router measurements",
+    "use": "Separate the measured plate and shoe surfaces from the external silhouette.",
+    "used_by": [
+      "tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj"
+    ]
+  },
+  {
     "avoid": "more than three detail lines or a primary value that cannot be read at actual size.",
     "dependencies": [
       "oomp_labels.py",
@@ -749,9 +834,13 @@
       "tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182",
       "tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184",
       "tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518",
+      "tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13",
+      "tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50",
       "tool_drill_cleaner_m3_tdpb",
       "tool_drill_cleaner_m6_tdpb",
       "tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778",
+      "tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3",
+      "tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu",
       "tool_hex_key_1_5_mm",
       "tool_hex_key_2_5_mm",
       "tool_hex_key_2_mm",
@@ -768,6 +857,7 @@
       "tool_nozzle_changer_tdpb",
       "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467",
       "tool_pliers_needle_nose_130_mm_length_blue",
+      "tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj",
       "tool_screw_driver_multi_driver_200_mm_quikpik",
       "tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic",
       "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001",
@@ -821,8 +911,7 @@
     "title": "Simple label",
     "use": "Create a one-line identification label.",
     "used_by": [
-      "tool_battery_charger_dewalt_xr_4_amp_dewalt_dcb1104_gb",
-      "tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj"
+      "tool_battery_charger_dewalt_xr_4_amp_dewalt_dcb1104_gb"
     ]
   },
   {
@@ -1054,13 +1143,13 @@
     },
     "key": "measurement/trim_router",
     "match": {},
-    "result": "A schematic SVG with empty measurement fields.",
+    "result": "A schematic SVG with owner measurements and blanks for unverified dimensions.",
     "sources": [
       "helper/measurement/trim_router/working.py"
     ],
     "status": "Verified",
     "title": "Trim router measurement worksheet",
-    "use": "Record an unknown bare trim router before assigning dimensions.",
+    "use": "Record missing measurements on a bare trim router.",
     "used_by": [
       "tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj"
     ]
@@ -1135,9 +1224,13 @@
       "tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182",
       "tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184",
       "tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518",
+      "tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13",
+      "tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50",
       "tool_drill_cleaner_m3_tdpb",
       "tool_drill_cleaner_m6_tdpb",
       "tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778",
+      "tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3",
+      "tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu",
       "tool_hex_key_1_5_mm",
       "tool_hex_key_2_5_mm",
       "tool_hex_key_2_mm",
@@ -1154,6 +1247,7 @@
       "tool_nozzle_changer_tdpb",
       "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467",
       "tool_pliers_needle_nose_130_mm_length_blue",
+      "tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj",
       "tool_screw_driver_multi_driver_200_mm_quikpik",
       "tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic",
       "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001",
@@ -1771,6 +1865,9 @@
   {
     "avoid": "modelling a battery interface, operating chuck or production holder without physical measurements.",
     "dependencies": [
+      "helper/three_d/one_plus.py",
+      "helper/three_d/battery_pack/markings.py",
+      "helper/three_d/cordless_driver/percussion.py",
       "helper/three_d/cordless_driver/lettering.py",
       "helper/three_d/cordless_driver/single_light.py",
       "helper/three_d/cordless_driver/compact.py",
@@ -1791,6 +1888,10 @@
       {
         "input": "examples/02_single_light/input.yaml",
         "preview": "examples/02_single_light/preview.svg"
+      },
+      {
+        "input": "examples/03_one_plus/input.yaml",
+        "preview": "examples/03_one_plus/preview.svg"
       }
     ],
     "inputs": {
@@ -1798,6 +1899,14 @@
         "default": "papaya",
         "description": "Tool palette entry for the controls.",
         "type": "string"
+      },
+      "axis_mm": {
+        "description": "Drive height.",
+        "max": 180,
+        "min": 140,
+        "required": false,
+        "type": "number",
+        "unit": "mm"
       },
       "badge": {
         "default": false,
@@ -1813,6 +1922,30 @@
         "description": "Rear of motor to front face of drive.",
         "max": 260,
         "min": 90,
+        "type": "number",
+        "unit": "mm"
+      },
+      "chuck_diameter_mm": {
+        "description": "Outer black sleeve.",
+        "max": 48,
+        "min": 39,
+        "required": false,
+        "type": "number",
+        "unit": "mm"
+      },
+      "chuck_start_mm": {
+        "description": "Lime chuck ring start.",
+        "max": 172,
+        "min": 140,
+        "required": false,
+        "type": "number",
+        "unit": "mm"
+      },
+      "clutch_mm": {
+        "description": "Torque band start.",
+        "max": 148,
+        "min": 112,
+        "required": false,
         "type": "number",
         "unit": "mm"
       },
@@ -1883,6 +2016,11 @@
         "description": "Shared reference grip stations in mm as height, rear, front and thickness.",
         "type": "array"
       },
+      "grip_screws": {
+        "description": "Screw centres as Y, height and outside half width in mm.",
+        "required": false,
+        "type": "array"
+      },
       "grip_shift_mm": {
         "default": 0,
         "description": "Common fore and aft offset applied to the grip and foot.",
@@ -1895,6 +2033,14 @@
         "description": "Width across the rear motor housing, modelled as a circular cap.",
         "max": 70,
         "min": 52,
+        "type": "number",
+        "unit": "mm"
+      },
+      "heel_mm": {
+        "description": "Heel offset from the housing rear.",
+        "max": 35,
+        "min": -24,
+        "required": false,
         "type": "number",
         "unit": "mm"
       },
@@ -1914,10 +2060,11 @@
         "choices": [
           "standard",
           "compact",
-          "single_light"
+          "single_light",
+          "one_plus"
         ],
         "default": "standard",
-        "description": "Choose the standard shell, four-screw compact body or round vented housing with a lower light.",
+        "description": "Choose the standard shell, four-screw compact body round vented housing or ONE+ percussion drill.",
         "type": "string"
       },
       "interface": {
@@ -1935,6 +2082,14 @@
         "type": "number",
         "unit": "mm"
       },
+      "mouth_mm": {
+        "description": "Visible jaw recess.",
+        "max": 19,
+        "min": 10,
+        "required": false,
+        "type": "number",
+        "unit": "mm"
+      },
       "plate_code": {
         "default": "",
         "description": "Optional short model identifier on the single-light identification plate.",
@@ -1948,10 +2103,42 @@
         "type": "number",
         "unit": "mm"
       },
+      "selector_mm": {
+        "description": "Speed switch centre from rear.",
+        "max": 85,
+        "min": 65,
+        "required": false,
+        "type": "number",
+        "unit": "mm"
+      },
       "shoe_length_mm": {
         "description": "Simplified battery foot length.",
-        "max": 120,
+        "max": 135,
         "min": 85,
+        "type": "number",
+        "unit": "mm"
+      },
+      "socket_length_mm": {
+        "description": "Estimated fore and aft aperture.",
+        "max": 40,
+        "min": 30,
+        "required": false,
+        "type": "number",
+        "unit": "mm"
+      },
+      "socket_offset_mm": {
+        "description": "Centre of socket from heel.",
+        "max": 42,
+        "min": 30,
+        "required": false,
+        "type": "number",
+        "unit": "mm"
+      },
+      "socket_width_mm": {
+        "description": "Estimated transverse aperture.",
+        "max": 34,
+        "min": 24,
+        "required": false,
         "type": "number",
         "unit": "mm"
       },
@@ -1976,6 +2163,7 @@
       "helper/three_d/cordless_driver/working.py",
       "helper/three_d/cordless_driver/compact.py",
       "helper/three_d/cordless_driver/lettering.py",
+      "helper/three_d/cordless_driver/percussion.py",
       "helper/three_d/cordless_driver/single_light.py"
     ],
     "status": "Verified",
@@ -1983,6 +2171,7 @@
     "use": "Build a bare pistol-grip tool using the shared shoe, grip and motor with a selectable nose.",
     "used_by": [
       "tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778",
+      "tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3",
       "tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787",
       "tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m"
     ]
@@ -2097,6 +2286,161 @@
     "use": "Build the double-ended bit from the supplied dimensions.",
     "used_by": [
       "tool_screwdriver_bit_60_mm_profile"
+    ]
+  },
+  {
+    "avoid": "the design needs a functional heater, internal feed or plug dimensions.",
+    "dependencies": [
+      "helper/three_d/one_plus.py",
+      "helper/three_d/battery_pack/markings.py",
+      "helper/three_d/cordless_driver/lettering.py",
+      "helper/three_d/cordless_driver/working.py",
+      "helper/three_d/cordless_driver/single_light.py",
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py",
+      "helper/material/tool_palette.yaml",
+      "helper/material/settings.py",
+      "helper/blender/pipeline.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "accent": {
+        "description": "Control finish.",
+        "type": "string"
+      },
+      "body_length_mm": {
+        "description": "Rear to nozzle tip along the base.",
+        "max": 205,
+        "min": 170,
+        "type": "number",
+        "unit": "mm"
+      },
+      "feed_diameter_mm": {
+        "description": "Nominal stick diameter.",
+        "max": 12,
+        "min": 10,
+        "type": "number",
+        "unit": "mm"
+      },
+      "grip_profile": {
+        "description": "Grip stations in mm as height, rear, front and width.",
+        "type": "array"
+      },
+      "grip_screws": {
+        "description": "Screw centres as Y, height and outside half width in mm.",
+        "type": "array"
+      },
+      "head_diameter_mm": {
+        "description": "Maximum rear housing width.",
+        "max": 52,
+        "min": 43,
+        "type": "number",
+        "unit": "mm"
+      },
+      "heel_mm": {
+        "description": "Heel offset from the housing rear.",
+        "max": 35,
+        "min": -24,
+        "type": "number",
+        "unit": "mm"
+      },
+      "height_mm": {
+        "description": "Standing height.",
+        "max": 180,
+        "min": 155,
+        "type": "number",
+        "unit": "mm"
+      },
+      "housing": {
+        "description": "Shell finish.",
+        "type": "string"
+      },
+      "nozzle_diameter_mm": {
+        "description": "Widest nozzle section.",
+        "max": 24,
+        "min": 17,
+        "type": "number",
+        "unit": "mm"
+      },
+      "nozzle_opening_mm": {
+        "description": "Nozzle hole diameter.",
+        "max": 4,
+        "min": 2,
+        "type": "number",
+        "unit": "mm"
+      },
+      "plate_code": {
+        "description": "Short model marking.",
+        "type": "string"
+      },
+      "shoe_length_mm": {
+        "description": "Empty foot length.",
+        "max": 138,
+        "min": 120,
+        "type": "number",
+        "unit": "mm"
+      },
+      "slope_deg": {
+        "description": "Downward inclination along the feed axis.",
+        "max": 10,
+        "min": 4,
+        "type": "number",
+        "unit": "degrees"
+      },
+      "socket_length_mm": {
+        "description": "Estimated fore and aft aperture.",
+        "max": 40,
+        "min": 30,
+        "type": "number",
+        "unit": "mm"
+      },
+      "socket_offset_mm": {
+        "description": "Centre of socket from heel.",
+        "max": 42,
+        "min": 30,
+        "type": "number",
+        "unit": "mm"
+      },
+      "socket_width_mm": {
+        "description": "Estimated transverse aperture.",
+        "max": 34,
+        "min": 24,
+        "type": "number",
+        "unit": "mm"
+      },
+      "width_mm": {
+        "description": "Empty foot width.",
+        "max": 78,
+        "min": 68,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/glue_gun",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "glue_gun"
+        ]
+      }
+    },
+    "result": "External housing in millimetres, on its side.",
+    "sources": [
+      "helper/three_d/glue_gun/working.py"
+    ],
+    "status": "Verified",
+    "title": "ONE+ cordless glue gun",
+    "use": "Draw a fixed glue gun with a top feed window and post socket.",
+    "used_by": [
+      "tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu"
     ]
   },
   {
@@ -2324,6 +2668,133 @@
     "used_by": [
       "stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style",
       "stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie"
+    ]
+  },
+  {
+    "avoid": "the project needs fabrication dimensions for contacts or latches.",
+    "dependencies": [
+      "helper/three_d/one_plus.py",
+      "helper/three_d/battery_pack/markings.py",
+      "helper/three_d/cordless_driver/lettering.py",
+      "helper/three_d/cordless_driver/working.py",
+      "helper/three_d/cordless_driver/single_light.py",
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py",
+      "helper/material/tool_palette.yaml",
+      "helper/material/settings.py",
+      "helper/blender/pipeline.py",
+      "helper/three_d/battery_pack/working.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      },
+      {
+        "input": "examples/02_gauge/input.yaml",
+        "preview": "examples/02_gauge/preview.svg"
+      }
+    ],
+    "inputs": {
+      "catch_offset_mm": {
+        "description": "Latch centre from heel.",
+        "max": 56,
+        "min": 52,
+        "type": "number",
+        "unit": "mm"
+      },
+      "gauge_present": {
+        "description": "Add four windows and the test button at the square end.",
+        "type": "boolean"
+      },
+      "height_mm": {
+        "description": "Base to post top.",
+        "max": 110,
+        "min": 85,
+        "type": "number",
+        "unit": "mm"
+      },
+      "legend": {
+        "description": "Printed capacity in amp hours.",
+        "type": "string"
+      },
+      "length_mm": {
+        "description": "Case including bumpers.",
+        "max": 140,
+        "min": 130,
+        "type": "number",
+        "unit": "mm"
+      },
+      "plate_code": {
+        "description": "Workshop plate identifier.",
+        "type": "string"
+      },
+      "post_colour": {
+        "description": "Post finish.",
+        "type": "string"
+      },
+      "post_height_mm": {
+        "description": "Post above platform.",
+        "max": 46,
+        "min": 42,
+        "type": "number",
+        "unit": "mm"
+      },
+      "post_length_mm": {
+        "description": "Heel to toe along post.",
+        "max": 34,
+        "min": 31,
+        "type": "number",
+        "unit": "mm"
+      },
+      "post_offset_mm": {
+        "description": "Centre of post from heel.",
+        "max": 41,
+        "min": 37,
+        "type": "number",
+        "unit": "mm"
+      },
+      "post_width_mm": {
+        "description": "Across post.",
+        "max": 29,
+        "min": 26,
+        "type": "number",
+        "unit": "mm"
+      },
+      "shell": {
+        "description": "Lower shell material.",
+        "type": "string"
+      },
+      "shoulder_mm": {
+        "description": "Broad shoulder above base.",
+        "max": 55,
+        "min": 34,
+        "type": "number",
+        "unit": "mm"
+      },
+      "width_mm": {
+        "description": "Width over catches.",
+        "max": 83,
+        "min": 79,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/one_plus_battery",
+    "match": {},
+    "result": "External reference with the rounded heel at X zero and the bottom at Z zero.",
+    "sources": [
+      "helper/three_d/one_plus_battery/working.py"
+    ],
+    "status": "Verified",
+    "title": "ONE+ tower battery",
+    "use": "Model the single and double row cases with a keyed post and twin catches.",
+    "used_by": [
+      "tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13",
+      "tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50"
     ]
   },
   {
@@ -2805,6 +3276,162 @@
     "use": "Build the tape measure from the supplied dimensions.",
     "used_by": [
       "tool_measure_tape_measure_5000_mm_length_stanley_1_30_696"
+    ]
+  },
+  {
+    "avoid": "a moving plunge assembly or an accurate collet or battery interface is required.",
+    "dependencies": [
+      "helper/three_d/battery_pack/working.py",
+      "helper/three_d/battery_pack/markings.py",
+      "helper/three_d/cordless_driver/lettering.py",
+      "helper/three_d/cordless_driver/single_light.py",
+      "helper/three_d/primitives.py",
+      "helper/three_d/preview.py",
+      "helper/dimension/projection.py",
+      "working_photo_tools.py",
+      "tool_model.py",
+      "helper/material/tool_palette.yaml",
+      "helper/material/settings.py",
+      "helper/blender/pipeline.py"
+    ],
+    "examples": [
+      {
+        "input": "examples/01_typical/input.yaml",
+        "preview": "examples/01_typical/preview.svg"
+      }
+    ],
+    "inputs": {
+      "axis_offset_mm": {
+        "description": "Spindle behind centre of plate.",
+        "max": 6,
+        "min": 4,
+        "type": "number",
+        "unit": "mm"
+      },
+      "base_depth_mm": {
+        "description": "Sole from front to back.",
+        "max": 88,
+        "min": 81,
+        "type": "number",
+        "unit": "mm"
+      },
+      "base_thickness_mm": {
+        "description": "Height of ribbed plate.",
+        "max": 13,
+        "min": 11,
+        "type": "number",
+        "unit": "mm"
+      },
+      "base_width_mm": {
+        "description": "Sole across the clamp.",
+        "max": 94,
+        "min": 86,
+        "type": "number",
+        "unit": "mm"
+      },
+      "channel_width_mm": {
+        "description": "Battery channel entrance width.",
+        "max": 54,
+        "min": 50,
+        "type": "number",
+        "unit": "mm"
+      },
+      "code": {
+        "description": "Model marking.",
+        "type": "string"
+      },
+      "height_mm": {
+        "description": "Sole to empty battery shoe.",
+        "max": 180,
+        "min": 165,
+        "type": "number",
+        "unit": "mm"
+      },
+      "motor_diameter_mm": {
+        "description": "Aluminium can diameter.",
+        "max": 65,
+        "min": 63,
+        "type": "number",
+        "unit": "mm"
+      },
+      "nameplate": {
+        "description": "Side badge lettering.",
+        "type": "string"
+      },
+      "opening_diameter_mm": {
+        "description": "Clear aperture.",
+        "max": 35,
+        "min": 31,
+        "type": "number",
+        "unit": "mm"
+      },
+      "screw_pitch_x_mm": {
+        "description": "Transverse screw pitch.",
+        "max": 72,
+        "min": 68,
+        "type": "number",
+        "unit": "mm"
+      },
+      "screw_pitch_y_mm": {
+        "description": "Longitudinal screw pitch.",
+        "max": 66,
+        "min": 62,
+        "type": "number",
+        "unit": "mm"
+      },
+      "shoe_depth_mm": {
+        "description": "Length including switch housing, before the raised control markings.",
+        "max": 113,
+        "min": 106,
+        "type": "number",
+        "unit": "mm"
+      },
+      "shoe_width_mm": {
+        "description": "Outside width across yellow shoe.",
+        "max": 78,
+        "min": 73,
+        "type": "number",
+        "unit": "mm"
+      },
+      "sleeve_bottom_mm": {
+        "description": "Lower edge of front pad.",
+        "max": 60,
+        "min": 55,
+        "type": "number",
+        "unit": "mm"
+      },
+      "sleeve_diameter_mm": {
+        "description": "Outside padded diameter.",
+        "max": 78,
+        "min": 74,
+        "type": "number",
+        "unit": "mm"
+      },
+      "sleeve_top_mm": {
+        "description": "Upper edge of pad.",
+        "max": 106,
+        "min": 103,
+        "type": "number",
+        "unit": "mm"
+      }
+    },
+    "key": "three_d/trim_router",
+    "match": {
+      "fields": {
+        "model_kind": [
+          "trim_router"
+        ]
+      }
+    },
+    "result": "Coloured exterior components in millimetres, including translucent base components.",
+    "sources": [
+      "helper/three_d/trim_router/working.py"
+    ],
+    "status": "Verified",
+    "title": "Fixed-depth cordless trim router",
+    "use": "Model the vertical trim router with its clear sole, wraparound pad and empty slide.",
+    "used_by": [
+      "tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj"
     ]
   }
 ]

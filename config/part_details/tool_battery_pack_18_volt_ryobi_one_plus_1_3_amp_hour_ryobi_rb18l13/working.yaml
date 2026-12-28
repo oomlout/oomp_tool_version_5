@@ -1,0 +1,194 @@
+key: ryobi_rb18l13
+taxonomy_1: tool
+taxonomy_14: ryobi
+taxonomy_15: rb18l13
+taxonomy_2: battery
+taxonomy_3: pack
+taxonomy_4: 18_volt_ryobi_one_plus
+taxonomy_5: 1_3_amp_hour
+title: Ryobi RB18L13 18 V ONE+ 1.3 Ah battery
+source_model: RB18L13
+specifications:
+  capacity_18v_ah: 1.3
+  nominal_energy_wh: 24
+  chemistry: lithium_ion
+  plate_reference: '130429063'
+  plate_configuration: 5ICR19/66
+  plate_date: W05 Y2018
+note: The underside reads RB18L13. The label states 24 Wh, while nominal voltage times capacity gives 23.4 Wh. This black revision has no visible fuel gauge.
+model_note: Owner dimensions 135 × 81 × 88 mm including the post. Assume the same exposed 44 mm post as the RB18L50. Verify the tower section and catches before using for fit.
+measurement_basis:
+  units: mm
+  tolerance_mm: null
+  envelope: owner_measured
+  owner_measured: [length_mm, width_mm, height_mm]
+  datums: Rounded heel to square end, across latch pads and bottom to post top. X towards square end. Post height above landing transferred from RB18L50 as an estimate.
+  landmarks: 480 px wide side view, top, landing, shoulder and base at y53, 126, 143 and 207. Shoulder near 37 mm. Use an estimated shared 8 mm rise to the landing for a 36 mm shoulder. The two total heights differ by 17 mm.
+  limitations: Post section, offset, catch depth and contact geometry are approximate. No working interface or electrical specification. Text condensed to avoid reproducing serial numbers.
+detail_patterns:
+  side:
+    - Lower case
+    - Bottom guard
+    - Shoulder
+    - Maker panel -1
+    - Label -1
+    - Catch well -1
+    - Catch -1
+    - Latch rib * -1
+    - Collar
+    - Landing
+    - Post
+    - Contact -1
+  top:
+    - Shoulder
+    - Toe panel
+    - Collar
+    - Landing
+    - Landing mark
+    - Terminal icon *
+    - Post
+  gauge:
+    - Lower case
+    - Bottom guard
+    - Shoulder
+  release:
+    - Lower case
+    - Bottom guard
+    - Shoulder
+sources:
+  - title: Ryobi power tool catalogue, ONE+ battery range
+    url: https://uk.ryobitools.eu/RyobiTools/media/GEN-III-Media-Library/Catalogues/Ryobi-Powertools-Catalogue-Spread-2017.pdf#page=22
+    supports: Platform, capacity and product comparison. The workshop plate and end photographs determine the revision.
+print_title: Ryobi RB18L13
+model_label: RB18L13
+battery_platforms:
+  - 18_volt_ryobi_one_plus
+identification_status: workshop_nameplate
+holder_required: false
+model_kind: battery_pack
+measurement_status: partially_measured
+parameters:
+  length_mm: 135
+  width_mm: 81
+  height_mm: 88
+  shoulder_mm: 36
+  post_height_mm: 44
+  post_width_mm: 27
+  post_length_mm: 32
+  post_offset_mm: 39
+  catch_offset_mm: 54
+  shell: grip rubber
+  post_colour: charcoal
+  plate_code: RB18L13
+  legend: "1.3"
+  gauge_present: false
+helpers:
+  three_d: three_d/one_plus_battery
+  dimension: dimension/battery_pack
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Battery
+  primary: RB18L13
+  size: 3x2
+  details:
+    - 1.3 Ah
+    - 18 V ONE+
+run_blender: true
+blender:
+  width: 1080
+  height: 1080
+  samples: 20
+  bevel_mm: 0.22
+  objects:
+    - source: three_d_model/working.glb
+      rotation_deg: [0, 0, 0]
+  views:
+    render:
+      helper: blender/studio
+      eye: [0.65, -1, 0.44]
+      margin: 1.13
+    render_side:
+      helper: blender/studio
+      eye: [0, -1, 0.001]
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye: [0, 1, 0.001]
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye: [-1, 0, 0.001]
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye: [1, 0, 0.001]
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye: [0, 0.001, 1]
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye: [0, -0.001, -1]
+      transparent: true
+review_sheet:
+  subtitle: ONE+ 18 V   /   1.3 Ah with plain black case
+  views:
+    render: Studio view
+    render_side: Catch and case
+    render_rear: Plain end
+    render_top: Contact post
+    render_bottom: Identification plate
+  checks:
+    Length: length_mm
+    Width: width_mm
+    Total height: height_mm
+  notes:
+    - Post section and latch travel need checking on the pack.
+    - A 44 mm post is assumed from the larger pack. The shoulder is estimated at 36 mm.
+photo_comparison:
+  layout: landscape
+  order: [side, opposite, heel, toe, top]
+  sections:
+    Owner readings: 135 × 81 × 88 mm including the post.
+    Estimates: Landing rise, post section, latch pads and terminals are approximate. Verify mechanical fit.
+workshop_views:
+  side:
+    file: PXL_20261228_132726996.jpg
+    window: [1070, 330, 3050, 1840]
+    view: render_side
+    observation: Black post and low case.
+  opposite:
+    file: PXL_20261228_132733118.jpg
+    window: [1110, 250, 3010, 1620]
+    view: render_opposite
+    observation: Ribbed release on both sides.
+  heel:
+    file: PXL_20261228_132735531.jpg
+    window: [1550, 397, 2850, 1800]
+    view: render_front
+    observation: Rounded heel.
+  toe:
+    file: PXL_20261228_132730378.jpg
+    window: [1310, 340, 2570, 1740]
+    view: render_rear
+    observation: No gauge on this revision.
+  top:
+    file: PXL_20261228_132737910.jpg
+    window: [960, 740, 3090, 2090]
+    view: render_top
+    observation: Post offset towards heel.
+  nameplate:
+    file: PXL_20261228_132740302.jpg
+    observation: Original workshop identification.

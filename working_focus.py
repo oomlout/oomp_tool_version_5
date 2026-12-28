@@ -47,7 +47,7 @@ def prepare(**kwargs):
             raise ValueError(f"Incorrect focus input for {identifier}")
         mesh = instance(
             path=folder / "three_d_model/working.glb",
-            rotation_deg=[0, 0, item["turn_deg"]],
+            rotation_deg=[0, 180 if item.get("flip_side") else 0, item["turn_deg"]],
             material=item.get("material"),
         )
         sheet = item.get("sheet")

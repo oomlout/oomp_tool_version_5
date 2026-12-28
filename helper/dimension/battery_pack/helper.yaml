@@ -1,5 +1,5 @@
-title: XR battery elevations
-use: Draw the side, slide and end details of a horizontally mounted pack.
+title: Battery elevations
+use: Draw the side, post or slide and end details of a cordless pack.
 avoid: the tool is a bare driver or the interface needs a fit drawing.
 result: Three orthographic projections, with a fourth end view on the A4 sheet.
 inputs:
@@ -19,6 +19,8 @@ match:
   fields:
     model_kind: [battery_pack]
 dependencies:
+  - helper/three_d/one_plus.py
+  - helper/three_d/one_plus_battery/working.py
   - helper/dimension/cordless_driver/working.py
   - helper/dimension/tool_orthographic/sheet.py
   - helper/dimension/tool_orthographic/working.py

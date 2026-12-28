@@ -1,0 +1,90 @@
+title: ONE+ tower battery
+use: Model the single and double row cases with a keyed post and twin catches.
+avoid: the project needs fabrication dimensions for contacts or latches.
+result: External reference with the rounded heel at X zero and the bottom at Z zero.
+inputs:
+  length_mm:
+    type: number
+    unit: mm
+    min: 130
+    max: 140
+    description: Case including bumpers.
+  width_mm:
+    type: number
+    unit: mm
+    min: 79
+    max: 83
+    description: Width over catches.
+  height_mm:
+    type: number
+    unit: mm
+    min: 85
+    max: 110
+    description: Base to post top.
+  shoulder_mm:
+    type: number
+    unit: mm
+    min: 34
+    max: 55
+    description: Broad shoulder above base.
+  post_height_mm:
+    type: number
+    unit: mm
+    min: 42
+    max: 46
+    description: Post above platform.
+  post_width_mm:
+    type: number
+    unit: mm
+    min: 26
+    max: 29
+    description: Across post.
+  post_length_mm:
+    type: number
+    unit: mm
+    min: 31
+    max: 34
+    description: Heel to toe along post.
+  post_offset_mm:
+    type: number
+    unit: mm
+    min: 37
+    max: 41
+    description: Centre of post from heel.
+  catch_offset_mm:
+    type: number
+    unit: mm
+    min: 52
+    max: 56
+    description: Latch centre from heel.
+  shell:
+    type: string
+    description: Lower shell material.
+  post_colour:
+    type: string
+    description: Post finish.
+  plate_code:
+    type: string
+    description: Workshop plate identifier.
+  legend:
+    type: string
+    description: Printed capacity in amp hours.
+  gauge_present:
+    type: boolean
+    description: Add four windows and the test button at the square end.
+match: {}
+dependencies:
+  - helper/three_d/one_plus.py
+  - helper/three_d/battery_pack/markings.py
+  - helper/three_d/cordless_driver/lettering.py
+  - helper/three_d/cordless_driver/working.py
+  - helper/three_d/cordless_driver/single_light.py
+  - helper/three_d/primitives.py
+  - helper/three_d/preview.py
+  - helper/dimension/projection.py
+  - working_photo_tools.py
+  - tool_model.py
+  - helper/material/tool_palette.yaml
+  - helper/material/settings.py
+  - helper/blender/pipeline.py
+  - helper/three_d/battery_pack/working.py

@@ -1,0 +1,199 @@
+key: ryobi_rb18l50
+taxonomy_1: tool
+taxonomy_14: ryobi
+taxonomy_15: rb18l50
+taxonomy_2: battery
+taxonomy_3: pack
+taxonomy_4: 18_volt_ryobi_one_plus
+taxonomy_5: 5_amp_hour
+title: Ryobi RB18L50 18 V ONE+ 5 Ah battery
+source_model: RB18L50
+specifications:
+  capacity_18v_ah: 5
+  nominal_energy_wh: 90
+  chemistry: lithium_ion
+  plate_reference: '130429186'
+  plate_configuration: 5ICR19/66-2
+  plate_date: W33 Y2019
+note: Grey case, protective corners and lime post. The square end has a test button and four gauge windows.
+model_note: Owner dimensions 135 × 81 × 105 mm including the post. Interpret 44 mm as post above raised landing. Verify the tower section and catches before using for fit.
+measurement_basis:
+  units: mm
+  tolerance_mm: null
+  envelope: owner_measured
+  owner_measured: [length_mm, width_mm, height_mm, post_height_mm]
+  datums: Rounded heel to square end, across latch pads and bottom to post top. X towards square end. Post height above landing interpreted from owner reading.
+  landmarks: 420 px wide side view, top, landing, shoulder and base at y43, 98, 114 and 197. Perspective suggests a shoulder around 57 mm. Use an estimated shared 8 mm rise to the landing for a 53 mm shoulder. The two total heights differ by 17 mm.
+  limitations: Post section, offset, catch depth and contact geometry are approximate. No working interface or electrical specification. Text condensed to avoid reproducing serial numbers.
+detail_patterns:
+  side:
+    - Lower case
+    - Bottom guard
+    - Shoulder
+    - Maker panel -1
+    - Label -1
+    - Catch well -1
+    - Catch -1
+    - Latch rib * -1
+    - Collar
+    - Landing
+    - Post
+    - Contact -1
+  top:
+    - Shoulder
+    - Toe panel
+    - Collar
+    - Landing
+    - Landing mark
+    - Terminal icon *
+    - Post
+  gauge:
+    - Lower case
+    - Bottom guard
+    - Shoulder
+    - Gauge mask
+    - Gauge bezel
+    - Window *
+    - Test button
+  release:
+    - Lower case
+    - Bottom guard
+    - Shoulder
+    - Heel badge
+sources:
+  - title: Ryobi power tool catalogue, ONE+ battery range
+    url: https://uk.ryobitools.eu/RyobiTools/media/GEN-III-Media-Library/Catalogues/Ryobi-Powertools-Catalogue-Spread-2017.pdf#page=22
+    supports: Platform, capacity and product comparison. The workshop plate and end photographs determine the revision.
+print_title: Ryobi RB18L50
+model_label: RB18L50
+battery_platforms:
+  - 18_volt_ryobi_one_plus
+identification_status: workshop_nameplate
+holder_required: false
+model_kind: battery_pack
+measurement_status: partially_measured
+parameters:
+  length_mm: 135
+  width_mm: 81
+  height_mm: 105
+  shoulder_mm: 53
+  post_height_mm: 44
+  post_width_mm: 27
+  post_length_mm: 32
+  post_offset_mm: 39
+  catch_offset_mm: 54
+  shell: moulded grey
+  post_colour: one plus lime
+  plate_code: RB18L50
+  legend: "5.0"
+  gauge_present: true
+helpers:
+  three_d: three_d/one_plus_battery
+  dimension: dimension/battery_pack
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Battery
+  primary: RB18L50
+  size: 3x2
+  details:
+    - 5.0 Ah
+    - 18 V ONE+
+run_blender: true
+blender:
+  width: 1080
+  height: 1080
+  samples: 20
+  bevel_mm: 0.22
+  objects:
+    - source: three_d_model/working.glb
+      rotation_deg: [0, 0, 0]
+  views:
+    render:
+      helper: blender/studio
+      eye: [0.65, -1, 0.44]
+      margin: 1.13
+    render_side:
+      helper: blender/studio
+      eye: [0, -1, 0.001]
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye: [0, 1, 0.001]
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye: [-1, 0, 0.001]
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye: [1, 0, 0.001]
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye: [0, 0, 1]
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye: [0, -0.001, -1]
+      transparent: true
+review_sheet:
+  subtitle: ONE+ 18 V   /   5.0 Ah with four-stage gauge
+  views:
+    render: Studio view
+    render_side: Catch and case
+    render_rear: Gauge end
+    render_top: Contact post
+    render_bottom: Identification plate
+  checks:
+    Length: length_mm
+    Width: width_mm
+    Total height: height_mm
+  notes:
+    - Post section and latch travel need checking on the pack.
+    - The owner measured 44 mm at the raised post. The shoulder is estimated at 53 mm.
+photo_comparison:
+  layout: landscape
+  order: [side, opposite, heel, gauge, top]
+  sections:
+    Owner readings: 135 × 81 × 105 mm including the post.
+    Estimates: Landing rise, post section, latch pads and terminals are approximate. Verify mechanical fit.
+workshop_views:
+  side:
+    file: PXL_20261228_132752697.jpg
+    window: [1040, 320, 3000, 1980]
+    view: render_side
+    observation: Lime post, grey shell and dark guards.
+  opposite:
+    file: PXL_20261228_132746545.jpg
+    window: [850, 165, 2830, 1950]
+    view: render_opposite
+    observation: Paired catches and label panels.
+  heel:
+    file: PXL_20261228_132749676.jpg
+    window: [1110, 40, 2520, 1960]
+    view: render_front
+    observation: Capacity label between bumpers.
+  gauge:
+    file: PXL_20261228_132755574.jpg
+    window: [1430, 220, 2840, 2070]
+    view: render_rear
+    observation: Four windows and test button.
+  top:
+    file: PXL_20261228_132758201.jpg
+    window: [480, 440, 2710, 1760]
+    view: render_top
+    observation: Raised landing and contact pads.
+  nameplate:
+    file: PXL_20261228_132800565.jpg
+    observation: Original workshop identification.

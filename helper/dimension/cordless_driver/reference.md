@@ -1,6 +1,6 @@
 # dimension/cordless_driver
 
-Separate nominal head length and overall model span on a drill or impact driver.
+Separate axial length and overall span on a drill, impact driver or glue gun.
 
 Avoid when the source model uses a different orientation.
 
@@ -44,7 +44,7 @@ part:
 
 ## Expected result
 
-Side elevation, front and top silhouettes on screen or A4.
+Side, front and top views with optional visible details on screen or A4.
 
 ## Parameters
 
@@ -71,6 +71,10 @@ List component names or shell-style patterns in side_detail_patterns from farthe
 
 ## Local dependencies
 
+- [`helper/three_d/one_plus.py`](../../../helper/three_d/one_plus.py)
+- [`helper/three_d/cordless_driver/percussion.py`](../../../helper/three_d/cordless_driver/percussion.py)
+- [`helper/three_d/glue_gun/working.py`](../../../helper/three_d/glue_gun/working.py)
+- [`helper/three_d/battery_pack/markings.py`](../../../helper/three_d/battery_pack/markings.py)
 - [`helper/three_d/cordless_driver/lettering.py`](../../../helper/three_d/cordless_driver/lettering.py)
 - [`tool_model.py`](../../../tool_model.py)
 - [`working_photo_tools.py`](../../../working_photo_tools.py)

@@ -1,0 +1,39 @@
+housing_profile: one_plus
+interface: chuck
+housing: one plus lime
+accent: charcoal
+plate_code: R18PD3
+body_length_mm: 210
+motor_end_mm: 101
+clutch_mm: 128
+chuck_start_mm: 151
+chuck_diameter_mm: 44
+mouth_mm: 15
+drive_mm: 13
+height_mm: 195
+axis_mm: 161
+head_diameter_mm: 54
+selector_mm: 77
+heel_mm: 19
+width_mm: 76
+shoe_length_mm: 130
+socket_offset_mm: 36
+socket_width_mm: 29
+socket_length_mm: 35
+grip_profile:
+  - [22, 44, 89, 34]
+  - [30, 42, 85, 36]
+  - [39, 39, 78, 36]
+  - [57, 37, 78, 36]
+  - [68, 38, 80, 37]
+  - [76, 39, 87, 39]
+  - [85, 42, 88, 38]
+  - [95, 45, 91, 37]
+  - [103, 46, 99, 37]
+  - [113, 46, 96, 38]
+  - [120, 44, 92, 41]
+  - [129, 26, 104, 45]
+  - [140, 28, 101, 45]
+grip_screws:
+  - [51, 81, 19.4]
+  - [74, 65, 18.7]

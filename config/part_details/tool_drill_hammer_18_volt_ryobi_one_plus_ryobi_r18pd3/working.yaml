@@ -1,0 +1,256 @@
+key: ryobi_r18pd3
+taxonomy_1: tool
+taxonomy_14: ryobi
+taxonomy_15: r18pd3
+taxonomy_2: drill
+taxonomy_3: hammer
+taxonomy_4: 18_volt_ryobi_one_plus
+title: Ryobi R18PD3 18 V ONE+ percussion drill
+source_model: R18PD3-0
+specifications:
+  plate_date: W01 Y2019
+  plate_voltage_v: 18
+  chuck_mm: 13
+  clutch_settings: 24
+  gears: 2
+  max_torque_nm: 50
+  no_load_rpm: [500, 1800]
+  impact_bpm: [6500, 23400]
+note: Two-speed percussion drill, bare tool. The 13 mm chuck capacity differs from its 44 mm black sleeve diameter.
+model_note: Rear to metal chuck face 210 mm, rear housing 54 mm, chuck 44 mm and foot 130 × 76 mm. Height about 195 mm. Check the grip contour and socket before designing a holder.
+dimension_note: Foot 130 × 76 mm. Chuck sleeve 44 mm.
+measurement_basis:
+  head: owner_measured
+  head_diameter_mm: owner_measured
+  width_mm: owner_measured
+  owner_measured: [body_length_mm, head_diameter_mm, chuck_diameter_mm, width_mm, shoe_length_mm]
+  approximate: [height_mm]
+  landmarks: In a 1000 px wide plate view the rear and nose lie at x241 and 723. Housing joint, clutch and band near x475, 537 and 606 imply 102, 129 and 159 mm. Reverse view gives 88, 117 and 149 mm. Use the top view to separate the mode ring and torque scale. Select 101, 128 and 151 mm with the measured endpoints fixed.
+  datums: Bare foot to gear switch. Rear wall across the motor at the cap, excluding the wider collar. Measure across the knurl peaks. No protruding bit.
+  length_conflict: DIY Garden reports 215 mm and B&Q lists 235 mm without matching endpoints. Use the owner's 210 mm on this tool.
+  limitations: Socket, grip stations, chuck recess, torque marks, vents, axis, heel setback and fasteners are photo estimates. Internal jaws and deeper cavity omitted.
+  units: mm
+  tolerance_mm: null
+detail_patterns:
+  front:
+    - Shoe wall
+    - Lamp bezel
+    - Work light
+    - Trigger
+    - Mode ring
+    - Keyless chuck
+    - Chuck nose
+  top:
+    - [Shoe rim, Socket plate]
+    - Lamp hood
+    - [Motor core, Motor shell, Crown]
+    - Top vent *
+    - Selector bed
+    - Gear window
+    - Speed switch
+    - Mode ring
+    - Torque scale
+    - Fluted collar
+    - Lime band
+    - Keyless chuck
+    - Ferrule
+    - Chuck nose
+side_detail_patterns:
+  - [Handle heel, Grip overmould]
+  - [Shoe rim, Shoe wall, Socket plate, Foot surround 1, Toe ramp, Heel crown]
+  - Foot badge 1
+  - Lamp hood
+  - Lamp bezel
+  - Work light
+  - Trigger
+  - Trigger guard
+  - [Motor core, Lower casing, Motor shell, Crown, Side casting 1]
+  - Rear cap
+  - Vent strip 1
+  - Louvre 1 *
+  - Badge 1
+  - Reverse 1
+  - Speed switch
+  - Mode ring
+  - Torque scale
+  - Fluted collar
+  - Lime band
+  - Keyless chuck
+  - Ferrule
+  - Chuck nose
+sources:
+  - title: Ryobi UK R18PD3-0
+    url: https://uk.ryobitools.eu/power-tools/drilling-and-screwdriving/combi-drill/r18pd3/r18pd3-0/
+    supports: ONE+ identity, 13 mm keyless chuck, two gears, clutch, light and product imagery.
+  - title: Ryobi R18PD3-0 product sheet
+    url: https://cloudfront.spanias.com/specs/r18pd3-0.pdf#page=1
+    supports: Speed and impact ranges, torque and side profile.
+  - title: DIY Garden kit review
+    url: https://diygarden.co.uk/drills-drivers/ryobi-r18pd3-cordless-18v-compact-percussion-drill-kit-review
+    supports: Length cross-check with different endpoints.
+  - title: B&Q R18PD3-0
+    url: https://www.diy.ie/departments/ryobi-18v-one-non-replaceable-carbon-brushed-cordless-combi-drill-bare-tool-r18pd3-0/4892210149145_BQ.prd
+    supports: Retailer dimensions rejected for bare-body modelling.
+print_title: Ryobi R18PD3
+model_label: R18PD3
+battery_platforms:
+  - 18_volt_ryobi_one_plus
+identification_status: workshop_nameplate
+holder_required: false
+model_kind: cordless_driver
+measurement_status: partially_measured
+parameters:
+  housing_profile: one_plus
+  interface: chuck
+  housing: one plus lime
+  accent: charcoal
+  plate_code: R18PD3
+  body_length_mm: 210
+  motor_end_mm: 101
+  clutch_mm: 128
+  chuck_start_mm: 151
+  chuck_diameter_mm: 44
+  mouth_mm: 15
+  drive_mm: 13
+  height_mm: 195
+  axis_mm: 161
+  head_diameter_mm: 54
+  selector_mm: 77
+  heel_mm: 19
+  width_mm: 76
+  shoe_length_mm: 130
+  socket_offset_mm: 36
+  socket_width_mm: 29
+  socket_length_mm: 35
+  grip_profile:
+    - [22, 44, 89, 34]
+    - [30, 42, 85, 36]
+    - [39, 39, 78, 36]
+    - [57, 37, 78, 36]
+    - [68, 38, 80, 37]
+    - [76, 39, 87, 39]
+    - [85, 42, 88, 38]
+    - [95, 45, 91, 37]
+    - [103, 46, 99, 37]
+    - [113, 46, 96, 38]
+    - [120, 44, 92, 41]
+    - [129, 26, 104, 45]
+    - [140, 28, 101, 45]
+  grip_screws:
+    - [51, 81, 19.4]
+    - [74, 65, 18.7]
+helpers:
+  three_d: three_d/cordless_driver
+  dimension: dimension/cordless_driver
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Drill
+  primary: R18PD3
+  size: 3x2
+  details:
+    - Ryobi
+    - 18 V ONE+
+run_blender: true
+blender:
+  width: 1080
+  height: 1080
+  samples: 20
+  bevel_mm: 0.22
+  objects:
+    - source: three_d_model/working.glb
+      rotation_deg: [0, 90, 0]
+  views:
+    render:
+      helper: blender/studio
+      eye: [-1, 0.64, 0.32]
+      margin: 1.13
+    render_side:
+      helper: blender/studio
+      eye: [-1, 0, 0.001]
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye: [1, 0, 0.001]
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye: [0, 1, 0.001]
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye: [0, -1, 0.001]
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye: [0, 0, 1]
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye: [0, 0.001, -1]
+      transparent: true
+review_sheet:
+  subtitle: ONE+ 18 V   /   Percussion drill with empty foot and no bit.
+  views:
+    render: Studio view
+    render_side: Logo side
+    render_rear: Rear cap
+    render_top: Gear selector
+    render_bottom: Empty foot
+  checks:
+    Rear to chuck: body_length_mm
+    Foot width: width_mm
+    Approx. height: height_mm
+  notes:
+    - The 44 mm black sleeve surrounds a 13 mm keyless chuck.
+    - The post socket is simplified. Confirm clearance before making a holder.
+photo_comparison:
+  layout: grid
+  order: [logo, plate, front, rear, top, sole]
+  sections:
+    Owner readings: Rear to chuck 210 mm, housing 54 mm, chuck 44 mm, foot 130 × 76 mm and height about 195 mm.
+    Estimates: Check the handle, controls, socket and internal clearances against the tool.
+workshop_views:
+  logo:
+    file: PXL_20261228_132542438.jpg
+    window: [600, 60, 2910, 2170]
+    view: render_side
+    observation: Vent banks and work light.
+  plate:
+    file: PXL_20261228_132550494.jpg
+    window: [880, 170, 3050, 2180]
+    view: render_opposite
+    observation: Mode and torque rings.
+  front:
+    file: PXL_20261228_132556934.jpg
+    window: [1570, 20, 2410, 2090]
+    view: render_front
+    observation: Chuck face and bare shoe.
+  rear:
+    file: PXL_20261228_132546441.jpg
+    window: [1410, 95, 2280, 2150]
+    view: render_rear
+    observation: Rear cap and grip transition.
+  top:
+    file: PXL_20261228_132652380.jpg
+    window: [436, 580, 1570, 3950]
+    view: render_top
+    observation: Speed switch and twin vents.
+  sole:
+    file: PXL_20261228_132600063.jpg
+    window: [1550, 430, 2640, 2000]
+    view: render_bottom
+    observation: Socket and shelf.
+  nameplate:
+    file: PXL_20261228_132552839.jpg
+    observation: Original workshop identification.

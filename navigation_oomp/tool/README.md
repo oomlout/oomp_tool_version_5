@@ -3,9 +3,10 @@
 
 [Up one level](../)
 
-- [Battery](battery/) (13)
-- [Drill](drill/) (1)
+- [Battery](battery/) (15)
+- [Drill](drill/) (2)
 - [Drill Cleaner](drill_cleaner/) (2)
+- [Glue Gun](glue_gun/) (1)
 - [Hex Key](hex_key/) (6)
 - [Impact Driver](impact_driver/) (2)
 - [Knife](knife/) (3)

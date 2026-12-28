@@ -77,6 +77,13 @@ def part_page(**kwargs):
              "", f'**{model_label(part)}.** {part["model_note"]}']
     if part.get("note"):
         lines.extend(["", part["note"]])
+    evidence = part.get("measurement_basis", {})
+    if evidence.get("landmarks") and evidence.get("datums"):
+        lines.extend(["", "## Measurement notes", "", evidence["datums"], "",
+                      evidence["landmarks"], ""])
+        if evidence.get("length_conflict"):
+            lines.extend([evidence["length_conflict"], ""])
+        lines.extend([evidence["limitations"], ""])
     if (folder / "three_d_model/render.png").is_file():
         lines.extend(["", f"![Blender render of {title}](three_d_model/render.png)"])
     lines.extend(["", "<details><summary>OOMP taxonomy</summary>", "",
@@ -178,7 +185,7 @@ def cordless_index(**kwargs):
     root = kwargs.get("root", ROOT)
     tools = kwargs["tools"]
     lines = [
-        "# Cordless tools and DeWalt XR batteries", "",
+        "# Cordless tools, batteries and chargers", "",
         "[Tool catalogue](../README.md) · [Populate declarations](../config/part_details/)", "",
         "Each tool body, removable battery and charger has its own OOMP record. "
         "Open a part for the exact model, taxonomy and source links.",
@@ -195,7 +202,7 @@ def cordless_index(**kwargs):
         if subtype == "pack":
             lines.extend(["Packs are ordered by capacity at 18 V. Each FLEXVOLT row includes the rating at 54 V for the same pack.", ""])
             if (root / "output/pdf/battery_all.png").is_file():
-                lines.extend(["[![Battery packs at a common scale](../output/pdf/battery_all.png)](../output/pdf/battery_all.pdf)", ""])
+                lines.extend(["[![DeWalt packs at a common scale](../output/pdf/battery_all.png)](../output/pdf/battery_all.pdf)", ""])
             group.sort(key=pack_capacity)
         lines.extend(["| Part | Source model |", "| --- | --- |"])
         for part in group:
@@ -223,7 +230,7 @@ def indexes(**kwargs):
             continue
         part = read_yaml(folder / "working.yaml")
         published += 1
-        if "18_volt_dewalt_xr" in part.get("battery_platforms", []) + part.get("reported_battery_platforms", []):
+        if part.get("battery_platforms") or part.get("reported_battery_platforms"):
             cordless.append(part)
         if (folder / "three_d_model/render.png").is_file():
             rendered_tools.append(part)
@@ -278,11 +285,19 @@ def indexes(**kwargs):
     lines = ["# OOMP tool catalogue", ""]
     if all((root / "output/focus" / name).is_file() for name in ("focus.png", "focus.blend")):
         lines.extend([
-            "[![Impact driver, three battery families, hand tools and printed dimension drawings on the workbench](output/focus/focus.png)](output/focus/focus.png)",
+            "[![DeWalt drill, two impact drivers and three battery packs beside two A4 drawings](output/focus/focus.png)](output/focus/focus.png)",
             "",
             "[Open the Blender scene](output/focus/focus.blend) · [Print the two drawings](BLENDER.md#workbench-scene) · [Scene layout](config/focus.yaml)",
             "",
         ])
+        featured = []
+        for item in read_yaml(root / "config/focus.yaml")["items"]:
+            directory = root / "parts" / item["part"]
+            if (directory / "README.md").is_file():
+                model = read_yaml(directory / "working.yaml")["model_label"]
+                featured.append(f'[{model}](parts/{directory.name}/README.md)')
+        if featured:
+            lines.extend(["**On the workbench**  " + " · ".join(featured), ""])
     lines.extend([
         f"Browse {published} workshop tools, batteries, chargers and stationery items by [taxonomy](navigation_oomp/README.md) or [holder layout](HOLDERS.md). Each part page links to its available drawings, models and sources.",
         "",
@@ -295,10 +310,13 @@ def indexes(**kwargs):
     examples = [f"[{label}]({sample}/{name})" for label, name in drawings if (root / sample / name).is_file()]
     if examples:
         lines.extend(["", "Example outputs for the Draper stapler · " + " · ".join(examples)])
+    if (root / "output/pdf/ryobi_one_plus.pdf").is_file():
+        lines.extend(["", "## Ryobi ONE+", "",
+                      "[![Ryobi ONE+ tools and batteries](output/pdf/ryobi_one_plus.png)](output/pdf/ryobi_one_plus.pdf)"])
     if (root / "output/pdf/battery_all.pdf").is_file():
-        lines.extend(["", "## Batteries at a common scale", "",
+        lines.extend(["", "## DeWalt batteries at a common scale", "",
                       "[![Standard XR, POWERSTACK and FLEXVOLT side profiles](output/pdf/battery_all.png)](output/pdf/battery_all.pdf)", "",
-                      "[All twelve](output/pdf/battery_all.pdf) · "
+                      "[All twelve DeWalt packs](output/pdf/battery_all.pdf) · "
                       "[Standard XR](output/pdf/battery_standard_xr.pdf) · "
                       "[POWERSTACK](output/pdf/battery_powerstack.pdf) · "
                       "[FLEXVOLT](output/pdf/battery_flexvolt.pdf)"])
@@ -361,6 +379,9 @@ def main(**kwargs):
         working_contact_sheets.main(root=root)
         import working_battery_contact_sheets
         working_battery_contact_sheets.main(root=root)
+        import working_review
+        working_review.platform_sheet(root=root, platform="18_volt_ryobi_one_plus",
+                                      title="Ryobi ONE+   /   18 V", filename="ryobi_one_plus")
     indexes(**kwargs)
 
 

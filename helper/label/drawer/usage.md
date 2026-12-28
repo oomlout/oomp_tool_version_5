@@ -1,4 +1,4 @@
-# label/drawer · 54 matches
+# label/drawer · 59 matches
 
 - [stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style](../../../parts/stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style/)
 - [stationery_felt_tip_pen_clear_lid_bic](../../../parts/stationery_felt_tip_pen_clear_lid_bic/)
@@ -19,9 +19,13 @@
 - [tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182](../../../parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/)
 - [tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184](../../../parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/)
 - [tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518](../../../parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/)
+- [tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13](../../../parts/tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13/)
+- [tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50](../../../parts/tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50/)
 - [tool_drill_cleaner_m3_tdpb](../../../parts/tool_drill_cleaner_m3_tdpb/)
 - [tool_drill_cleaner_m6_tdpb](../../../parts/tool_drill_cleaner_m6_tdpb/)
 - [tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778](../../../parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/)
+- [tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3](../../../parts/tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3/)
+- [tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu](../../../parts/tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu/)
 - [tool_hex_key_1_5_mm](../../../parts/tool_hex_key_1_5_mm/)
 - [tool_hex_key_2_5_mm](../../../parts/tool_hex_key_2_5_mm/)
 - [tool_hex_key_2_mm](../../../parts/tool_hex_key_2_mm/)
@@ -38,6 +42,7 @@
 - [tool_nozzle_changer_tdpb](../../../parts/tool_nozzle_changer_tdpb/)
 - [tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467](../../../parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/)
 - [tool_pliers_needle_nose_130_mm_length_blue](../../../parts/tool_pliers_needle_nose_130_mm_length_blue/)
+- [tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj](../../../parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/)
 - [tool_screw_driver_multi_driver_200_mm_quikpik](../../../parts/tool_screw_driver_multi_driver_200_mm_quikpik/)
 - [tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic](../../../parts/tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic/)
 - [tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001](../../../parts/tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001/)

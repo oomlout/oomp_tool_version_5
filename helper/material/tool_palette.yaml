@@ -1,4 +1,16 @@
 # Preserve the reference model colours independently of printed filament colours.
+one plus lime:
+  helper: material/plastic
+  rgb: [197, 216, 43]
+  roughness: 0.36
+clear plastic:
+  helper: material/plastic
+  rgb: [207, 224, 233]
+  roughness: 0.14
+moulded grey:
+  helper: material/plastic
+  rgb: [143, 143, 140]
+  roughness: 0.39
 red vinyl:
   helper: material/rubber
   rgb: [175, 27, 40]

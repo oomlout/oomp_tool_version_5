@@ -57,6 +57,41 @@ def test_numbered_taxonomy_and_catalogue_ids():
         assert found == set(declared)
 
 
+def test_ryobi_populate_and_publication(tmp_path):
+    options = {
+        "root": tmp_path,
+        "reference_root": ROOT / "source_file/tool_references",
+        "filter": "ryobi",
+    }
+    working.main(**options)
+    expected = {
+        "r18pd3": [195,210,76],
+        "r18glu": [168,207.995,72],
+        "rb18l13": [135,81,88],
+        "rb18l50": [135,81,105],
+    }
+    guide = (tmp_path / "parts/CORDLESS_TOOL_TAXONOMY.md").read_text(encoding="utf-8")
+    for folder, part in records(**options):
+        model = part["taxonomy_15"]
+        assert part["taxonomy_4"] == "18_volt_ryobi_one_plus"
+        assert folder.name in guide
+        populated = read_yaml(tmp_path / "parts_source" / folder.name / "working.yaml")
+        assert part["oobb_details"]["segments"] == populated["oobb_details"]["segments"]
+        for view in part["workshop_views"].values():
+            assert (folder / view["file"]).is_file()
+        mesh = trimesh.load_mesh(folder / "three_d_model/working.stl")
+        assert mesh.is_volume
+        assert mesh.extents.tolist() == pytest.approx(expected.pop(model),abs=0.002)
+        for asset in ("working.svg","working_a4.svg","outline.svg","label_drawer.svg"):
+            assert (folder / asset).stat().st_size > 100
+        drawing = (folder / "working_a4.svg").read_text(encoding="utf-8")
+        if model.startswith("rb"):
+            assert "POST AND CATCHES" in drawing and "THUMB RELEASE" not in drawing
+        elif model == "r18glu":
+            assert "Inlet to tip" in drawing and "197 HEAD" not in drawing
+    assert not expected
+
+
 def test_cordless_populate_and_publication(tmp_path):
     options = {
         "root": tmp_path,
@@ -212,8 +247,24 @@ def test_cordless_populate_and_publication(tmp_path):
                     assert sheet.size == size
                     sheet.verify()
         elif model == "fk_xbj":
-            assert not part["oobb_details"]["run_scad"]
-            assert not (folder / "three_d_model").exists()
+            assert part["oobb_details"]["run_scad"] and part["run_blender"]
+            assert part["model_kind"] == "trim_router"
+            assert part["parameters"]["nameplate"] == "GGEEBOOD"
+            assert len(part["workshop_views"]) == 6
+            mesh = trimesh.load_mesh(folder / "three_d_model/working.stl")
+            assert mesh.is_volume and len(mesh.split()) == 1
+            assert mesh.extents[[0,2]].tolist() == pytest.approx([88,171])
+            for name in ("working_a4", "working", "label_drawer", "outline"):
+                assert (folder / (name + ".svg")).is_file()
+            for item in part["workshop_views"].values():
+                assert (folder / item["file"]).is_file()
+            for name in part["blender"]["views"]:
+                path = folder / "three_d_model" / (name + ".png")
+                Image.new("RGB", (20, 20), "grey").save(path)
+            working_review.publish(folder=folder, part=part)
+            with Image.open(folder / "comparison.png") as sheet:
+                assert sheet.size == (2160, 1620)
+                sheet.verify()
             assert "Not to scale" in (folder / "measurement.svg").read_text(encoding="utf-8")
             assert "measurement.svg" in (folder / "README.md").read_text(encoding="utf-8")
         else:

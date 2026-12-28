@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ONE+ cordless glue gun · OOMP tools</title><style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(115deg,#ffd6e0,#ffecd2 18%,#fff9c4 33%,#c8f7dc 49%,#c4f1f9 64%,#c3e0ff 78%,#e5d4ff 92%,#ffc8dd) fixed;color:#2d3748;font:16px/1.55 Inter,"Segoe UI",sans-serif}
+main{max-width:1300px;margin:auto;padding:28px 4vw 80px}
+h1,h2,h3{font-family:Poppins,"Segoe UI",sans-serif;line-height:1.15;letter-spacing:-.035em;margin:.3em 0 .6em}h1{font-size:clamp(2.2rem,5vw,3.7rem)}h2{font-size:1.55rem}
+header,article,.bar,section{background:#ffffffdc;border:1px solid #fff;border-radius:24px;padding:24px;box-shadow:0 12px 36px #33457610;overflow-wrap:anywhere}
+header{padding:clamp(22px,3vw,38px);margin:16px 0}header p{max-width:60rem; font-size:1.12rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:18px}
+.bar,nav,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.bar{margin:18px 0;padding:14px 20px}
+a{color:#4f409f;text-underline-offset:4px;font-weight:650}
+button,input,select{min-width:0;max-width:100%;border:1px solid #c8c9de;background:white;padding:10px 16px;color:inherit;font:inherit;border-radius:14px}input{flex:1 1 235px}button{cursor:pointer}button:hover,button.active{color:white;background:#5743b2}
+small,.pill{font-weight:700;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:#5743b2}.pill{float:right;padding:4px 10px;border-radius:20px;background:#ffecd2;color:#843f00}.Verified{background:#c8f7dc;color:#165d44}
+section{margin:16px 0}article{display:flex;flex-direction:column;gap:12px;min-width:0}article p,article h2{margin:0}article .links{margin-top:auto}img,.missing{width:100%;object-fit:contain;height:180px;background:white;border-radius:16px;padding:8px}.missing{display:grid;place-items:center}section img{height:320px}
+pre,code{font:14px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:18px;border-radius:14px;background:#f4f4ff}summary{cursor:pointer;color:#493b93;font-weight:600}li{margin:5px 0}
+[hidden]{display:none!important}#count{margin-left:auto}nav{padding:0 4px}.brand{font-weight:800;letter-spacing:.06em;color:#5140a9;margin-right:auto}
+@media(max-width:600px){main{padding:14px}article,section{padding:16px}button{padding:8px 10px}}
+@media(prefers-contrast:more){article,header,section,.bar{background:white;border-color:#2d3748}}
+
+header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{text-decoration:underline}
+.location{display:block;margin:.45rem 0;overflow-wrap:anywhere;font-size:.87rem}.location code{white-space:normal}
+</style>
+<main><nav><a class="brand" href="../../documentation.html">OOMP tools / Helpers</a>
+<a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>three d</small><h1>ONE+ cordless glue gun</h1><p>Draw a fixed glue gun with a top feed window and post socket.</p><p>Avoid when the design needs a functional heater, internal feed or plug dimensions.</p>
+<strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/three_d/glue_gun/working.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/three_d/one_plus.py"><code>helper/three_d/one_plus.py</code></a><a class="location" href="../../../helper/three_d/battery_pack/markings.py"><code>helper/three_d/battery_pack/markings.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/lettering.py"><code>helper/three_d/cordless_driver/lettering.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/working.py"><code>helper/three_d/cordless_driver/working.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/single_light.py"><code>helper/three_d/cordless_driver/single_light.py</code></a><a class="location" href="../../../helper/three_d/primitives.py"><code>helper/three_d/primitives.py</code></a><a class="location" href="../../../helper/three_d/preview.py"><code>helper/three_d/preview.py</code></a><a class="location" href="../../../helper/dimension/projection.py"><code>helper/dimension/projection.py</code></a><a class="location" href="../../../working_photo_tools.py"><code>working_photo_tools.py</code></a><a class="location" href="../../../tool_model.py"><code>tool_model.py</code></a><a class="location" href="../../../helper/material/tool_palette.yaml"><code>helper/material/tool_palette.yaml</code></a><a class="location" href="../../../helper/material/settings.py"><code>helper/material/settings.py</code></a><a class="location" href="../../../helper/blender/pipeline.py"><code>helper/blender/pipeline.py</code></a></details></header>
+<nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
+<a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># three_d/glue_gun
+
+Draw a fixed glue gun with a top feed window and post socket.
+
+Avoid when the design needs a functional heater, internal feed or plug dimensions.
+
+## Source files relative to the project root
+
+- [`helper/three_d/glue_gun/working.py`](working.py)
+
+## Run from the repository root
+
+```sh
+python action_helper.py example three_d/glue_gun
+python action_helper.py test three_d/glue_gun
+python action_helper.py docs three_d/glue_gun
+```
+
+## Example input
+
+```yaml
+housing: one plus lime
+accent: charcoal
+plate_code: R18GLU
+body_length_mm: 197
+height_mm: 168
+slope_deg: 7
+head_diameter_mm: 47
+nozzle_diameter_mm: 20
+nozzle_opening_mm: 3
+feed_diameter_mm: 11
+heel_mm: -12
+width_mm: 72
+shoe_length_mm: 131
+socket_offset_mm: 36
+socket_width_mm: 29
+socket_length_mm: 35
+grip_profile:
+  - [21, 3, 48, 39]
+  - [31, 3, 42, 37]
+  - [54, 5, 44, 36]
+  - [67, 7, 45, 36]
+  - [74, 8, 57, 37]
+  - [88, 10, 59, 36]
+  - [110, 13, 62, 36]
+  - [124, 12, 65, 38]
+  - [133, 3, 75, 41]
+grip_screws:
+  - [23, 92, 18.2]
+  - [40, 69, 18.7]
+```
+
+## Expected result
+
+External housing in millimetres, on its side.
+
+## Parameters
+
+- slope_deg (number, degrees, required, min 4, max 10) Downward inclination along the feed axis.
+- heel_mm (number, mm, required, min -24, max 35) Heel offset from the housing rear.
+- socket_offset_mm (number, mm, required, min 30, max 42) Centre of socket from heel.
+- socket_width_mm (number, mm, required, min 24, max 34) Estimated transverse aperture.
+- socket_length_mm (number, mm, required, min 30, max 40) Estimated fore and aft aperture.
+- grip_screws (array, required) Screw centres as Y, height and outside half width in mm.
+- housing (string, required) Shell finish.
+- accent (string, required) Control finish.
+- plate_code (string, required) Short model marking.
+- body_length_mm (number, mm, required, min 170, max 205) Rear to nozzle tip along the base.
+- height_mm (number, mm, required, min 155, max 180) Standing height.
+- head_diameter_mm (number, mm, required, min 43, max 52) Maximum rear housing width.
+- nozzle_diameter_mm (number, mm, required, min 17, max 24) Widest nozzle section.
+- nozzle_opening_mm (number, mm, required, min 2, max 4) Nozzle hole diameter.
+- feed_diameter_mm (number, mm, required, min 10, max 12) Nominal stick diameter.
+- width_mm (number, mm, required, min 68, max 78) Empty foot width.
+- shoe_length_mm (number, mm, required, min 120, max 138) Empty foot length.
+- grip_profile (array, required) Grip stations in mm as height, rear, front and width.
+
+## Selection
+
+```json
+{&quot;fields&quot;: {&quot;model_kind&quot;: [&quot;glue_gun&quot;]}}
+```
+
+## Verification
+
+Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+
+The foot remains level and shares the ONE+ socket and handle routines with the drill. Set the heater and tip along the feed axis first, rotate the entire assembly down, then translate to the measured height. This keeps the inlet-to-tip length independent of the horizontal envelope. Use the empty sole as the height datum. The example checks both lengths, the direction of slope, the rear shell, nozzle root and foot. Openings are shallow and the trigger is fixed.
+
+## Local dependencies
+
+- [`helper/three_d/one_plus.py`](../../../helper/three_d/one_plus.py)
+- [`helper/three_d/battery_pack/markings.py`](../../../helper/three_d/battery_pack/markings.py)
+- [`helper/three_d/cordless_driver/lettering.py`](../../../helper/three_d/cordless_driver/lettering.py)
+- [`helper/three_d/cordless_driver/working.py`](../../../helper/three_d/cordless_driver/working.py)
+- [`helper/three_d/cordless_driver/single_light.py`](../../../helper/three_d/cordless_driver/single_light.py)
+- [`helper/three_d/primitives.py`](../../../helper/three_d/primitives.py)
+- [`helper/three_d/preview.py`](../../../helper/three_d/preview.py)
+- [`helper/dimension/projection.py`](../../../helper/dimension/projection.py)
+- [`working_photo_tools.py`](../../../working_photo_tools.py)
+- [`tool_model.py`](../../../tool_model.py)
+- [`helper/material/tool_palette.yaml`](../../../helper/material/tool_palette.yaml)
+- [`helper/material/settings.py`](../../../helper/material/settings.py)
+- [`helper/blender/pipeline.py`](../../../helper/blender/pipeline.py)
+</pre></nav>
+<section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="ONE+ cordless glue gun" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a></div><p>External housing in millimetres, on its side.</p>
+<pre>python action_helper.py example three_d/glue_gun
+python action_helper.py test three_d/glue_gun</pre></section>
+<section><h2>Parameters</h2><ul><li>slope_deg (number, degrees, required, min 4, max 10) Downward inclination along the feed axis.</li><li>heel_mm (number, mm, required, min -24, max 35) Heel offset from the housing rear.</li><li>socket_offset_mm (number, mm, required, min 30, max 42) Centre of socket from heel.</li><li>socket_width_mm (number, mm, required, min 24, max 34) Estimated transverse aperture.</li><li>socket_length_mm (number, mm, required, min 30, max 40) Estimated fore and aft aperture.</li><li>grip_screws (array, required) Screw centres as Y, height and outside half width in mm.</li><li>housing (string, required) Shell finish.</li><li>accent (string, required) Control finish.</li><li>plate_code (string, required) Short model marking.</li><li>body_length_mm (number, mm, required, min 170, max 205) Rear to nozzle tip along the base.</li><li>height_mm (number, mm, required, min 155, max 180) Standing height.</li><li>head_diameter_mm (number, mm, required, min 43, max 52) Maximum rear housing width.</li><li>nozzle_diameter_mm (number, mm, required, min 17, max 24) Widest nozzle section.</li><li>nozzle_opening_mm (number, mm, required, min 2, max 4) Nozzle hole diameter.</li><li>feed_diameter_mm (number, mm, required, min 10, max 12) Nominal stick diameter.</li><li>width_mm (number, mm, required, min 68, max 78) Empty foot width.</li><li>shoe_length_mm (number, mm, required, min 120, max 138) Empty foot length.</li><li>grip_profile (array, required) Grip stations in mm as height, rear, front and width.</li></ul><h2>Verification</h2><p>The foot remains level and shares the ONE+ socket and handle routines with the drill. Set the heater and tip along the feed axis first, rotate the entire assembly down, then translate to the measured height. This keeps the inlet-to-tip length independent of the horizontal envelope. Use the empty sole as the height datum. The example checks both lengths, the direction of slope, the rear shell, nozzle root and foot. Openings are shallow and the trigger is fixed.</p></section>
+<section id="usage"><h2>Used by</h2><details><summary>1 matches</summary><ul><li><a href="../../../parts/tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu/">tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu</a></li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
+const buttons = document.querySelectorAll('[data-mode]');
+let mode = "Helpers";
+function filter(){
+  const terms = document.querySelector('#find').value.toLowerCase().trim().split(/\s+/);
+  const category = document.querySelector('#category').value;
+  let count = 0;
+  for(const card of cards){
+    card.hidden = (category && card.dataset.category !== category) ||
+                  !terms.every(w => card.dataset.text.includes(w));
+    if(!card.hidden) count++;
+    for(const pane of card.querySelectorAll('[data-pane]')){
+      pane.hidden = !pane.dataset.pane.split(' ').includes(mode);
+    }
+  }
+  document.querySelector('#count').textContent = count + " of " + cards.length;
+}
+if(document.querySelector('#find')){
+  for(const button of buttons) button.onclick = () => {
+    mode = button.dataset.mode;
+    for(const other of buttons){
+      other.classList.toggle('active', other === button);
+      other.setAttribute('aria-pressed', String(other === button));
+    }
+    filter();
+  };
+  document.querySelector('#find').oninput = filter;
+  document.querySelector('#category').onchange = filter;
+  filter();
+}
+for(const button of document.querySelectorAll('[data-copy]')){
+  button.onclick = async () => {
+    const source = button.nextElementSibling;
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+      button.textContent = 'Copied';
+    } catch {
+      source.hidden = false;
+      const range = document.createRange();
+      range.selectNodeContents(source);
+      window.getSelection().removeAllRanges();
+      window.getSelection().addRange(range);
+      button.textContent = 'Selected · press Ctrl+C';
+    }
+  };
+}
+</script></html>

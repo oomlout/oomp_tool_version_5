@@ -15,13 +15,19 @@ def action(**kwargs):
     segments = part.get("oobb_details",{}).get("segments")
     layers = part.get("detail_patterns",{})
     parameters = part["parameters"]
+    post = parameters.get("post_height_mm")
+    mount = "Post and catches" if post else "Slide and latch"
+    datum = "Post at left" if post else "Release at left"
+    style = "Post pack" if post else "Slide pack"
+    interface = "post and catch" if post else "rail and latch"
     title = part["print_title"]
     gauge_present = parameters.get("gauge_present", True)
     front_gauge = gauge_present and parameters.get("gauge_end", "rear") == "front"
     rear_label = "Gauge and release" if front_gauge else "Gauge end" if gauge_present else "Rear end"
     if not segments:
         from helper._framework.discovery import registry
-        segments = registry().require("three_d/battery_pack").run(**parameters)
+        recipe = part.get("helpers", {}).get("three_d", "three_d/battery_pack")
+        segments = registry().require(recipe).run(**parameters)
     pieces = solids(segments=segments)
 
     def elevation(name,rotation):
@@ -38,10 +44,12 @@ def action(**kwargs):
     shoulder = parameters["shoulder_mm"]
     basis = part.get("measurement_basis",{}).get("envelope")
     status = "Published" if basis=="manufacturer_nominal" else "Reference"
+    if basis == "owner_measured":
+        status = "Measured"
     if paper == "standalone":
         panels = [
             view_panel(side, label="Side profile", box=(22,90,310,292), seams=s_lines),
-            view_panel(top, label="Slide and latch", box=(343,90,310,292), seams=t_lines),
+            view_panel(top, label=mount, box=(343,90,310,292), seams=t_lines),
             view_panel(gauge, label=rear_label, box=(664,90,274,292), seams=g_lines),
         ]
         return f"""<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470">
@@ -53,10 +61,10 @@ def action(**kwargs):
 .dim {{stroke:#587674;stroke-width:1}} .measure {{font-size:14px;text-anchor:middle}}</style>
 <rect width="960" height="470" fill="white"/>
 <text class="title" x="22" y="38">{escape(title)}</text>
-<text x="22" y="67">Slide pack   /   Release at left   /   Independently scaled views</text>
+<text x="22" y="67">{style}   /   {datum}   /   Independently scaled views</text>
 {''.join(panels)}
 <text x="22" y="416" class="label">{status} envelope   {length:g} × {width:g} × {height:g} mm</text>
-<text x="22" y="445">Shoulder estimate   {shoulder:g} mm   /   Confirm rail and latch clearances on the pack.</text></svg>"""
+<text x="22" y="445">Shoulder estimate   {shoulder:g} mm   /   Confirm {interface} clearances on the pack.</text></svg>"""
 
     release,r_lines = elevation("release",[-90,-90,0] if front_gauge else [-90,90,0])
     scale = fit_scale(length,max(width,height),78,47)
@@ -66,8 +74,8 @@ def action(**kwargs):
     sheet.line(6,88,190,88,GUIDE)
     sheet.caption(12,16,"01   Side profile")
     sheet.caption(109,16,"02   Fuel gauge" if gauge_present else "02   Rear end")
-    sheet.caption(12,98,"03   Slide and latch")
-    sheet.caption(109,98,"04   Rear end" if front_gauge else "04   Thumb release")
+    sheet.caption(12,98,"03   "+mount)
+    sheet.caption(109,98,"04   Rounded heel" if post else "04   Rear end" if front_gauge else "04   Thumb release")
     sheet.caption(197,16,"05   Reference dimensions")
     def draw(proj,lines,x,y):
         return view(sheet=sheet,projection=proj,seams=lines,centre=(x,y),scale=scale)
@@ -83,9 +91,9 @@ def action(**kwargs):
     sheet.text(197,55,"Length × width × height")
     sheet.line(197,64,284,64,GUIDE)
     sheet.text(197,76,f"Estimated shoulder     {shoulder:g} mm",bold=True)
-    sheet.text(197,86,"From base to casing below slide")
-    sheet.text(197,103,"Release at left in views 01 and 03.")
-    sheet.text(197,112,"Latch shown at rest.")
+    sheet.text(197,86,"Base to shell below landing" if post else "From base to casing below slide")
+    sheet.text(197,103,datum+" in views 01 and 03.")
+    sheet.text(197,112,f"Model post above landing     {post:g} mm" if post else "Latch shown at rest.")
     sheet.text(197,121,"Check on the actual pack before use.")
     sheet.line(215,145,265,145,GUIDE)
     for i in range(51):
@@ -95,13 +103,14 @@ def action(**kwargs):
     return sheet.finish(
         brand="OOMP   /   Cordless tools",
         title=title,
-        subtitle="Slide pack   /   External reference",
+        subtitle=style+"   /   External reference",
         scale=ratio(scale),
         code=digest_for(part["oomp_id"])[:6],
         phrase=printed_codes(part)[1].replace("_"," "),
         notes=[
+            "Overall size includes both catches and post." if post else
             "Overall size includes the release and gauge." if gauge_present else "Overall size includes the release and rear end.",
-            "Rails and latch are estimated from photographs.",
+            "Post section and catches are estimates." if post else "Rails and latch are estimated from photographs.",
             "Verify the fit before designing a holder.",
         ],
     )

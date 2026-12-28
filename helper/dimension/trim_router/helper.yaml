@@ -1,0 +1,42 @@
+title: Trim router measurements
+use: Separate the measured plate and shoe surfaces from the external silhouette.
+avoid: a hole drilling template or a moving tool envelope is required.
+result: SVG front, side and underside views with measured datums.
+inputs:
+  part:
+    type: mapping
+    description: Resolved trim router with outline dimensions.
+  paper:
+    type: string
+    choices: [standalone, a4]
+    default: standalone
+    description: Output format.
+  label:
+    type: string
+    default: External tool reference
+    description: Reference drawing label.
+match:
+  fields:
+    model_kind: [trim_router]
+dependencies:
+  - helper/dimension/cordless_driver/working.py
+  - helper/dimension/tool_orthographic/sheet.py
+  - helper/dimension/tool_orthographic/working.py
+  - helper/dimension/a4.py
+  - helper/dimension/oomlout-LOGO-unshaded-vector.svg
+  - oomp_labels.py
+  - bip_39_wordlist.txt
+  - helper/three_d/trim_router/helper.yaml
+  - helper/three_d/trim_router/working.py
+  - helper/three_d/battery_pack/working.py
+  - helper/three_d/battery_pack/markings.py
+  - helper/three_d/cordless_driver/lettering.py
+  - helper/three_d/cordless_driver/single_light.py
+  - helper/three_d/primitives.py
+  - helper/three_d/preview.py
+  - helper/dimension/projection.py
+  - working_photo_tools.py
+  - tool_model.py
+  - helper/material/tool_palette.yaml
+  - helper/material/settings.py
+  - helper/blender/pipeline.py

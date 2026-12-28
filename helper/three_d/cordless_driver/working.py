@@ -302,6 +302,11 @@ def action(**kwargs):
     if gap < (97 if interface == "chuck" else 24):
         raise ValueError("Insufficient length for nose")
     body = Body(axis=height-diameter/2, housing=housing, accent=accent)
+    if profile == "one_plus":
+        if interface != "chuck":
+            raise ValueError("The ONE+ percussion profile needs a chuck")
+        from . import percussion
+        return percussion.build(body, **kwargs)
     if profile == "single_light":
         from . import single_light
         body.axis -= 2

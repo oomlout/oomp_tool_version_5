@@ -1,0 +1,221 @@
+key: ryobi_r18glu
+taxonomy_1: tool
+taxonomy_14: ryobi
+taxonomy_15: r18glu
+taxonomy_2: glue_gun
+taxonomy_4: 18_volt_ryobi_one_plus
+title: Ryobi R18GLU 18 V ONE+ cordless glue gun
+source_model: R18GLU-0
+specifications:
+  plate_year: 2018
+  plate_voltage_v: 18
+  type: II
+  stick_mm: 11
+  opening_mm: 3
+  trigger: two_finger
+note: The empty glue gun has an inlet above the heel, a top feed window and a two-finger trigger. The nozzle reading covers the outside of its black shroud.
+model_note: Inlet to tip 197 mm on the sloping feed axis, 47 mm across the back, 20 mm nozzle root, 131 × 72 mm foot and roughly 168 mm high. The foot extends behind the inlet.
+dimension_note: Foot 131 × 72 mm. Nozzle root 20 mm.
+measurement_basis:
+  head: owner_measured
+  head_diameter_mm: owner_measured
+  width_mm: owner_measured
+  owner_measured: [body_length_mm, head_diameter_mm, nozzle_diameter_mm, width_mm, shoe_length_mm]
+  approximate: [height_mm]
+  datums: Empty foot to highest point. Take inlet to tip along the glue path. The projected overall span includes the rearward heel. Back width is across the casing, excluding thin graphics.
+  landmarks: In an 850 px wide logo view, inlet (551,95) and tip (156,142) give a 6.8 degree drop. Nozzle transition near x220 gives about 32 mm to tip. Rear edge of foot around x580 extends about 14 mm behind the inlet. Allow for perspective at the sole.
+  limitations: Slope, setback, switch, screw positions, ribs, socket and grip sections are estimates. Only shallow recesses represent inlet and nozzle.
+  units: mm
+  tolerance_mm: null
+detail_patterns:
+  front:
+    - Shoe wall
+    - Toe ramp
+    - Trigger
+    - Heater shell
+    - Nozzle seat
+    - Nozzle root
+    - Nozzle tip
+  top:
+    - [Shoe rim, Socket plate]
+    - Toe ramp
+    - Feed inlet
+    - Heater shell
+    - Inspection window
+    - Heater fin *
+    - Nozzle seat
+    - Nozzle root
+    - Nozzle taper
+    - Nozzle tip
+side_detail_patterns:
+  - [Handle heel, Grip overmould]
+  - [Shoe rim, Shoe wall, Socket plate, Foot surround 1, Toe ramp, Heel crown]
+  - Foot badge 1
+  - Trigger
+  - Underbody
+  - Feed bridge
+  - Feed inlet
+  - Heater shell
+  - Plate strip
+  - Case bolt *
+  - Nozzle seat
+  - Nozzle root
+  - Nozzle taper
+  - Nozzle tip
+sources:
+  - title: Ryobi R18GLU-0 product sheet
+    url: https://cloudfront.spanias.com/specs/r18glu_0.pdf#page=1
+    supports: Product profile, 11 mm glue stick, 3 mm nozzle opening and two-finger trigger.
+print_title: Ryobi R18GLU
+model_label: R18GLU
+battery_platforms:
+  - 18_volt_ryobi_one_plus
+identification_status: workshop_nameplate
+holder_required: false
+model_kind: glue_gun
+measurement_status: partially_measured
+parameters:
+  housing: one plus lime
+  accent: charcoal
+  plate_code: R18GLU
+  body_length_mm: 197
+  height_mm: 168
+  slope_deg: 7
+  head_diameter_mm: 47
+  nozzle_diameter_mm: 20
+  nozzle_opening_mm: 3
+  feed_diameter_mm: 11
+  heel_mm: -12
+  width_mm: 72
+  shoe_length_mm: 131
+  socket_offset_mm: 36
+  socket_width_mm: 29
+  socket_length_mm: 35
+  grip_profile:
+    - [21, 3, 48, 39]
+    - [31, 3, 42, 37]
+    - [54, 5, 44, 36]
+    - [67, 7, 45, 36]
+    - [74, 8, 57, 37]
+    - [88, 10, 59, 36]
+    - [110, 13, 62, 36]
+    - [124, 12, 65, 38]
+    - [133, 3, 75, 41]
+  grip_screws:
+    - [23, 92, 18.2]
+    - [40, 69, 18.7]
+helpers:
+  three_d: three_d/glue_gun
+  dimension: dimension/cordless_driver
+  outline: outline/tool_outline
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Glue gun
+  primary: R18GLU
+  size: 3x2
+  details:
+    - Ryobi
+    - 18 V ONE+
+run_blender: true
+blender:
+  width: 1080
+  height: 1080
+  samples: 20
+  bevel_mm: 0.22
+  objects:
+    - source: three_d_model/working.glb
+      rotation_deg: [0, 90, 0]
+  views:
+    render:
+      helper: blender/studio
+      eye: [-1, 0.64, 0.32]
+      margin: 1.13
+    render_side:
+      helper: blender/studio
+      eye: [-1, 0, 0.001]
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye: [1, 0, 0.001]
+      transparent: true
+    render_front:
+      helper: blender/studio
+      eye: [0, 1, 0.001]
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye: [0, -1, 0.001]
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye: [-0.001, 0, 1]
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye: [0.001, 0, -1]
+      transparent: true
+review_sheet:
+  subtitle: ONE+ 18 V   /   Cordless glue gun, no stick or pack.
+  views:
+    render: Studio view
+    render_side: Logo side
+    render_rear: Glue inlet
+    render_top: Feed window
+    render_bottom: Empty foot
+  checks:
+    Inlet to tip: body_length_mm
+    Foot width: width_mm
+    Approx. height: height_mm
+  notes:
+    - The feed slopes down by about 7 degrees. The foot extends behind the inlet.
+    - The post socket is simplified. Confirm clearance before making a holder.
+photo_comparison:
+  layout: grid
+  order: [logo, plate, front, rear, top, sole]
+  sections:
+    Owner readings: Inlet to tip 197 mm, back 47 mm, nozzle 20 mm, foot 131 × 72 mm and height about 168 mm.
+    Estimates: Check the handle, controls, socket and internal clearances against the tool.
+workshop_views:
+  logo:
+    file: PXL_20261228_132635186.jpg
+    window: [640, 200, 2850, 2110]
+    view: render_side
+    observation: Switch and long trigger.
+  plate:
+    file: PXL_20261228_132627141.jpg
+    window: [1080, 210, 2960, 2130]
+    view: render_opposite
+    observation: Plate and nozzle taper.
+  front:
+    file: PXL_20261228_132631488.jpg
+    window: [1490, 290, 2350, 2090]
+    view: render_front
+    observation: Nozzle above empty shoe.
+  rear:
+    file: PXL_20261228_132638267.jpg
+    window: [1460, 130, 2380, 2090]
+    view: render_rear
+    observation: Round feed opening.
+  top:
+    file: PXL_20261228_132642721.jpg
+    window: [1070, 910, 3260, 1660]
+    view: render_top
+    observation: Feed window and ribs.
+  sole:
+    file: PXL_20261228_132645137.jpg
+    window: [1410, 790, 3140, 1900]
+    view: render_bottom
+    observation: Post socket and toe shelf.
+  nameplate:
+    file: PXL_20261228_132647777.jpg
+    observation: Original workshop identification.

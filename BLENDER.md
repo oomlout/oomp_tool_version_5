@@ -2,13 +2,15 @@
 
 ## Workbench scene
 
-[![Catalogue workbench with printed engineering drawings](output/focus/focus.png)](output/focus/focus.png)
+[![DeWalt drill, impact drivers and batteries with printed engineering drawings](output/focus/focus.png)](output/focus/focus.png)
 
 [Download the packed Blender file](output/focus/focus.blend) · [DCF787 driver drawing](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/working_a4.svg) · [DCB548 battery drawing](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/working_a4.svg)
 
-Print the linked SVGs on landscape A4 at 100% and check the 50 mm bar. The two pages carry their own drawing scales. The perspective in the rendered image makes it unsuitable for taking measurements.
+Print the linked SVGs on landscape A4 at 100% and check the 50 mm bar. Each page carries its own drawing scale. Use the dimensions on the sheets for measurements. The angled camera foreshortens the worktop.
 
-The driver lies on a teal 10 mm grid beside FLEXVOLT, standard XR and POWERSTACK packs, three metric hex keys, blue pliers and red cutters. The [layout](config/focus.yaml) references full OOMP IDs. It positions each mesh by its rotated footprint centre in millimetres and places its lowest vertex on the mat. Positive angles turn counterclockwise. Add a `sheet` mapping to print that item's published `working_a4.svg` on the table. Keep the paper and tool footprints separate when rearranging them.
+The top row shows the [DCD778 combi drill](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md), [DCF787 impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/README.md) and [DCF85M McLaren impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/README.md). Below them are the [DCB548 FLEXVOLT](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/README.md), [DCB184 XR](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/README.md) and [DCBP034 POWERSTACK](parts/tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034/README.md) packs. All six models share the same scale on a 10 mm grid.
+
+The [layout](config/focus.yaml) references full OOMP IDs. Set `flip_side: true` to turn a tool over about its local Y axis before applying `turn_deg` counterclockwise on the mat. This exposes the branded face without mirroring the lettering. Placement uses the centre of each rotated footprint in millimetres and rests its lowest vertex on the mat. A `sheet` mapping places that item's published `working_a4.svg` on the table. Keep the paper and tool footprints separate when rearranging them.
 
 | Command | Result |
 | --- | --- |

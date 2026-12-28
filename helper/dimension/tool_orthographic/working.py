@@ -10,6 +10,7 @@ from tool_model import solids
 def view_panel(view, **kwargs):
     label = kwargs.get("label", "Plan")
     seams = kwargs.get("seams", [])
+    dimension_text = kwargs.get("dimension_text")
     box = kwargs.get("box", (28, 124, 610, 158))
     x, y, width, height = box
     contours, low, high = view
@@ -40,7 +41,7 @@ def view_panel(view, **kwargs):
     baseline = y + height - 16
     paths.extend([
         f'<path d="M{left:g} {baseline-4}v8 m0 -4 H{right:g} m0 -4 v8" class="dim"/>',
-        f'<text x="{origin[0]:g}" y="{baseline-5}" class="measure">{extent[0]:g} mm</text>',
+        f'<text x="{origin[0]:g}" y="{baseline-5}" class="measure">{escape(dimension_text or f"{extent[0]:g} mm")}</text>',
     ])
     return "\n".join(paths)
 

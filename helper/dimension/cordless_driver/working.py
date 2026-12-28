@@ -81,12 +81,16 @@ def action(**kwargs):
     part = kwargs["part"]
     paper = kwargs.get("paper", "standalone")
     detail_patterns = part.get("side_detail_patterns", [])
+    view_patterns = part.get("detail_patterns", {})
     drawing_note = part.get("dimension_note")
     segments = kwargs.get("segments") or part.get("oobb_details", {}).get("segments")
     if not segments:
         from helper._framework.discovery import registry
-        segments = registry().require("three_d/cordless_driver").run(**part["parameters"])
+        recipe = part.get("helpers", {}).get("three_d", "three_d/cordless_driver")
+        segments = registry().require(recipe).run(**part["parameters"])
     parameters = part["parameters"]
+    sloped = bool(parameters.get("slope_deg"))
+    dimension_label = "Inlet to tip" if sloped else "Head length"
     length = parameters["body_length_mm"]
     rear = parameters["head_diameter_mm"]
     base = parameters["width_mm"]
@@ -97,14 +101,26 @@ def action(**kwargs):
     side = project_body(pieces, rotation=[0, 0, -90])
     layers = side_layers(patterns=detail_patterns, segments=segments, pieces=pieces)
     seams = visible_seams(boundary=surface(side[0][0]), layers=layers)
-    front = project_body(pieces, rotation=[90, 0, -90])
-    top = project_body(pieces, rotation=[0, 90, -90])
+    def elevation(name, rotation):
+        projection = project_body(pieces, rotation=rotation)
+        patterns = view_patterns.get(name)
+        if not patterns:
+            return projection, []
+        layers = side_layers(patterns=patterns, segments=segments, pieces=pieces, rotation=rotation)
+        return projection, visible_seams(boundary=surface(projection[0][0]), layers=layers)
+
+    front, front_lines = elevation("front", [90, 0, -90])
+    top, top_lines = elevation("top", [0, 90, -90])
     span, height = side[2] - side[1]
+    overall = f"{span:.0f}" if sloped else f"{span:g}"
+    dimension = f"{overall} mm"
     if paper == "standalone":
         panels = [
-            view_panel(side, label="Side profile", box=(22, 94, 396, 378), seams=seams),
-            view_panel(front, label="Front silhouette", box=(428, 94, 204, 378)),
-            view_panel(top, label="Top silhouette", box=(642, 94, 296, 196)),
+            view_panel(side, label="Side profile", box=(22, 94, 396, 378), seams=seams, dimension_text=dimension),
+            view_panel(front, label="Front view" if front_lines else "Front silhouette",
+                       box=(428, 94, 204, 378), seams=front_lines),
+            view_panel(top, label="Top view" if top_lines else "Top silhouette",
+                       box=(642, 94, 296, 196), seams=top_lines, dimension_text=dimension if sloped else None),
         ]
         return f"""<svg xmlns="http://www.w3.org/2000/svg" width="960" height="494" viewBox="0 0 960 494">
 <title>{escape(title)} bare tool reference</title>
@@ -117,8 +133,8 @@ def action(**kwargs):
 <text class="title" x="24" y="39">{escape(title)}</text>
 <text x="24" y="69">Bare tool   /   Reference model   /   Independently scaled views</text>
 {''.join(panels)}
-<text x="654" y="330" class="label">Head length   {length:g} mm</text>
-<text x="654" y="361">Model span   {span:g} mm</text>
+<text x="654" y="330" class="label">{dimension_label}   {length:g} mm</text>
+<text x="654" y="361">Model span   {overall} mm</text>
 <text x="654" y="388">Height   {height:g} mm</text>
 <text x="654" y="415">Rear   {rear:g} mm    ·    Base   {base:g} mm</text>
 <text x="654" y="455" class="label">Verify fit on the physical tool.</text></svg>"""
@@ -132,22 +148,28 @@ def action(**kwargs):
     sheet.caption(207, 16, "03   Top outline")
     left, upper, right, lower = view(sheet=sheet, projection=side, scale=scale, centre=(67, 89),
                                      seams=seams)
-    sheet.horizontal(right-length*scale, right, upper, upper-10, f"{length:g} HEAD")
-    sheet.horizontal(left, right, lower, lower+12, f"{span:g} OVERALL")
+    if not sloped:
+        sheet.horizontal(right-length*scale, right, upper, upper-10, f"{length:g} HEAD")
+    sheet.horizontal(left, right, lower, lower+12, f"{overall} OVERALL")
     sheet.vertical(upper, lower, right, right+11, f"{height:g}")
-    left, upper, right, lower = view(sheet=sheet, projection=front, scale=scale, centre=(171, 89))
+    left, upper, right, lower = view(sheet=sheet, projection=front, scale=scale, centre=(171, 89), seams=front_lines)
     mid = (left + right) / 2
     sheet.horizontal(mid-rear*scale/2, mid+rear*scale/2, upper+rear*scale/2,
                      upper-10, f"{rear:g} REAR")
     sheet.horizontal(mid-base*scale/2, mid+base*scale/2, lower-13*scale,
                      lower+12, f"{base:g} BASE")
-    view(sheet=sheet, projection=top, scale=scale, centre=(246, 53))
+    view(sheet=sheet, projection=top, scale=scale, centre=(246, 53), seams=top_lines)
     sheet.line(202, 92, 291, 92, GUIDE)
     sheet.caption(207, 102, "04   Measurement basis")
     length_basis = "Measured" if evidence.get("head") == "owner_measured" else "Published"
-    sheet.text(207, 115, f"{length_basis} length     {length:g} mm", bold=True)
-    sheet.text(207, 124, "Rear and base measured with calipers." if measured else "Other dimensions are estimates.")
-    sheet.text(207, 132, "Battery and belt clip excluded.")
+    length_title = dimension_label if sloped else f"{length_basis} length"
+    sheet.text(207, 115, f"{length_title}     {length:g} mm", bold=True)
+    if evidence.get("datums") and measured:
+        sheet.text(207, 124, "Rear and foot measured on the tool.")
+        sheet.text(207, 132, "Height approximate. Battery removed.")
+    else:
+        sheet.text(207, 124, "Rear and base measured with calipers." if measured else "Other dimensions are estimates.")
+        sheet.text(207, 132, "Battery and belt clip excluded.")
     sheet.line(219, 149, 269, 149, GUIDE)
     for step in range(51):
         tick = 4 if step % 10 == 0 else 2 if step % 5 == 0 else 1
@@ -161,7 +183,7 @@ def action(**kwargs):
         code=digest_for(part["oomp_id"])[:6],
         phrase=printed_codes(part)[1].replace("_", " "),
         notes=[
-            "Head length is measured along the drive axis.",
+            "Inlet to tip follows the inclined feed axis." if sloped else "Head length is measured along the drive axis.",
             drawing_note or ("Height, rear overhang and grip are estimates." if measured else "Shoe, handle and controls are approximate."),
             "Confirm physical fit before making a holder.",
         ],

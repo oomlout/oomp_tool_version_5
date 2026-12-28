@@ -1,7 +1,7 @@
 title: Cordless driver profiles
-use: Separate nominal head length and overall model span on a drill or impact driver.
+use: Separate axial length and overall span on a drill, impact driver or glue gun.
 avoid: the source model uses a different orientation.
-result: Side elevation, front and top silhouettes on screen or A4.
+result: Side, front and top views with optional visible details on screen or A4.
 inputs:
   part:
     type: mapping
@@ -25,6 +25,10 @@ match:
   fields:
     model_kind: [cordless_driver]
 dependencies:
+- helper/three_d/one_plus.py
+- helper/three_d/cordless_driver/percussion.py
+- helper/three_d/glue_gun/working.py
+- helper/three_d/battery_pack/markings.py
 - helper/three_d/cordless_driver/lettering.py
 - tool_model.py
 - working_photo_tools.py

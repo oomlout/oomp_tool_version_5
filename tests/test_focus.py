@@ -28,7 +28,12 @@ def test_workbench_inputs(tmp_path):
             prints.add(identifier.split("_")[-1])
     assert prints == {"dcf787", "dcb548"}
     assert len(identifiers) == len(job["items"])
-    assert {"dcb184", "dcbp034", "dcb548"} <= {name.split("_")[-1] for name in identifiers}
+    assert {name.split("_")[-1] for name in identifiers} == {
+        "dcd778", "dcf787", "dcf85m", "dcb184", "dcbp034", "dcb548",
+    }
+    for item in job["items"]:
+        model = Path(item["mesh"]["path"]).parents[1].name.split("_")[-1]
+        assert item["mesh"]["rotation_deg"][1] == (0 if model.startswith("dcb") else 180)
 
 
 def test_workbench_render_selection(monkeypatch):

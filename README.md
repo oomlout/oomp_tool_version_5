@@ -1,11 +1,13 @@
 <!-- oomp-tools:start -->
 # OOMP tool catalogue
 
-[![Impact driver, three battery families, hand tools and printed dimension drawings on the workbench](output/focus/focus.png)](output/focus/focus.png)
+[![DeWalt drill, two impact drivers and three battery packs beside two A4 drawings](output/focus/focus.png)](output/focus/focus.png)
 
 [Open the Blender scene](output/focus/focus.blend) · [Print the two drawings](BLENDER.md#workbench-scene) · [Scene layout](config/focus.yaml)
 
-Browse 56 workshop tools, batteries, chargers and stationery items by [taxonomy](navigation_oomp/README.md) or [holder layout](HOLDERS.md). Each part page links to its available drawings, models and sources.
+**On the workbench**  [DCD778](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) · [DCF787](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/README.md) · [DCF85M](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/README.md) · [DCB548](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/README.md) · [DCB184](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/README.md) · [DCBP034](parts/tool_battery_pack_18_volt_dewalt_xr_1_7_amp_hour_powerstack_dewalt_dcbp034/README.md)
+
+Browse 60 workshop tools, batteries, chargers and stationery items by [taxonomy](navigation_oomp/README.md) or [holder layout](HOLDERS.md). Each part page links to its available drawings, models and sources.
 
 [Build guide](BUILD.md) · [Drill and driver guide](DRILL_DRIVER_GUIDE.md) · [Battery guide](BATTERY_GUIDE.md) · [Blender guide](BLENDER.md) · [Tool definitions](config/part_details/) · [Helper gallery](helper/documentation.md) · [Source files](source_file/tool_references/)
 
@@ -13,11 +15,15 @@ Browse 56 workshop tools, batteries, chargers and stationery items by [taxonomy]
 
 Example outputs for the Draper stapler · [A4 sheet](parts/tool_stapler_draper_8692/working_a4.svg) · [1:1 outline](parts/tool_stapler_draper_8692/outline.svg) · [Drawer label](parts/tool_stapler_draper_8692/label_drawer.svg)
 
-## Batteries at a common scale
+## Ryobi ONE+
+
+[![Ryobi ONE+ tools and batteries](output/pdf/ryobi_one_plus.png)](output/pdf/ryobi_one_plus.pdf)
+
+## DeWalt batteries at a common scale
 
 [![Standard XR, POWERSTACK and FLEXVOLT side profiles](output/pdf/battery_all.png)](output/pdf/battery_all.pdf)
 
-[All twelve](output/pdf/battery_all.pdf) · [Standard XR](output/pdf/battery_standard_xr.pdf) · [POWERSTACK](output/pdf/battery_powerstack.pdf) · [FLEXVOLT](output/pdf/battery_flexvolt.pdf)
+[All twelve DeWalt packs](output/pdf/battery_all.pdf) · [Standard XR](output/pdf/battery_standard_xr.pdf) · [POWERSTACK](output/pdf/battery_powerstack.pdf) · [FLEXVOLT](output/pdf/battery_flexvolt.pdf)
 
 [Cordless tools, battery sizes and charger](parts/CORDLESS_TOOL_TAXONOMY.md)
 
@@ -47,11 +53,21 @@ Example outputs for the Draper stapler · [A4 sheet](parts/tool_stapler_draper_8
 
 [DCBP518 POWERSTACK review sheet](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/review.png)
 
+[Ryobi RB18L13 review sheet](parts/tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13/review.png) · [Workshop comparison](parts/tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13/comparison.png)
+
+[Ryobi RB18L50 review sheet](parts/tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50/review.png) · [Workshop comparison](parts/tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50/comparison.png)
+
 [DCD778 combi drill review sheet](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/review.png) · [Workshop comparison](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/comparison.png)
+
+[Ryobi R18PD3 review sheet](parts/tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3/review.png) · [Workshop comparison](parts/tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3/comparison.png)
+
+[Ryobi R18GLU review sheet](parts/tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu/review.png) · [Workshop comparison](parts/tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu/comparison.png)
 
 [DCF787 impact driver review sheet](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/review.png) · [Workshop comparison](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/comparison.png)
 
 [DCF85M McLaren review sheet](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/review.png) · [Workshop comparison](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/comparison.png)
+
+[GGEEBOOD FK-XBJ review sheet](parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/review.png) · [Workshop comparison](parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/comparison.png)
 
 | [Medium Prit glue stick](parts/stationery_glue_stick_medium_prit_style/README.md) | [DeWalt DCB548 XR FLEXVOLT battery, 12 Ah at 18 V / 4 Ah at 54 V](parts/tool_battery_pack_18_54_volt_dewalt_xr_flexvolt_12_amp_hour_dewalt_dcb548/README.md) |
 | --- | --- |
@@ -77,9 +93,17 @@ Example outputs for the Draper stapler · [A4 sheet](parts/tool_stapler_draper_8
 | --- | --- |
 | [![DeWalt DCB182 XR battery, 4 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/README.md) | [![DeWalt DCB184 XR battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/README.md) |
 
-| [DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/README.md) | [DeWalt DCD778 18 V XR combi drill](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) |
+| [DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/README.md) | [Ryobi RB18L13 18 V ONE+ 1.3 Ah battery](parts/tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13/README.md) |
 | --- | --- |
-| [![DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/README.md) | [![DeWalt DCD778 18 V XR combi drill](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/three_d_model/render.png)](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) |
+| [![DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/three_d_model/render.png)](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/README.md) | [![Ryobi RB18L13 18 V ONE+ 1.3 Ah battery](parts/tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13/three_d_model/render.png)](parts/tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13/README.md) |
+
+| [Ryobi RB18L50 18 V ONE+ 5 Ah battery](parts/tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50/README.md) | [DeWalt DCD778 18 V XR combi drill](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) |
+| --- | --- |
+| [![Ryobi RB18L50 18 V ONE+ 5 Ah battery](parts/tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50/three_d_model/render.png)](parts/tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50/README.md) | [![DeWalt DCD778 18 V XR combi drill](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/three_d_model/render.png)](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) |
+
+| [Ryobi R18PD3 18 V ONE+ percussion drill](parts/tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3/README.md) | [Ryobi R18GLU 18 V ONE+ cordless glue gun](parts/tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu/README.md) |
+| --- | --- |
+| [![Ryobi R18PD3 18 V ONE+ percussion drill](parts/tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3/three_d_model/render.png)](parts/tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3/README.md) | [![Ryobi R18GLU 18 V ONE+ cordless glue gun](parts/tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu/three_d_model/render.png)](parts/tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu/README.md) |
 
 | [DeWalt DCF787 18 V XR impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf787/README.md) | [DeWalt DCF85M 18 V XR McLaren impact driver](parts/tool_impact_driver_18_volt_dewalt_xr_dewalt_dcf85m/README.md) |
 | --- | --- |
@@ -93,33 +117,33 @@ Example outputs for the Draper stapler · [A4 sheet](parts/tool_stapler_draper_8
 | --- | --- |
 | [![Stanley 1-30-696 tape measure, 5 m](parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/three_d_model/render.png)](parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696/README.md) | [![Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/three_d_model/render.png)](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/README.md) |
 
-| [Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | [Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) |
+| [Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | [GGEEBOOD FK-XBJ cordless trim router](parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/README.md) |
 | --- | --- |
-| [![Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/three_d_model/render.png)](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | [![Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/three_d_model/render.png)](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) |
+| [![Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/three_d_model/render.png)](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | [![GGEEBOOD FK-XBJ cordless trim router](parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/three_d_model/render.png)](parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/README.md) |
 
-| [Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/README.md) | [Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) |
+| [Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) | [Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/README.md) |
 | --- | --- |
-| [![Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/three_d_model/render.png)](parts/tool_screwdriver_bit_60_mm_profile/README.md) | [![Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/three_d_model/render.png)](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) |
+| [![Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/three_d_model/render.png)](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) | [![Driver bit, 60 mm profile](parts/tool_screwdriver_bit_60_mm_profile/three_d_model/render.png)](parts/tool_screwdriver_bit_60_mm_profile/README.md) |
 
-| [Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/README.md) | [Draper 8692 DIY Series stapler](parts/tool_stapler_draper_8692/README.md) |
+| [Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) | [Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/README.md) |
 | --- | --- |
-| [![Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/three_d_model/render.png)](parts/tool_side_cutters_110_mm_length_red/README.md) | [![Draper 8692 DIY Series stapler](parts/tool_stapler_draper_8692/three_d_model/render.png)](parts/tool_stapler_draper_8692/README.md) |
+| [![Quarter-inch drive bit](parts/tool_screwdriver_bit_quarter_inch_drive/three_d_model/render.png)](parts/tool_screwdriver_bit_quarter_inch_drive/README.md) | [![Red side cutters, 110 mm](parts/tool_side_cutters_110_mm_length_red/three_d_model/render.png)](parts/tool_side_cutters_110_mm_length_red/README.md) |
 
-| [Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) | [Red wire strippers, 120 mm](parts/tool_wire_strippers_120_mm_length_red/README.md) |
+| [Draper 8692 DIY Series stapler](parts/tool_stapler_draper_8692/README.md) | [Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) |
 | --- | --- |
-| [![Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/three_d_model/render.png)](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) | [![Red wire strippers, 120 mm](parts/tool_wire_strippers_120_mm_length_red/three_d_model/render.png)](parts/tool_wire_strippers_120_mm_length_red/README.md) |
+| [![Draper 8692 DIY Series stapler](parts/tool_stapler_draper_8692/three_d_model/render.png)](parts/tool_stapler_draper_8692/README.md) | [![Round black timer, 80 × 30 mm](parts/tool_timer_80_mm_diameter_30_mm_depth_black/three_d_model/render.png)](parts/tool_timer_80_mm_diameter_30_mm_depth_black/README.md) |
 
-| [M10 spanner](parts/tool_wrench_m10/README.md) | [M13 spanner](parts/tool_wrench_m13/README.md) |
+| [Red wire strippers, 120 mm](parts/tool_wire_strippers_120_mm_length_red/README.md) | [M10 spanner](parts/tool_wrench_m10/README.md) |
 | --- | --- |
-| [![M10 spanner](parts/tool_wrench_m10/three_d_model/render.png)](parts/tool_wrench_m10/README.md) | [![M13 spanner](parts/tool_wrench_m13/three_d_model/render.png)](parts/tool_wrench_m13/README.md) |
+| [![Red wire strippers, 120 mm](parts/tool_wire_strippers_120_mm_length_red/three_d_model/render.png)](parts/tool_wire_strippers_120_mm_length_red/README.md) | [![M10 spanner](parts/tool_wrench_m10/three_d_model/render.png)](parts/tool_wrench_m10/README.md) |
 
-| [M21 spanner](parts/tool_wrench_m21/README.md) | [M7 spanner](parts/tool_wrench_m7/README.md) |
+| [M13 spanner](parts/tool_wrench_m13/README.md) | [M21 spanner](parts/tool_wrench_m21/README.md) |
 | --- | --- |
-| [![M21 spanner](parts/tool_wrench_m21/three_d_model/render.png)](parts/tool_wrench_m21/README.md) | [![M7 spanner](parts/tool_wrench_m7/three_d_model/render.png)](parts/tool_wrench_m7/README.md) |
+| [![M13 spanner](parts/tool_wrench_m13/three_d_model/render.png)](parts/tool_wrench_m13/README.md) | [![M21 spanner](parts/tool_wrench_m21/three_d_model/render.png)](parts/tool_wrench_m21/README.md) |
 
-| [M8 spanner](parts/tool_wrench_m8/README.md) |
-| --- |
-| [![M8 spanner](parts/tool_wrench_m8/three_d_model/render.png)](parts/tool_wrench_m8/README.md) |
+| [M7 spanner](parts/tool_wrench_m7/README.md) | [M8 spanner](parts/tool_wrench_m8/README.md) |
+| --- | --- |
+| [![M7 spanner](parts/tool_wrench_m7/three_d_model/render.png)](parts/tool_wrench_m7/README.md) | [![M8 spanner](parts/tool_wrench_m8/three_d_model/render.png)](parts/tool_wrench_m8/README.md) |
 
 [Photographs, dimensions and modelling notes](parts/PHOTO_MODELS.md)
 
@@ -183,7 +207,7 @@ The illustrated booklets show the printed holders and how the tools fit into the
 
 ## Catalogue
 
-56 tool records cover 72 holder layouts. Browse by [OOMP taxonomy](navigation_oomp/README.md) or [holder layout](HOLDERS.md).
+60 tool records cover 72 holder layouts. Browse by [OOMP taxonomy](navigation_oomp/README.md) or [holder layout](HOLDERS.md).
 
 | Tool | Geometry |
 | --- | --- |
@@ -207,9 +231,13 @@ The illustrated booklets show the printed holders and how the tools fit into the
 | [DeWalt DCB182 XR battery, 4 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_4_amp_hour_dewalt_dcb182/README.md) | Battery pack reference |
 | [DeWalt DCB184 XR battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_dewalt_dcb184/README.md) | Battery pack reference |
 | [DeWalt DCBP518 XR POWERSTACK battery, 5 Ah at 18 V](parts/tool_battery_pack_18_volt_dewalt_xr_5_amp_hour_powerstack_dewalt_dcbp518/README.md) | Battery pack reference |
+| [Ryobi RB18L13 18 V ONE+ 1.3 Ah battery](parts/tool_battery_pack_18_volt_ryobi_one_plus_1_3_amp_hour_ryobi_rb18l13/README.md) | Battery pack reference |
+| [Ryobi RB18L50 18 V ONE+ 5 Ah battery](parts/tool_battery_pack_18_volt_ryobi_one_plus_5_amp_hour_ryobi_rb18l50/README.md) | Battery pack reference |
 | [DeWalt DCD778 18 V XR combi drill](parts/tool_drill_hammer_18_volt_dewalt_xr_dewalt_dcd778/README.md) | External tool reference |
+| [Ryobi R18PD3 18 V ONE+ percussion drill](parts/tool_drill_hammer_18_volt_ryobi_one_plus_ryobi_r18pd3/README.md) | External tool reference |
 | [TDPB M3 drill cleaner](parts/tool_drill_cleaner_m3_tdpb/README.md) | Holder clearance profile |
 | [TDPB M6 drill cleaner](parts/tool_drill_cleaner_m6_tdpb/README.md) | Holder clearance profile |
+| [Ryobi R18GLU 18 V ONE+ cordless glue gun](parts/tool_glue_gun_18_volt_ryobi_one_plus_ryobi_r18glu/README.md) | External tool reference |
 | [1.5 mm metric hex key](parts/tool_hex_key_1_5_mm/README.md) | External tool reference |
 | [2.5 mm metric hex key](parts/tool_hex_key_2_5_mm/README.md) | External tool reference |
 | [2 mm metric hex key](parts/tool_hex_key_2_mm/README.md) | External tool reference |
@@ -226,7 +254,7 @@ The illustrated booklets show the printed holders and how the tools fit into the
 | [TDPB nozzle changer](parts/tool_nozzle_changer_tdpb/README.md) | Holder clearance profile |
 | [Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/README.md) | Bounding box, 75 × 180 × 22 mm |
 | [Blue needle-nose pliers, 130 mm](parts/tool_pliers_needle_nose_130_mm_length_blue/README.md) | Photo-based tool model |
-| [Geebood FK-XBJ cordless trim router (provisional)](parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/README.md) | Catalogue record |
+| [GGEEBOOD FK-XBJ cordless trim router](parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/README.md) | External tool reference |
 | [Quikpik multi-driver, 200 mm](parts/tool_screw_driver_multi_driver_200_mm_quikpik/README.md) | External tool reference |
 | [Picquic Teeny Turner precision multi-driver](parts/tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic/README.md) | External tool reference |
 | [Tall precision hex screwdriver, 1.5 × 60 mm](parts/tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_1_5_mm_wera_2054_series_05118066001/README.md) | External tool reference |

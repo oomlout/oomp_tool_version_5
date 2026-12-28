@@ -5,31 +5,192 @@ taxonomy_3: trim
 taxonomy_4: 18_volt_dewalt_xr
 taxonomy_14: geebood
 taxonomy_15: fk_xbj
-title: Geebood FK-XBJ cordless trim router (provisional)
+title: GGEEBOOD FK-XBJ cordless trim router
+print_title: GGEEBOOD FK-XBJ
 model_label: FK-XBJ
 reported_battery_platforms:
   - 18_volt_dewalt_xr
-identification_status: owner_reported
-note: The owner reports a Geebood FK-XBJ router for DeWalt 18 V XR batteries. Confirm the nameplate, trim-router
-  subtype and battery shoe before relying on the fit.
+identification_status: workshop_nameplate
 holder_required: false
-model_kind: catalogue
-model_note: Overall dimensions and holder fit have yet to be measured.
-print_title: Geebood FK-XBJ
+model_kind: trim_router
+model_note: The owner measured 171 mm overall, 75 mm across the empty shoe, 75.5 mm across the padded sleeve and 82.5 × 88 mm at the sole. The 113 mm shoe length includes a 5 mm fit correction across the wall. The depth setting is fixed to the photographed position. Check the slide and hole locations before designing fixtures.
+note: The speed-side plate reads GGEEBOOD FK-XBJ. The existing geebood catalogue alias preserves earlier links. The owner reports DeWalt 18 V XR compatibility. The model shows the router with its clear base fitted, without a pack or cutter.
+measurement_status: partially_measured
+measurement_basis:
+  units: mm
+  tolerance_mm: null
+  owner_measured: [height_mm, shoe_width_mm, sleeve_diameter_mm, base_width_mm, base_depth_mm]
+  interpretation: Short axis across the outside of the yellow shoe. Height from sole to shoe. Assign 88 mm across the clamp and 82.5 mm front to back from the longer edge in the underside view.
+  coordinates: X across clamp, negative Y towards switches, Z up from sole. Spindle at X0 Y0. Plate centre forward of spindle.
+  underside:
+    preview_size_px: [720, 405]
+    outline_xyxy_px: [233, 62, 481, 336]
+    spindle_xy_px: [340, 197]
+    screw_centres_px: [[261, 94], [448, 82], [262, 308], [454, 308]]
+    estimate: Scale each axis separately. Average screw pitch about 220/274 × 88 and 190/248 × 82.5. Opening about 101 pixels. Offset about 17 pixels towards the rear.
+  speed_side:
+    preview_size_px: [450, 800]
+    sole_and_crown_y_px: [237, 652]
+    pad_y_px: [375, 492]
+    estimate: Turn the image over for the upright drawing. Use the height ratio for the pad edges and the lower aluminium shoulder. The moving base obscures the motor diameter.
+  holder_fit_revision:
+    axis: Local Y along the shoe, parallel to the wall in the FK-XBJ holder.
+    previous_shoe_depth_mm: 108
+    increase_mm: 5
+    evidence: Owner requested 5 mm more across the wall at the battery end. Correct the estimated length symmetrically about the existing shoe centre. The resulting switch-to-rear envelope includes the additional 0.7 mm control marking. This is a fit correction, not a new caliper measurement.
+  shoe:
+    preview_size_px: [450, 800]
+    outer_x_px: [127, 301]
+    channel_x_px: [156, 272]
+    estimate: Channel changes in steps. The 254 pixel long outline includes the switch pod. Estimate the length from the top view with the short axis as scale.
+  limitations: The diameter and width readings outrank oblique photo ratios. Remaining dimensions, lettering, grip dots, clamp, collet silhouette, contacts and plate ribs are visual approximations. The spindle recess does not specify a cutter size.
+  collet_size_mm: null
+  check: [base_orientation, opening, fastener_centres, motor_diameter, depth_setting, rail_clearance, collet_size]
+parameters:
+  height_mm: 171
+  shoe_width_mm: 75
+  sleeve_diameter_mm: 75.5
+  base_width_mm: 88
+  base_depth_mm: 82.5
+  base_thickness_mm: 12
+  axis_offset_mm: 5.5
+  opening_diameter_mm: 33
+  screw_pitch_x_mm: 70
+  screw_pitch_y_mm: 64
+  motor_diameter_mm: 65
+  sleeve_bottom_mm: 57
+  sleeve_top_mm: 104
+  shoe_depth_mm: 113
+  channel_width_mm: 52
+  nameplate: GGEEBOOD
+  code: FK-XBJ
 helpers:
+  three_d: three_d/trim_router
+  dimension: dimension/trim_router
+  outline: outline/tool_outline
   measurement: measurement/trim_router
-measurement_status: unverified
-required_measurements:
-  - height_at_recorded_depth_mm
-  - motor_diameter_mm
-  - base_width_and_length_mm
-  - clear_opening_diameter_mm
-  - shoe_width_and_length_mm
-  - collet_size_mm
+  label: label/drawer
+  blender: blender/studio
+drawing_outputs:
+  standalone: true
+  a4: true
+  outline: true
+  label: true
+  holder_profile: false
+  photo: false
+label_details:
+  footer: stacked
+  heading: TOOL
+  package: Router
+  primary: FK-XBJ
+  size: 3x2
+  details:
+    - GGEEBOOD
+    - 18 V XR
+run_blender: true
+blender:
+  width: 1200
+  height: 1200
+  samples: 32
+  bevel_mm: 0.23
+  objects:
+    - source: three_d_model/working.glb
+      rotation_deg: [0, 0, 0]
+  views:
+    render:
+      helper: blender/studio
+      eye: [0.86, -1, 0.48]
+      margin: 1.12
+    render_front:
+      helper: blender/studio
+      eye: [0, -1, 0.001]
+      transparent: true
+    render_side:
+      helper: blender/studio
+      eye: [1, 0, 0.001]
+      transparent: true
+    render_opposite:
+      helper: blender/studio
+      eye: [-1, 0, 0.001]
+      transparent: true
+    render_rear:
+      helper: blender/studio
+      eye: [0, 1, 0.001]
+      transparent: true
+    render_top:
+      helper: blender/top
+      eye: [0, 0, 1]
+      transparent: true
+    render_bottom:
+      helper: blender/top
+      eye: [-0.001, 0, -1]
+      transparent: true
+review_sheet:
+  subtitle: Cordless trim router with clear base fitted. The owner measured the bare tool at the depth shown.
+  views:
+    render: Studio view
+    render_front: Depth clamp and controls
+    render_side: Speed selector
+    render_top: Empty battery shoe
+    render_bottom: Clear sole
+  checks:
+    Overall height: height_mm
+    Padded diameter: sleeve_diameter_mm
+    Shoe width: shoe_width_mm
+  notes:
+    - The clear plate measures 82.5 × 88 mm. Its opening, screw pitch and offset are estimates from the underside photograph.
+    - The slide, spindle and clamp show the external shape only. Check the actual tool before making a holder.
+photo_comparison:
+  layout: grid
+  order: [front, speed, logo, rear, shoe, sole]
+  sections:
+    Owner readings: Height 171 mm, padded diameter 75.5 mm, shoe width 75 mm and plate 82.5 × 88 mm.
+    Estimates: The 113 mm shoe length includes a 5 mm fit correction. Check the slide, screw centres and spindle recess.
+workshop_views:
+  logo:
+    file: PXL_20261221_140738912.jpg
+    window: [245, 1080, 1695, 3260]
+    inverted: true
+    view: render_opposite
+    observation: Twin vents and spindle lock.
+  rear:
+    file: PXL_20261221_140742490.jpg
+    window: [325, 860, 1570, 3095]
+    inverted: true
+    view: render_rear
+    observation: Open rail entry and pad relief.
+  speed:
+    file: PXL_20261221_140745999.jpg
+    window: [325, 1125, 1750, 3360]
+    inverted: true
+    view: render_side
+    observation: Dial below the model plate.
+  front:
+    file: PXL_20261221_140749557.jpg
+    window: [297, 800, 1660, 3320]
+    inverted: true
+    view: render_front
+    observation: Offset buttons and clamp lever.
+  sole:
+    file: PXL_20261221_140754013.jpg
+    window: [1245, 240, 2860, 1970]
+    view: render_bottom
+    observation: Offset opening and four screws.
+  shoe:
+    file: PXL_20261221_140758341.jpg
+    window: [590, 1450, 1570, 2880]
+    view: render_top
+    observation: Recessed slide and four blades.
 sources:
-  - title: Own4Less Rontaly FK-XBJ listing
+  - title: Own4Less Rontaly FK-XBJ
     url: https://own4less.co.uk/product/394209/rontaly-fk-xbj-18v-cordless-brushless-14-inch-trim-router-body-only
-    supports: A different brand uses the same code. Its collet, base, dimensions and battery fit cannot be assigned to this tool.
-  - title: Mawiron FK-XBJ listing
+    supports: Shared model code on a different brand. No dimensions transferred.
+  - title: Mawiron FK-XBJ
     url: https://www.skelbiu.lt/skelbimai/nauja-akumuliatorine-medienos-freza-mawiron-88841232.html
-    supports: Additional evidence that FK-XBJ alone does not identify a Geebood model.
+    supports: Another brand using the same code. The workshop nameplate identifies this unit.
+  - title: UK Tool Store cordless router photo
+    url: https://m.media-amazon.com/images/I/41gT8zbNHYL._SL500_.jpg
+    supports: Oblique comparison only. The switch panel differs from the red pair in the workshop.
+  - title: ManoMano cordless router photo
+    url: https://cdn.manomano.com/images/images_products/41665592/P/168697217_4.jpg
+    supports: Different controls and oblique view. Prefer the workshop underside for plate proportions.

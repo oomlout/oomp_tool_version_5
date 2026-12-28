@@ -1,0 +1,1 @@
+The side includes the switch pod. Isolate the sole and upper housing before projecting the other two views. The tests check the measured spans in the standalone and A4 output and parse both documents. Never derive a drilling template from these photographs.

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fixed-depth cordless trim router · OOMP tools</title><style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(115deg,#ffd6e0,#ffecd2 18%,#fff9c4 33%,#c8f7dc 49%,#c4f1f9 64%,#c3e0ff 78%,#e5d4ff 92%,#ffc8dd) fixed;color:#2d3748;font:16px/1.55 Inter,"Segoe UI",sans-serif}
+main{max-width:1300px;margin:auto;padding:28px 4vw 80px}
+h1,h2,h3{font-family:Poppins,"Segoe UI",sans-serif;line-height:1.15;letter-spacing:-.035em;margin:.3em 0 .6em}h1{font-size:clamp(2.2rem,5vw,3.7rem)}h2{font-size:1.55rem}
+header,article,.bar,section{background:#ffffffdc;border:1px solid #fff;border-radius:24px;padding:24px;box-shadow:0 12px 36px #33457610;overflow-wrap:anywhere}
+header{padding:clamp(22px,3vw,38px);margin:16px 0}header p{max-width:60rem; font-size:1.12rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:18px}
+.bar,nav,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.bar{margin:18px 0;padding:14px 20px}
+a{color:#4f409f;text-underline-offset:4px;font-weight:650}
+button,input,select{min-width:0;max-width:100%;border:1px solid #c8c9de;background:white;padding:10px 16px;color:inherit;font:inherit;border-radius:14px}input{flex:1 1 235px}button{cursor:pointer}button:hover,button.active{color:white;background:#5743b2}
+small,.pill{font-weight:700;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:#5743b2}.pill{float:right;padding:4px 10px;border-radius:20px;background:#ffecd2;color:#843f00}.Verified{background:#c8f7dc;color:#165d44}
+section{margin:16px 0}article{display:flex;flex-direction:column;gap:12px;min-width:0}article p,article h2{margin:0}article .links{margin-top:auto}img,.missing{width:100%;object-fit:contain;height:180px;background:white;border-radius:16px;padding:8px}.missing{display:grid;place-items:center}section img{height:320px}
+pre,code{font:14px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:18px;border-radius:14px;background:#f4f4ff}summary{cursor:pointer;color:#493b93;font-weight:600}li{margin:5px 0}
+[hidden]{display:none!important}#count{margin-left:auto}nav{padding:0 4px}.brand{font-weight:800;letter-spacing:.06em;color:#5140a9;margin-right:auto}
+@media(max-width:600px){main{padding:14px}article,section{padding:16px}button{padding:8px 10px}}
+@media(prefers-contrast:more){article,header,section,.bar{background:white;border-color:#2d3748}}
+
+header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{text-decoration:underline}
+.location{display:block;margin:.45rem 0;overflow-wrap:anywhere;font-size:.87rem}.location code{white-space:normal}
+</style>
+<main><nav><a class="brand" href="../../documentation.html">OOMP tools / Helpers</a>
+<a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>three d</small><h1>Fixed-depth cordless trim router</h1><p>Model the vertical trim router with its clear sole, wraparound pad and empty slide.</p><p>Avoid when a moving plunge assembly or an accurate collet or battery interface is required.</p>
+<strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/three_d/trim_router/working.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/three_d/battery_pack/working.py"><code>helper/three_d/battery_pack/working.py</code></a><a class="location" href="../../../helper/three_d/battery_pack/markings.py"><code>helper/three_d/battery_pack/markings.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/lettering.py"><code>helper/three_d/cordless_driver/lettering.py</code></a><a class="location" href="../../../helper/three_d/cordless_driver/single_light.py"><code>helper/three_d/cordless_driver/single_light.py</code></a><a class="location" href="../../../helper/three_d/primitives.py"><code>helper/three_d/primitives.py</code></a><a class="location" href="../../../helper/three_d/preview.py"><code>helper/three_d/preview.py</code></a><a class="location" href="../../../helper/dimension/projection.py"><code>helper/dimension/projection.py</code></a><a class="location" href="../../../working_photo_tools.py"><code>working_photo_tools.py</code></a><a class="location" href="../../../tool_model.py"><code>tool_model.py</code></a><a class="location" href="../../../helper/material/tool_palette.yaml"><code>helper/material/tool_palette.yaml</code></a><a class="location" href="../../../helper/material/settings.py"><code>helper/material/settings.py</code></a><a class="location" href="../../../helper/blender/pipeline.py"><code>helper/blender/pipeline.py</code></a></details></header>
+<nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
+<a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># three_d/trim_router
+
+Model the vertical trim router with its clear sole, wraparound pad and empty slide.
+
+Avoid when a moving plunge assembly or an accurate collet or battery interface is required.
+
+## Source files relative to the project root
+
+- [`helper/three_d/trim_router/working.py`](working.py)
+
+## Run from the repository root
+
+```sh
+python action_helper.py example three_d/trim_router
+python action_helper.py test three_d/trim_router
+python action_helper.py docs three_d/trim_router
+```
+
+## Example input
+
+```yaml
+height_mm: 171
+shoe_width_mm: 75
+sleeve_diameter_mm: 75.5
+base_width_mm: 88
+base_depth_mm: 82.5
+base_thickness_mm: 12
+axis_offset_mm: 5.5
+opening_diameter_mm: 33
+screw_pitch_x_mm: 70
+screw_pitch_y_mm: 64
+motor_diameter_mm: 65
+sleeve_bottom_mm: 57
+sleeve_top_mm: 104
+shoe_depth_mm: 108
+channel_width_mm: 52
+nameplate: GGEEBOOD
+code: FK-XBJ
+```
+
+## Expected result
+
+Coloured exterior components in millimetres, including translucent base components.
+
+## Parameters
+
+- height_mm (number, mm, required, min 165, max 180) Sole to empty battery shoe.
+- shoe_width_mm (number, mm, required, min 73, max 78) Outside width across yellow shoe.
+- sleeve_diameter_mm (number, mm, required, min 74, max 78) Outside padded diameter.
+- base_width_mm (number, mm, required, min 86, max 94) Sole across the clamp.
+- base_depth_mm (number, mm, required, min 81, max 88) Sole from front to back.
+- base_thickness_mm (number, mm, required, min 11, max 13) Height of ribbed plate.
+- axis_offset_mm (number, mm, required, min 4, max 6) Spindle behind centre of plate.
+- opening_diameter_mm (number, mm, required, min 31, max 35) Clear aperture.
+- screw_pitch_x_mm (number, mm, required, min 68, max 72) Transverse screw pitch.
+- screw_pitch_y_mm (number, mm, required, min 62, max 66) Longitudinal screw pitch.
+- motor_diameter_mm (number, mm, required, min 63, max 65) Aluminium can diameter.
+- sleeve_bottom_mm (number, mm, required, min 55, max 60) Lower edge of front pad.
+- sleeve_top_mm (number, mm, required, min 103, max 106) Upper edge of pad.
+- shoe_depth_mm (number, mm, required, min 106, max 113) Length including switch housing, before the raised control markings.
+- channel_width_mm (number, mm, required, min 50, max 54) Battery channel entrance width.
+- nameplate (string, required) Side badge lettering.
+- code (string, required) Model marking.
+
+## Selection
+
+```json
+{&quot;fields&quot;: {&quot;model_kind&quot;: [&quot;trim_router&quot;]}}
+```
+
+## Verification
+
+Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+
+The underside photo supplies the offset and screw pattern. The clamp faces negative Y. Measure across the two yellow Shell pieces and the black Pad pieces. The tests check both spans independently of the plate, overall height, a closed union and clear material export. The slide and spindle are visual approximations.
+
+The long shoe dimension runs along Y. Its ends move equally about the switch offset as the length changes. The bridge is 9 mm shorter and the raised control markings extend 0.7 mm beyond the pod. Check the short yellow cheek span independently.
+
+## Local dependencies
+
+- [`helper/three_d/battery_pack/working.py`](../../../helper/three_d/battery_pack/working.py)
+- [`helper/three_d/battery_pack/markings.py`](../../../helper/three_d/battery_pack/markings.py)
+- [`helper/three_d/cordless_driver/lettering.py`](../../../helper/three_d/cordless_driver/lettering.py)
+- [`helper/three_d/cordless_driver/single_light.py`](../../../helper/three_d/cordless_driver/single_light.py)
+- [`helper/three_d/primitives.py`](../../../helper/three_d/primitives.py)
+- [`helper/three_d/preview.py`](../../../helper/three_d/preview.py)
+- [`helper/dimension/projection.py`](../../../helper/dimension/projection.py)
+- [`working_photo_tools.py`](../../../working_photo_tools.py)
+- [`tool_model.py`](../../../tool_model.py)
+- [`helper/material/tool_palette.yaml`](../../../helper/material/tool_palette.yaml)
+- [`helper/material/settings.py`](../../../helper/material/settings.py)
+- [`helper/blender/pipeline.py`](../../../helper/blender/pipeline.py)
+</pre></nav>
+<section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="Fixed-depth cordless trim router" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a></div><p>Coloured exterior components in millimetres, including translucent base components.</p>
+<pre>python action_helper.py example three_d/trim_router
+python action_helper.py test three_d/trim_router</pre></section>
+<section><h2>Parameters</h2><ul><li>height_mm (number, mm, required, min 165, max 180) Sole to empty battery shoe.</li><li>shoe_width_mm (number, mm, required, min 73, max 78) Outside width across yellow shoe.</li><li>sleeve_diameter_mm (number, mm, required, min 74, max 78) Outside padded diameter.</li><li>base_width_mm (number, mm, required, min 86, max 94) Sole across the clamp.</li><li>base_depth_mm (number, mm, required, min 81, max 88) Sole from front to back.</li><li>base_thickness_mm (number, mm, required, min 11, max 13) Height of ribbed plate.</li><li>axis_offset_mm (number, mm, required, min 4, max 6) Spindle behind centre of plate.</li><li>opening_diameter_mm (number, mm, required, min 31, max 35) Clear aperture.</li><li>screw_pitch_x_mm (number, mm, required, min 68, max 72) Transverse screw pitch.</li><li>screw_pitch_y_mm (number, mm, required, min 62, max 66) Longitudinal screw pitch.</li><li>motor_diameter_mm (number, mm, required, min 63, max 65) Aluminium can diameter.</li><li>sleeve_bottom_mm (number, mm, required, min 55, max 60) Lower edge of front pad.</li><li>sleeve_top_mm (number, mm, required, min 103, max 106) Upper edge of pad.</li><li>shoe_depth_mm (number, mm, required, min 106, max 113) Length including switch housing, before the raised control markings.</li><li>channel_width_mm (number, mm, required, min 50, max 54) Battery channel entrance width.</li><li>nameplate (string, required) Side badge lettering.</li><li>code (string, required) Model marking.</li></ul><h2>Verification</h2><p>The underside photo supplies the offset and screw pattern. The clamp faces negative Y. Measure across the two yellow Shell pieces and the black Pad pieces. The tests check both spans independently of the plate, overall height, a closed union and clear material export. The slide and spindle are visual approximations.
+
+The long shoe dimension runs along Y. Its ends move equally about the switch offset as the length changes. The bridge is 9 mm shorter and the raised control markings extend 0.7 mm beyond the pod. Check the short yellow cheek span independently.</p></section>
+<section id="usage"><h2>Used by</h2><details><summary>1 matches</summary><ul><li><a href="../../../parts/tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj/">tool_router_trim_18_volt_dewalt_xr_geebood_fk_xbj</a></li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
+const buttons = document.querySelectorAll('[data-mode]');
+let mode = "Helpers";
+function filter(){
+  const terms = document.querySelector('#find').value.toLowerCase().trim().split(/\s+/);
+  const category = document.querySelector('#category').value;
+  let count = 0;
+  for(const card of cards){
+    card.hidden = (category && card.dataset.category !== category) ||
+                  !terms.every(w => card.dataset.text.includes(w));
+    if(!card.hidden) count++;
+    for(const pane of card.querySelectorAll('[data-pane]')){
+      pane.hidden = !pane.dataset.pane.split(' ').includes(mode);
+    }
+  }
+  document.querySelector('#count').textContent = count + " of " + cards.length;
+}
+if(document.querySelector('#find')){
+  for(const button of buttons) button.onclick = () => {
+    mode = button.dataset.mode;
+    for(const other of buttons){
+      other.classList.toggle('active', other === button);
+      other.setAttribute('aria-pressed', String(other === button));
+    }
+    filter();
+  };
+  document.querySelector('#find').oninput = filter;
+  document.querySelector('#category').onchange = filter;
+  filter();
+}
+for(const button of document.querySelectorAll('[data-copy]')){
+  button.onclick = async () => {
+    const source = button.nextElementSibling;
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+      button.textContent = 'Copied';
+    } catch {
+      source.hidden = false;
+      const range = document.createRange();
+      range.selectNodeContents(source);
+      window.getSelection().removeAllRanges();
+      window.getSelection().addRange(range);
+      button.textContent = 'Selected · press Ctrl+C';
+    }
+  };
+}
+</script></html>
